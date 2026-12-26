@@ -2,7 +2,7 @@
 
 [English](README.md) | **Español**
 
-Trabajos prácticos, guías de laboratorio y ejercicios usados como docente de electrónica en el Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), en las materias Sistemas de Comunicaciones y Análisis, Mediciones y Ensayos de Sistemas Electrónicos Analógicos (AMESEA). Cada carpeta tiene su propia documentación en español e inglés.
+Trabajos prácticos, guías de laboratorio y ejercicios usados como docente de electrónica en el Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), en las materias Sistemas de Comunicaciones y Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA). Cada carpeta tiene su propia documentación, y cada documento está en español (`ESP_`, el original) y en inglés (`ENG_`).
 
 ---
 
@@ -19,12 +19,12 @@ Trabajos prácticos, guías de laboratorio y ejercicios usados como docente de e
 | [Laboratorio de modulador AM](Communication_Systems/AM_Modulator_Lab/README_ESP.md) | Modulador de bajo nivel con oscilador Colpitts | LTspice |
 | [FM, PM y receptor superheterodino](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ESP.md) | Unidad completa con guías resueltas y modelos de práctica | Word, PDF |
 
-### AMESEA
+### Ensayos de circuitos analógicos (AMESEA)
 
 | Proyecto | Descripción | Herramientas |
 | :--- | :--- | :--- |
-| [Guías de laboratorio de mediciones](AMESEA/Measurement_Lab_Guides/README_ESP.md) | Multímetros, teoremas de circuitos, voltímetros de alterna y osciloscopios | Word, PDF |
-| [Análisis de circuitos](AMESEA/Circuit_Analysis/README_ESP.md) | Redes de resistencias, nodos, superposición, capacitores y alterna | PDF |
+| [Guías de laboratorio de mediciones](Analog_Circuit_Testing/Measurement_Lab_Guides/README_ESP.md) | Multímetros, teoremas de circuitos, voltímetros de alterna y osciloscopios | Word, PDF |
+| [Análisis de circuitos](Analog_Circuit_Testing/Circuit_Analysis/README_ESP.md) | Redes de resistencias, nodos, superposición, capacitores y alterna | PDF |
 
 ---
 

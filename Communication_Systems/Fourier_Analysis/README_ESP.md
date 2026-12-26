@@ -20,10 +20,10 @@
 
 | Archivo | Contenido |
 | :--- | :--- |
-| [TP_2024_Fourier_Series.pdf](TP_2024_Fourier_Series.pdf) | Series de ondas diente de sierra, cuadrada y triangular usando tabla, suma de ondas y espectro de potencia en dBm |
-| [Fourier_Series_Exercises.pdf](Fourier_Series_Exercises.pdf) | Efecto de un filtro de primer orden sobre los armónicos y el valor medio |
-| [TP2_2021_Fourier_Transform.pdf](TP2_2021_Fourier_Transform.pdf) | Transformada, frecuencias límite y producto por un coseno |
-| [Additional_Problems_2024.pdf](Additional_Problems_2024.pdf) | Densidad espectral de una exponencial decreciente, producto por un coseno y solapamiento de espectros |
+| [TP_2024_Fourier_Series.pdf](ESP_TP_2024_Fourier_Series.pdf) | Series de ondas diente de sierra, cuadrada y triangular usando tabla, suma de ondas y espectro de potencia en dBm |
+| [Fourier_Series_Exercises.pdf](ESP_Fourier_Series_Exercises.pdf) | Efecto de un filtro de primer orden sobre los armónicos y el valor medio |
+| [TP2_2021_Fourier_Transform.pdf](ESP_TP2_2021_Fourier_Transform.pdf) | Transformada, frecuencias límite y producto por un coseno |
+| [Additional_Problems_2024.pdf](ESP_Additional_Problems_2024.pdf) | Densidad espectral de una exponencial decreciente, producto por un coseno y solapamiento de espectros |
 
 ---
 
@@ -47,7 +47,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Fourier_Analysis
 ## Problemas Comunes
 1. **El espectro en dBm necesita una carga:** los ejercicios suponen 50 Ω. Con otra resistencia cambia la potencia de cada armónico.
 2. **No hay respuestas de los trabajos evaluados:** solo las guías de ejercicios marcadas como resueltas incluyen resultados.
-3. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+3. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 

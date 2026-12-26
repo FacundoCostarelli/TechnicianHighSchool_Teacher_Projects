@@ -33,11 +33,11 @@
 
 | Año | Archivos |
 | :--- | :--- |
-| 2022 | [Trabajo práctico 1](TP1_2nd_Term_2022.pdf) y [recuperatorio](TP1_2nd_Term_2022_Makeup.pdf) |
-| 2023 | [Trabajo práctico 1](TP1_2nd_Term_2023.pdf) |
-| 2024 | [Trabajo práctico 1](TP1_2nd_Term_2024.pdf) y [problemas adicionales](Exercises/AM_Additional_Problems_2024.pdf) |
-| 2025 | Trabajo práctico 1, [tema 1](TP1_2nd_Term_2025_Version_1.pdf) y [tema 2](TP1_2nd_Term_2025_Version_2.pdf) |
-| Ejercicios | [Receptores de AM](Exercises/AM_Receiver_Exercises.pdf) |
+| 2022 | [Trabajo práctico 1](ESP_TP1_2nd_Term_2022.pdf) y [recuperatorio](ESP_TP1_2nd_Term_2022_Makeup.pdf) |
+| 2023 | [Trabajo práctico 1](ESP_TP1_2nd_Term_2023.pdf) |
+| 2024 | [Trabajo práctico 1](ESP_TP1_2nd_Term_2024.pdf) y [problemas adicionales](Exercises/ESP_AM_Additional_Problems_2024.pdf) |
+| 2025 | Trabajo práctico 1, [tema 1](ESP_TP1_2nd_Term_2025_Version_1.pdf) y [tema 2](ESP_TP1_2nd_Term_2025_Version_2.pdf) |
+| Ejercicios | [Receptores de AM](Exercises/ESP_AM_Receiver_Exercises.pdf) |
 
 ---
 
@@ -60,7 +60,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/AM_Modulation_Th
 
 ## Problemas Comunes
 1. **No hay respuestas de los trabajos evaluados:** solo las guías de ejercicios marcadas como resueltas incluyen resultados.
-2. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+2. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 

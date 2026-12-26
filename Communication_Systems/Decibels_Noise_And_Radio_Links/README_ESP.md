@@ -2,7 +2,7 @@
 
 **Descripción Breve:** Trabajos prácticos y ejercicios de 2021 a 2026 sobre balances de potencia en sistemas de comunicaciones: decibeles, ruido térmico, índice de ruido, relación señal a ruido y atenuación del canal.
 
-![Radioenlace con las ganancias del receptor](Images/Radio_Link.png)
+![Radioenlace con las ganancias del receptor](Images/ESP_Radio_Link.png)
 
 ---
 
@@ -56,13 +56,13 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Decibels_Noise_A
 ```
 
 2. Abrir el PDF del trabajo, o la versión `.docx` para adaptarlo.
-3. Empezar por `Exercises/Decibel_Formula_Sheet.pdf` y después resolver los ejercicios de repaso.
+3. Empezar por `Exercises/ESP_Decibel_Formula_Sheet.pdf` y después resolver los ejercicios de repaso.
 
 ---
 
 ## Problemas Comunes
 1. **No hay respuestas de los trabajos evaluados:** solo las guías de ejercicios marcadas como resueltas incluyen resultados.
-2. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+2. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 

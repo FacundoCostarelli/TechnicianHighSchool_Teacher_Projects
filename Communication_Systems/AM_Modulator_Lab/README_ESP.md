@@ -36,13 +36,13 @@
 
 | Archivo | Contenido |
 | :--- | :--- |
-| [TP2_2nd_Term_2022](TP2_2nd_Term_2022.pdf) | Versión con micrófono |
-| [TP2_2nd_Term_2023_2025](TP2_2nd_Term_2023_2025.pdf) | Versión usada de 2023 a 2025 |
-| [TP3_2026_Low_Level_AM_Modulator](TP3_2026_Low_Level_AM_Modulator.pdf) | Versión ampliada, con teoría de osciladores |
+| [TP2_2nd_Term_2022](ESP_TP2_2nd_Term_2022.pdf) | Versión con micrófono |
+| [TP2_2nd_Term_2023_2025](ESP_TP2_2nd_Term_2023_2025.pdf) | Versión usada de 2023 a 2025 |
+| [TP3_2026_Low_Level_AM_Modulator](ESP_TP3_2026_Low_Level_AM_Modulator.pdf) | Versión ampliada, con teoría de osciladores |
 | [Schematics](Schematics) | Circuito con y sin micrófono |
 | [Simulation](Simulation) | Plantilla de LTspice |
 
-![Modulador con micrófono](Images/Colpitts_With_Microphone.png)
+![Modulador con micrófono](Images/ESP_Colpitts_With_Microphone.png)
 
 ---
 
@@ -70,7 +70,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/AM_Modulator_Lab
 1. **La simulación no corre tal como está publicada:** los valores están vacíos a propósito, porque los calcula el estudiante.
 2. **El oscilador no arranca en LTspice:** darle una perturbación inicial, por ejemplo con una fuente que suba desde cero.
 3. **La frecuencia es menor que la calculada:** el protoboard y el transistor agregan capacidad al tanque.
-4. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+4. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Brief Description:** Complete 2026 unit on angle modulation: formula sheet, plots, exercise guides with step-by-step solutions, five practice models and the final assignment, which also covers the AM superheterodyne receiver.
 
-![FM signal in the time domain](Images/FM_Time_Domain.png)
+![FM signal in the time domain](Images/ENG_FM_Time_Domain.png)
 
 ---
 
@@ -34,13 +34,13 @@
 
 | Material | Content |
 | :--- | :--- |
-| [FM_PM_Formula_Sheet](FM_PM_Formula_Sheet.pdf) | Formulas and Bessel table |
-| [FM_PM_Plots_And_Slides](Exercise_Guides/FM_PM_Plots_And_Slides.pdf) | Time and spectrum plots for class |
-| [FM_PM_Exercise_Guide](Exercise_Guides/FM_PM_Exercise_Guide.pdf) | 12 exercises and questionnaire, with a [solved version](Exercise_Guides/FM_PM_Exercise_Guide_Solved.pdf) |
-| [Guide 1](Exercise_Guides/FM_PM_Guide_1_Solved.pdf) | 18 solved exercises: deviation, index and FM compared with PM |
-| [Guide 2](Exercise_Guides/FM_PM_Guide_2_Solved.pdf) | 26 solved exercises: spectrum, generation and reception |
+| [FM_PM_Formula_Sheet](ENG_FM_PM_Formula_Sheet.pdf) | Formulas and Bessel table |
+| [FM_PM_Plots_And_Slides](Exercise_Guides/ENG_FM_PM_Plots_And_Slides.pdf) | Time and spectrum plots for class |
+| [FM_PM_Exercise_Guide](Exercise_Guides/ENG_FM_PM_Exercise_Guide.pdf) | 12 exercises and questionnaire, with a [solved version](Exercise_Guides/ENG_FM_PM_Exercise_Guide_Solved.pdf) |
+| [Guide 1](Exercise_Guides/ENG_FM_PM_Guide_1_Solved.pdf) | 18 solved exercises: deviation, index and FM compared with PM |
+| [Guide 2](Exercise_Guides/ENG_FM_PM_Guide_2_Solved.pdf) | 26 solved exercises: spectrum, generation and reception |
 | [Practice_Models](Practice_Models) | Five models to prepare the assignment |
-| [Version A](TP4_2026_Version_A.pdf) and [version B](TP4_2026_Version_B.pdf) | Assignment 4, October 2026 |
+| [Version A](ENG_TP4_2026_Version_A.pdf) and [version B](ENG_TP4_2026_Version_B.pdf) | Assignment 4, October 2026 |
 
 ---
 
@@ -64,7 +64,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/FM_PM_And_Superh
 ## Common Issues
 1. **The real bandwidth is not equal to the Carson value:** Carson is an approximation. The guides compare both.
 2. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
-3. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

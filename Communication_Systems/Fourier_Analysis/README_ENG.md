@@ -20,10 +20,10 @@
 
 | File | Content |
 | :--- | :--- |
-| [TP_2024_Fourier_Series.pdf](TP_2024_Fourier_Series.pdf) | Series of sawtooth, square and triangular waves using a table, sum of waveforms and power spectrum in dBm |
-| [Fourier_Series_Exercises.pdf](Fourier_Series_Exercises.pdf) | Effect of a first-order filter on the harmonics and on the mean value |
-| [TP2_2021_Fourier_Transform.pdf](TP2_2021_Fourier_Transform.pdf) | Transform, band limits and product by a cosine |
-| [Additional_Problems_2024.pdf](Additional_Problems_2024.pdf) | Spectral density of a decaying exponential, product by a cosine and spectral overlap |
+| [TP_2024_Fourier_Series.pdf](ENG_TP_2024_Fourier_Series.pdf) | Series of sawtooth, square and triangular waves using a table, sum of waveforms and power spectrum in dBm |
+| [Fourier_Series_Exercises.pdf](ENG_Fourier_Series_Exercises.pdf) | Effect of a first-order filter on the harmonics and on the mean value |
+| [TP2_2021_Fourier_Transform.pdf](ENG_TP2_2021_Fourier_Transform.pdf) | Transform, band limits and product by a cosine |
+| [Additional_Problems_2024.pdf](ENG_Additional_Problems_2024.pdf) | Spectral density of a decaying exponential, product by a cosine and spectral overlap |
 
 ---
 
@@ -47,7 +47,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Fourier_Analysis
 ## Common Issues
 1. **The spectrum in dBm requires a load:** the exercises assume 50 Ω. With another resistance, the power of each harmonic changes.
 2. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
-3. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

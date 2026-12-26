@@ -1,6 +1,6 @@
 # Circuit Analysis
 
-**Brief Description:** Assignments and exercises of the course Analysis, Measurement and Testing of Analog Electronic Systems (AMESEA): energy and resistivity, resistor networks, node analysis, superposition, Thévenin and Norton, capacitors and alternating current.
+**Brief Description:** Assignments and exercises of the course Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA): energy and resistivity, resistor networks, node analysis, superposition, Thévenin and Norton, capacitors and alternating current.
 
 ![Node analysis exercises](Images/Node_Analysis.png)
 
@@ -22,13 +22,13 @@
 
 | File | Content |
 | :--- | :--- |
-| [TP0_DC_Circuit_Analysis](TP0_DC_Circuit_Analysis.pdf) | Thévenin, Norton, capacitor networks and transients |
-| [TP1_2025_1st_Bimester](TP1_2025_1st_Bimester.pdf) | Resistance of a wire coil, energy, electric force and field, circuits |
-| [Energy_And_Resistivity](Exercises/Energy_And_Resistivity.pdf) | Work, energy, power and resistivity |
-| [Resistor_Networks](Exercises/Resistor_Networks.pdf) | Voltage, current, power and heat in resistor groups |
-| [Node_Analysis](Exercises/Node_Analysis.pdf) | Circuits with voltage and current sources, maximum power transfer |
-| [Superposition](Exercises/Superposition.pdf) | Circuits with several sources |
-| [AC_Circuits](Exercises/AC_Circuits.pdf) | Impedance and RL circuits in alternating current |
+| [TP0_DC_Circuit_Analysis](ENG_TP0_DC_Circuit_Analysis.pdf) | Thévenin, Norton, capacitor networks and transients |
+| [TP1_2025_1st_Bimester](ENG_TP1_2025_1st_Bimester.pdf) | Resistance of a wire coil, energy, electric force and field, circuits |
+| [Energy_And_Resistivity](Exercises/ENG_Energy_And_Resistivity.pdf) | Work, energy, power and resistivity |
+| [Resistor_Networks](Exercises/ENG_Resistor_Networks.pdf) | Voltage, current, power and heat in resistor groups |
+| [Node_Analysis](Exercises/ENG_Node_Analysis.pdf) | Circuits with voltage and current sources, maximum power transfer |
+| [Superposition](Exercises/ENG_Superposition.pdf) | Circuits with several sources |
+| [AC_Circuits](Exercises/ENG_AC_Circuits.pdf) | Impedance and RL circuits in alternating current |
 
 ---
 
@@ -43,7 +43,7 @@
 
 ```bash
 git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Projects.git
-cd "TechnicianHighSchool_Teacher_Projects/AMESEA/Circuit_Analysis"
+cd "TechnicianHighSchool_Teacher_Projects/Analog_Circuit_Testing/Circuit_Analysis"
 ```
 
 2. Solve each exercise by hand and check it with a simulation.
@@ -52,7 +52,7 @@ cd "TechnicianHighSchool_Teacher_Projects/AMESEA/Circuit_Analysis"
 
 ## Common Issues
 1. **There are no answer keys:** simulate the circuit to check the result.
-2. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+2. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

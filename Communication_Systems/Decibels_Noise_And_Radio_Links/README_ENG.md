@@ -2,7 +2,7 @@
 
 **Brief Description:** Assignments and exercises from 2021 to 2026 about power budgets in communication systems: decibels, thermal noise, noise figure, signal-to-noise ratio and channel attenuation.
 
-![Radio link with receiver gains](Images/Radio_Link.png)
+![Radio link with receiver gains](Images/ENG_Radio_Link.png)
 
 ---
 
@@ -56,13 +56,13 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Decibels_Noise_A
 ```
 
 2. Open the PDF of the assignment, or the `.docx` version to adapt it.
-3. Start with `Exercises/Decibel_Formula_Sheet.pdf` and then solve the review exercises.
+3. Start with `Exercises/ENG_Decibel_Formula_Sheet.pdf` and then solve the review exercises.
 
 ---
 
 ## Common Issues
 1. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
-2. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+2. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

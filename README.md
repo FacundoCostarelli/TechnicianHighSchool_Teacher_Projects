@@ -2,7 +2,7 @@
 
 **English** | [Español](README_ESP.md)
 
-Assignments, laboratory guides and exercises used as an electronics teacher at Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), in the courses Communication Systems and Analysis, Measurement and Testing of Analog Electronic Systems (AMESEA). Every folder has its own documentation in English and Spanish. The documents themselves are in Spanish.
+Assignments, laboratory guides and exercises used as an electronics teacher at Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), in the courses Communication Systems and Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA). Every folder has its own documentation, and every document has an English version (`ENG_`) and the original in Spanish (`ESP_`).
 
 ---
 
@@ -19,12 +19,12 @@ Assignments, laboratory guides and exercises used as an electronics teacher at I
 | [AM modulator lab](Communication_Systems/AM_Modulator_Lab/README_ENG.md) | Low-level modulator with Colpitts oscillator | LTspice |
 | [FM, PM and superheterodyne receiver](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ENG.md) | Complete unit with solved guides and practice models | Word, PDF |
 
-### AMESEA
+### Analog circuit testing (AMESEA)
 
 | Project | Description | Tools |
 | :--- | :--- | :--- |
-| [Measurement lab guides](AMESEA/Measurement_Lab_Guides/README_ENG.md) | Multimeters, circuit theorems, AC voltmeters and oscilloscopes | Word, PDF |
-| [Circuit analysis](AMESEA/Circuit_Analysis/README_ENG.md) | Resistor networks, nodes, superposition, capacitors and AC | PDF |
+| [Measurement lab guides](Analog_Circuit_Testing/Measurement_Lab_Guides/README_ENG.md) | Multimeters, circuit theorems, AC voltmeters and oscilloscopes | Word, PDF |
+| [Circuit analysis](Analog_Circuit_Testing/Circuit_Analysis/README_ENG.md) | Resistor networks, nodes, superposition, capacitors and AC | PDF |
 
 ---
 

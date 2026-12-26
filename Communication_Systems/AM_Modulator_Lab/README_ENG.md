@@ -36,13 +36,13 @@
 
 | File | Content |
 | :--- | :--- |
-| [TP2_2nd_Term_2022](TP2_2nd_Term_2022.pdf) | Version with microphone |
-| [TP2_2nd_Term_2023_2025](TP2_2nd_Term_2023_2025.pdf) | Version used from 2023 to 2025 |
-| [TP3_2026_Low_Level_AM_Modulator](TP3_2026_Low_Level_AM_Modulator.pdf) | Extended version, with theory about oscillators |
+| [TP2_2nd_Term_2022](ENG_TP2_2nd_Term_2022.pdf) | Version with microphone |
+| [TP2_2nd_Term_2023_2025](ENG_TP2_2nd_Term_2023_2025.pdf) | Version used from 2023 to 2025 |
+| [TP3_2026_Low_Level_AM_Modulator](ENG_TP3_2026_Low_Level_AM_Modulator.pdf) | Extended version, with theory about oscillators |
 | [Schematics](Schematics) | Circuit with and without microphone |
 | [Simulation](Simulation) | LTspice template |
 
-![Modulator with microphone](Images/Colpitts_With_Microphone.png)
+![Modulator with microphone](Images/ENG_Colpitts_With_Microphone.png)
 
 ---
 
@@ -70,7 +70,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/AM_Modulator_Lab
 1. **The simulation does not run as published:** the values are left blank on purpose, because the student has to calculate them.
 2. **The oscillator does not start in LTspice:** give it an initial disturbance, for example with a supply that rises from zero.
 3. **The frequency is lower than calculated:** the breadboard and the transistor add capacitance to the tank.
-4. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+4. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

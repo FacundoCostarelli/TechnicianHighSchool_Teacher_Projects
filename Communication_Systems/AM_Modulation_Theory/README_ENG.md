@@ -33,11 +33,11 @@
 
 | Year | Files |
 | :--- | :--- |
-| 2022 | [Assignment 1](TP1_2nd_Term_2022.pdf) and [makeup](TP1_2nd_Term_2022_Makeup.pdf) |
-| 2023 | [Assignment 1](TP1_2nd_Term_2023.pdf) |
-| 2024 | [Assignment 1](TP1_2nd_Term_2024.pdf) and [additional problems](Exercises/AM_Additional_Problems_2024.pdf) |
-| 2025 | Assignment 1, [version 1](TP1_2nd_Term_2025_Version_1.pdf) and [version 2](TP1_2nd_Term_2025_Version_2.pdf) |
-| Exercises | [AM receivers](Exercises/AM_Receiver_Exercises.pdf) |
+| 2022 | [Assignment 1](ENG_TP1_2nd_Term_2022.pdf) and [makeup](ENG_TP1_2nd_Term_2022_Makeup.pdf) |
+| 2023 | [Assignment 1](ENG_TP1_2nd_Term_2023.pdf) |
+| 2024 | [Assignment 1](ENG_TP1_2nd_Term_2024.pdf) and [additional problems](Exercises/ENG_AM_Additional_Problems_2024.pdf) |
+| 2025 | Assignment 1, [version 1](ENG_TP1_2nd_Term_2025_Version_1.pdf) and [version 2](ENG_TP1_2nd_Term_2025_Version_2.pdf) |
+| Exercises | [AM receivers](Exercises/ENG_AM_Receiver_Exercises.pdf) |
 
 ---
 
@@ -60,7 +60,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/AM_Modulation_Th
 
 ## Common Issues
 1. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
-2. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+2. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

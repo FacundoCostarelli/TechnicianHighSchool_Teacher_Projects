@@ -2,7 +2,7 @@
 
 **Descripción Breve:** Trabajos de laboratorio para diseñar, simular, armar y medir filtros pasivos y activos, y trazar su respuesta en frecuencia. Cada grupo recibe su tipo de filtro, frecuencia de corte y señales de prueba.
 
-![Bancos de medición de los filtros pasa bajos y pasa altos](Images/Filter_Test_Benches.png)
+![Bancos de medición de los filtros pasa bajos y pasa altos](Images/ESP_Filter_Test_Benches.png)
 
 ---
 
@@ -26,19 +26,19 @@ Diseñar un filtro RC, simularlo en LTspice, armarlo y comparar los valores calc
 
 | Grupo | Filtro | Corte | Onda cuadrada |
 | :---: | :--- | :---: | :--- |
-| [1](Passive_Filters/Group_Data/Group_1.pdf) | Pasa bajos | 5 kHz | 4 y 10 kHz |
-| [2](Passive_Filters/Group_Data/Group_2.pdf) | Pasa altos | 5 kHz | 0,5 y 10 kHz |
-| [3](Passive_Filters/Group_Data/Group_3.pdf) | Pasa bajos | 10 kHz | 1 y 15 kHz |
-| [4](Passive_Filters/Group_Data/Group_4.pdf) | Pasa altos | 10 kHz | 1 y 20 kHz |
+| [1](Passive_Filters/Group_Data/ESP_Group_1.pdf) | Pasa bajos | 5 kHz | 4 y 10 kHz |
+| [2](Passive_Filters/Group_Data/ESP_Group_2.pdf) | Pasa altos | 5 kHz | 0,5 y 10 kHz |
+| [3](Passive_Filters/Group_Data/ESP_Group_3.pdf) | Pasa bajos | 10 kHz | 1 y 15 kHz |
+| [4](Passive_Filters/Group_Data/ESP_Group_4.pdf) | Pasa altos | 10 kHz | 1 y 20 kHz |
 
-- [TP2_2023](Passive_Filters/TP2_2023.pdf) y [TP2_2026_Assignment](Passive_Filters/TP2_2026_Assignment.pdf): dos versiones de la consigna.
-- [Simulation_Report_Guidelines](Passive_Filters/Simulation_Report_Guidelines.pdf): pautas para presentar el informe de simulación.
+- [TP2_2023](Passive_Filters/ESP_TP2_2023.pdf) y [TP2_2026_Assignment](Passive_Filters/ESP_TP2_2026_Assignment.pdf): dos versiones de la consigna.
+- [Simulation_Report_Guidelines](Passive_Filters/ESP_Simulation_Report_Guidelines.pdf): pautas para presentar el informe de simulación.
 
 ---
 
 ## Filtros activos
 
-[TP2_2024_Active_Filters](Active_Filters/TP2_2024_Active_Filters.pdf): diseño de un filtro activo con la ganancia, frecuencia de corte y tipo dados a cada grupo, armado en protoboard, medición y curva del módulo en dB sobre eje logarítmico.
+[TP2_2024_Active_Filters](Active_Filters/ESP_TP2_2024_Active_Filters.pdf): diseño de un filtro activo con la ganancia, frecuencia de corte y tipo dados a cada grupo, armado en protoboard, medición y curva del módulo en dB sobre eje logarítmico.
 
 ---
 
@@ -77,7 +77,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Filters_Lab"
 ## Problemas Comunes
 1. **El ejemplo muestra una respuesta temporal:** está configurado como análisis transitorio (`.tran 10ms`). Para el diagrama de Bode, reemplazar esa directiva por un análisis `.ac`. La fuente ya tiene definida su amplitud AC.
 2. **El corte medido no coincide con el calculado:** usar el valor real de los componentes y considerar la resistencia de salida del generador.
-3. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+3. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 

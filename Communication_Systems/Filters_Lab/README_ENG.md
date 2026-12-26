@@ -2,7 +2,7 @@
 
 **Brief Description:** Laboratory assignments to design, simulate, build and measure passive and active filters, and to plot their frequency response. Each group receives its own filter type, cutoff frequency and test signals.
 
-![Test benches for the low-pass and high-pass filters](Images/Filter_Test_Benches.png)
+![Test benches for the low-pass and high-pass filters](Images/ENG_Filter_Test_Benches.png)
 
 ---
 
@@ -26,19 +26,19 @@ Design an RC filter, simulate it in LTspice, build it and compare calculated, si
 
 | Group | Filter | Cutoff | Square wave |
 | :---: | :--- | :---: | :--- |
-| [1](Passive_Filters/Group_Data/Group_1.pdf) | Low-pass | 5 kHz | 4 and 10 kHz |
-| [2](Passive_Filters/Group_Data/Group_2.pdf) | High-pass | 5 kHz | 0.5 and 10 kHz |
-| [3](Passive_Filters/Group_Data/Group_3.pdf) | Low-pass | 10 kHz | 1 and 15 kHz |
-| [4](Passive_Filters/Group_Data/Group_4.pdf) | High-pass | 10 kHz | 1 and 20 kHz |
+| [1](Passive_Filters/Group_Data/ENG_Group_1.pdf) | Low-pass | 5 kHz | 4 and 10 kHz |
+| [2](Passive_Filters/Group_Data/ENG_Group_2.pdf) | High-pass | 5 kHz | 0.5 and 10 kHz |
+| [3](Passive_Filters/Group_Data/ENG_Group_3.pdf) | Low-pass | 10 kHz | 1 and 15 kHz |
+| [4](Passive_Filters/Group_Data/ENG_Group_4.pdf) | High-pass | 10 kHz | 1 and 20 kHz |
 
-- [TP2_2023](Passive_Filters/TP2_2023.pdf) and [TP2_2026_Assignment](Passive_Filters/TP2_2026_Assignment.pdf): two versions of the assignment.
-- [Simulation_Report_Guidelines](Passive_Filters/Simulation_Report_Guidelines.pdf): how to present the simulation report.
+- [TP2_2023](Passive_Filters/ENG_TP2_2023.pdf) and [TP2_2026_Assignment](Passive_Filters/ENG_TP2_2026_Assignment.pdf): two versions of the assignment.
+- [Simulation_Report_Guidelines](Passive_Filters/ENG_Simulation_Report_Guidelines.pdf): how to present the simulation report.
 
 ---
 
 ## Active filters
 
-[TP2_2024_Active_Filters](Active_Filters/TP2_2024_Active_Filters.pdf): design of an active filter with the gain, cutoff frequency and type given to each group, assembly on a breadboard, measurement and magnitude plot in dB on a logarithmic axis.
+[TP2_2024_Active_Filters](Active_Filters/ENG_TP2_2024_Active_Filters.pdf): design of an active filter with the gain, cutoff frequency and type given to each group, assembly on a breadboard, measurement and magnitude plot in dB on a logarithmic axis.
 
 ---
 
@@ -77,7 +77,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Filters_Lab"
 ## Common Issues
 1. **The example shows a time response:** it is set up as a transient analysis (`.tran 10ms`). For the Bode plot, replace that directive with an `.ac` analysis. The source already has its AC amplitude set.
 2. **The measured cutoff differs from the calculated one:** use the real value of the components and consider the output resistance of the generator.
-3. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

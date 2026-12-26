@@ -2,7 +2,7 @@
 
 **Descripción Breve:** Unidad completa de 2026 sobre modulación angular: hoja de fórmulas, gráficos, guías de ejercicios con resolución paso a paso, cinco modelos de práctica y el trabajo final, que incluye además el receptor superheterodino de AM.
 
-![Señal de FM en el tiempo](Images/FM_Time_Domain.png)
+![Señal de FM en el tiempo](Images/ESP_FM_Time_Domain.png)
 
 ---
 
@@ -34,13 +34,13 @@
 
 | Material | Contenido |
 | :--- | :--- |
-| [FM_PM_Formula_Sheet](FM_PM_Formula_Sheet.pdf) | Fórmulas y tabla de Bessel |
-| [FM_PM_Plots_And_Slides](Exercise_Guides/FM_PM_Plots_And_Slides.pdf) | Gráficos en el tiempo y en frecuencia para la clase |
-| [FM_PM_Exercise_Guide](Exercise_Guides/FM_PM_Exercise_Guide.pdf) | 12 ejercicios y cuestionario, con [versión resuelta](Exercise_Guides/FM_PM_Exercise_Guide_Solved.pdf) |
-| [Guía 1](Exercise_Guides/FM_PM_Guide_1_Solved.pdf) | 18 ejercicios resueltos: desviación, índice y FM comparada con PM |
-| [Guía 2](Exercise_Guides/FM_PM_Guide_2_Solved.pdf) | 26 ejercicios resueltos: espectro, generación y recepción |
+| [FM_PM_Formula_Sheet](ESP_FM_PM_Formula_Sheet.pdf) | Fórmulas y tabla de Bessel |
+| [FM_PM_Plots_And_Slides](Exercise_Guides/ESP_FM_PM_Plots_And_Slides.pdf) | Gráficos en el tiempo y en frecuencia para la clase |
+| [FM_PM_Exercise_Guide](Exercise_Guides/ESP_FM_PM_Exercise_Guide.pdf) | 12 ejercicios y cuestionario, con [versión resuelta](Exercise_Guides/ESP_FM_PM_Exercise_Guide_Solved.pdf) |
+| [Guía 1](Exercise_Guides/ESP_FM_PM_Guide_1_Solved.pdf) | 18 ejercicios resueltos: desviación, índice y FM comparada con PM |
+| [Guía 2](Exercise_Guides/ESP_FM_PM_Guide_2_Solved.pdf) | 26 ejercicios resueltos: espectro, generación y recepción |
 | [Practice_Models](Practice_Models) | Cinco modelos para preparar el trabajo |
-| [Tema A](TP4_2026_Version_A.pdf) y [tema B](TP4_2026_Version_B.pdf) | Trabajo práctico 4, octubre de 2026 |
+| [Tema A](ESP_TP4_2026_Version_A.pdf) y [tema B](ESP_TP4_2026_Version_B.pdf) | Trabajo práctico 4, octubre de 2026 |
 
 ---
 
@@ -64,7 +64,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/FM_PM_And_Superh
 ## Problemas Comunes
 1. **El ancho de banda real no es igual al de Carson:** Carson es una aproximación. Las guías comparan ambos.
 2. **No hay respuestas de los trabajos evaluados:** solo las guías de ejercicios marcadas como resueltas incluyen resultados.
-3. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+3. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 
