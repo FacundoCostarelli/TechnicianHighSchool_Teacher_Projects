@@ -70,7 +70,7 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 ---
 
 ## Authors
-- Adrián Darío Rosa
+- Eng. and Prof. Adrián Darío Rosa
 - Facundo Costarelli: teacher of AMESEA in 2025
 
 ---

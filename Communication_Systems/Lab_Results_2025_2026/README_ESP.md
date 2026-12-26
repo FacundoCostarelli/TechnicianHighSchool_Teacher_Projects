@@ -126,7 +126,7 @@ Este proyecto está licenciado bajo la Licencia Pública General GNU v3.0. Ver e
 ## Autores
 - Facundo Costarelli: resumen. Docente de Sistemas de Comunicaciones desde 2022
 - Estudiantes de 5.º año de 2025 y 2026: circuitos, mediciones y fotografías. Sus nombres se omiten para proteger su privacidad.
-- Carolina Castiglione (2025) y Germán Lenne (2026): docentes del curso
+- Ing. y Prof. Carolina Castiglione (2025) e Ing. y Prof. Germán Lenne (2026): docentes del curso
 
 ---
 
