@@ -46,6 +46,12 @@ Diseñar un filtro RC, simularlo en LTspice, armarlo y comparar los valores calc
 
 [Band_Pass_Frequency_Response.asc](Simulation/Band_Pass_Frequency_Response.asc): ejemplo en LTspice de una red RC pasa banda (100 nF, 5,6 kΩ, 47 kΩ, 1 nF) excitada por una onda cuadrada de ±5 V con período de 2 ms.
 
+Videos tutoriales grabados para este laboratorio:
+
+- [Tutorial básico de LTspice: respuesta de salida con entrada senoidal](https://youtu.be/x3BXIxUsyPs)
+- [Tutorial básico de LTspice: respuesta de salida con entrada cuadrada](https://youtu.be/6d8fu5c9unA)
+- [Tutorial básico de LTspice: respuesta en frecuencia](https://youtu.be/Yu4wT1yEgn0)
+
 ---
 
 ## Instalación y Uso

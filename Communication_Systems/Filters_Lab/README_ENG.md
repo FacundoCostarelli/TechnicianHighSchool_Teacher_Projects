@@ -46,6 +46,12 @@ Design an RC filter, simulate it in LTspice, build it and compare calculated, si
 
 [Band_Pass_Frequency_Response.asc](Simulation/Band_Pass_Frequency_Response.asc): LTspice example of a band-pass RC network (100 nF, 5.6 kΩ, 47 kΩ, 1 nF) driven by a ±5 V square wave with a period of 2 ms.
 
+Video tutorials recorded for this lab (in Spanish):
+
+- [Basic LTspice tutorial: output response to a sine input](https://youtu.be/x3BXIxUsyPs)
+- [Basic LTspice tutorial: output response to a square input](https://youtu.be/6d8fu5c9unA)
+- [Basic LTspice tutorial: frequency response](https://youtu.be/Yu4wT1yEgn0)
+
 ---
 
 ## Installation and Usage
