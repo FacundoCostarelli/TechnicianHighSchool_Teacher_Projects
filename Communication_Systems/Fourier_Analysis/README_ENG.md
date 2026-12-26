@@ -1,6 +1,6 @@
 # Fourier Analysis
 
-**Brief Description:** Exercises about Fourier series and transform applied to communications: signal spectrum, power spectrum, filtering of harmonics and multiplication by a carrier. Material from 2021 and 2024.
+**Brief Description:** Exercises about Fourier series and transform applied to communications: signal spectrum, power spectrum, filtering of harmonics and multiplication by a carrier. Assignments, midterm exams and solutions from 2021 to 2024.
 
 ---
 
@@ -24,6 +24,11 @@
 | [Fourier_Series_Exercises.pdf](ENG_Fourier_Series_Exercises.pdf) | Effect of a first-order filter on the harmonics and on the mean value |
 | [TP2_2021_Fourier_Transform.pdf](ENG_TP2_2021_Fourier_Transform.pdf) | Transform, band limits and product by a cosine |
 | [Additional_Problems_2024.pdf](ENG_Additional_Problems_2024.pdf) | Spectral density of a decaying exponential, product by a cosine and spectral overlap |
+| [Fourier_Analysis_Of_Noisy_Signals.pdf](ENG_Fourier_Analysis_Of_Noisy_Signals.pdf) | How the spectrum recovers a signal hidden by noise |
+| 1st-term midterm 2022 | [Exam](Exams/ENG_Midterm_1st_Term_2022.pdf) and [makeup](Exams/ENG_Midterm_1st_Term_2022_Makeup.pdf) |
+| 1st-term midterm 2023 | [Versions 1 and 2](Exams/ENG_Midterm_1st_Term_2023.pdf) |
+| 1st-term makeup 2023 and 2024 | [Exam](Exams/ENG_Midterm_1st_Term_2023_2024_Makeup.pdf) and [solution](Exams/ENG_Midterm_1st_Term_2023_2024_Makeup_Solution.pdf) |
+| 1st-term midterm 2024 | [Exam](Exams/ENG_Midterm_1st_Term_2024.pdf) |
 
 ---
 
@@ -46,8 +51,10 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Fourier_Analysis
 
 ## Common Issues
 1. **The spectrum in dBm requires a load:** the exercises assume 50 Ω. With another resistance, the power of each harmonic changes.
-2. **Not every assignment has an answer key:** only the files with `Solution` or `Solved` in the name include results.
-3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
+2. **One exam covers two years:** the files named `2023_2024` were used in both courses.
+3. **Not every assignment has an answer key:** only the files with `Solution` or `Solved` in the name include results.
+4. **Some solutions were written by hand in class:** they are published as typed versions with the values calculated again, so they can differ in format from the original.
+5. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

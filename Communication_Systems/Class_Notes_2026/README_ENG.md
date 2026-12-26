@@ -81,6 +81,8 @@ Every class has a PDF and an editable `.docx` file.
 | 34 | [FM generation](5_FM_And_PM/ENG_Class_34_FM_Generation.pdf) |
 | 35 | [FM reception](5_FM_And_PM/ENG_Class_35_FM_Reception.pdf) |
 
+The [formula summary](ENG_Formula_Summary.pdf) gathers the most used expressions of the course on one page.
+
 Digital modulation has its own folder, with notes and slides: [Digital_Modulation](../Digital_Modulation/README_ENG.md).
 
 ---

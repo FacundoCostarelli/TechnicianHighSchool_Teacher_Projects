@@ -14,11 +14,11 @@ Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resol
 | :--- | :--- | :--- |
 | [Apuntes de clase 2026](Communication_Systems/Class_Notes_2026/README_ESP.md) | Teoría, ejemplos resueltos y ejercicios de todo el curso, clase por clase | Word, PDF |
 | [Decibeles, ruido y radioenlaces](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ESP.md) | Balances de potencia, índice de ruido y relación señal a ruido, 2021 a 2026 | Word, PDF |
-| [Análisis de Fourier](Communication_Systems/Fourier_Analysis/README_ESP.md) | Series, transformada y espectro de potencia | PDF |
+| [Análisis de Fourier](Communication_Systems/Fourier_Analysis/README_ESP.md) | Series, transformada y espectro de potencia, con parciales | Word, PDF |
 | [Laboratorio de filtros](Communication_Systems/Filters_Lab/README_ESP.md) | Filtros pasivos y activos: diseño, simulación y medición | LTspice |
 | [Teoría de modulación AM](Communication_Systems/AM_Modulation_Theory/README_ESP.md) | Parciales, trabajos y resoluciones: índice de modulación, espectro, potencia y receptores | Word, PDF |
 | [Laboratorio de modulador AM](Communication_Systems/AM_Modulator_Lab/README_ESP.md) | Modulador de bajo nivel con oscilador Colpitts | LTspice |
-| [FM, PM y receptor superheterodino](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ESP.md) | Unidad completa con guías resueltas y modelos de práctica | Word, PDF |
+| [FM, PM y receptor superheterodino](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ESP.md) | Unidad completa con guías resueltas, modelos de práctica y exámenes | Word, PDF |
 | [Modulación digital](Communication_Systems/Digital_Modulation/README_ESP.md) | Cinco clases con apunte y presentación, y 20 ejercicios resueltos | Word, PowerPoint |
 | [Resultados de laboratorio 2025 y 2026](Communication_Systems/Lab_Results_2025_2026/README_ESP.md) | Mediciones, formas de onda y placas de los laboratorios de filtros y AM | CSV |
 
@@ -28,6 +28,7 @@ Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resol
 | :--- | :--- | :--- |
 | [Guías de laboratorio de mediciones](Analog_Circuit_Testing/Measurement_Lab_Guides/README_ESP.md) | Multímetros, teoremas de circuitos, voltímetros de alterna y osciloscopios | Word, PDF |
 | [Análisis de circuitos](Analog_Circuit_Testing/Circuit_Analysis/README_ESP.md) | Redes de resistencias, nodos, superposición, capacitores y alterna | PDF |
+| [Exámenes](Analog_Circuit_Testing/Exams/README_ESP.md) | Exámenes de 2024 y 2025, varios con resolución | Word, PDF |
 
 ---
 

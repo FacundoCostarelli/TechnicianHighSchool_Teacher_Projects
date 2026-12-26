@@ -25,6 +25,8 @@
 | [TP1_TP2_Ohm_Law_And_Meters](ESP_TP1_TP2_Ohm_Law_And_Meters.pdf) | Ley de Ohm, leyes de Kirchhoff y uso de voltímetro y amperímetro |
 | [TP3_Circuit_Theorems](ESP_TP3_Circuit_Theorems.pdf) | Superposición, Thévenin, Norton y máxima transferencia de potencia |
 | [TP4_AC_Voltmeters](ESP_TP4_AC_Voltmeters.pdf) | Voltímetro digital comparado con True RMS en ondas senoidal, cuadrada y triangular, y respuesta en frecuencia de 10 Hz a 10 kHz |
+| [AC_Voltmeters_Theory_And_Solved_Exercise](ESP_AC_Voltmeters_Theory_And_Solved_Exercise.pdf) | Cómo funcionan los voltímetros de valor medio, True RMS y analógicos, paso a paso, con un ejercicio resuelto |
+| [TP3_TP4_Calculated_Values](ESP_TP3_TP4_Calculated_Values.pdf) | Valores calculados para comparar con las mediciones de las guías 3 y 4 |
 | [TP5_Oscilloscopes](ESP_TP5_Oscilloscopes.pdf) | Tiempo de crecimiento, ancho de banda y puntas ×1 y ×10 |
 
 ---

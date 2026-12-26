@@ -1,6 +1,6 @@
 # FM, PM and Superheterodyne Receiver
 
-**Brief Description:** Complete 2026 unit on angle modulation: formula sheet, plots, exercise guides with step-by-step solutions, five practice models and the final assignment, which also covers the AM superheterodyne receiver.
+**Brief Description:** Complete 2026 unit on angle modulation: formula sheet, plots, exercise guides with step-by-step solutions, five practice models and the final assignment, which also covers the AM superheterodyne receiver. It also includes the second-term exams from 2022 to 2024.
 
 ![FM signal in the time domain](Images/ENG_FM_Time_Domain.png)
 
@@ -42,6 +42,11 @@
 | [Practice_Models](Practice_Models) | Five models to prepare the assignment |
 | [2nd-term guide 2025](Exercise_Guides/ENG_Exercise_Guide_2nd_Term_2025.pdf) | 16 exercises on FM and PM |
 | [Version A](ENG_TP4_2026_Version_A.pdf) and [version B](ENG_TP4_2026_Version_B.pdf) | Assignment 4, October 2026, with solutions for [version A](ENG_TP4_2026_Version_A_Solution.pdf) and [version B](ENG_TP4_2026_Version_B_Solution.pdf) |
+| [Varactor FM modulator](Exercise_Guides/ENG_Varactor_FM_Modulator_Solved.pdf) | Solved exercise: bias voltage, fine adjustment and frequency deviation |
+| 2nd-term midterm 2022 | [Exam](Exams/ENG_Midterm_2nd_Term_2022.pdf) and [makeup](Exams/ENG_Midterm_2nd_Term_2022_Makeup.pdf) |
+| 2nd-term midterm 2023 and 2024 | [Exam](Exams/ENG_Midterm_2nd_Term_2023_2024.pdf) with [solution](Exams/ENG_Midterm_2nd_Term_2023_2024_Solution.pdf), [makeup](Exams/ENG_Midterm_2nd_Term_2023_2024_Makeup.pdf) and [makeup 2023, version 2](Exams/ENG_Midterm_2nd_Term_2023_Makeup_Version_2.pdf) |
+| 2nd-term midterm, undated | [RFID, sampling and FM](Exams/ENG_Midterm_2nd_Term_RFID_Sampling_And_FM.pdf) |
+| Pending subject exams 2022 | [Exam](Exams/ENG_Pending_Subject_Exam_2022.pdf) and [December exam](Exams/ENG_Pending_Subject_Exam_December_2022.pdf): the whole course |
 
 ---
 
@@ -64,8 +69,10 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/FM_PM_And_Superh
 
 ## Common Issues
 1. **The real bandwidth is not equal to the Carson value:** Carson is an approximation. The guides compare both.
-2. **Not every assignment has an answer key:** only the files with `Solution` or `Solved` in the name include results.
-3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
+2. **One exam covers two years:** the files named `2023_2024` were used in both courses.
+3. **Not every assignment has an answer key:** only the files with `Solution` or `Solved` in the name include results.
+4. **Some solutions were written by hand in class:** they are published as typed versions with the values calculated again, so they can differ in format from the original.
+5. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 
@@ -86,6 +93,7 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 
 ## Authors
 - Eng. and Prof. Facundo Costarelli: teacher of Communication Systems since 2022
+- Eng. and Prof. Adrián Darío Rosa: teacher of Communication Systems in 2021, 2022, 2023 and 2024
 - Eng. and Prof. Carolina Castiglione: teacher of Communication Systems in 2025
 - Eng. and Prof. Germán Lenne: teacher of Communication Systems in 2026
 

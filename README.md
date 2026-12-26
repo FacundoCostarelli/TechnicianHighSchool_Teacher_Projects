@@ -14,11 +14,11 @@ Class notes, assignments, laboratory guides, exercises and solutions used as an 
 | :--- | :--- | :--- |
 | [Class notes 2026](Communication_Systems/Class_Notes_2026/README_ENG.md) | Theory, solved examples and exercises of the whole course, class by class | Word, PDF |
 | [Decibels, noise and radio links](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ENG.md) | Power budgets, noise figure and signal-to-noise ratio, 2021 to 2026 | Word, PDF |
-| [Fourier analysis](Communication_Systems/Fourier_Analysis/README_ENG.md) | Series, transform and power spectrum | PDF |
+| [Fourier analysis](Communication_Systems/Fourier_Analysis/README_ENG.md) | Series, transform and power spectrum, with midterm exams | Word, PDF |
 | [Filters lab](Communication_Systems/Filters_Lab/README_ENG.md) | Passive and active filters: design, simulation and measurement | LTspice |
 | [AM modulation theory](Communication_Systems/AM_Modulation_Theory/README_ENG.md) | Midterm exams, assignments and solutions: modulation index, spectrum, power and receivers | Word, PDF |
 | [AM modulator lab](Communication_Systems/AM_Modulator_Lab/README_ENG.md) | Low-level modulator with Colpitts oscillator | LTspice |
-| [FM, PM and superheterodyne receiver](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ENG.md) | Complete unit with solved guides and practice models | Word, PDF |
+| [FM, PM and superheterodyne receiver](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ENG.md) | Complete unit with solved guides, practice models and exams | Word, PDF |
 | [Digital modulation](Communication_Systems/Digital_Modulation/README_ENG.md) | Five classes with notes and slides, and 20 solved exercises | Word, PowerPoint |
 | [Lab results 2025 and 2026](Communication_Systems/Lab_Results_2025_2026/README_ENG.md) | Measurements, waveforms and boards of the filter and AM labs | CSV |
 
@@ -28,6 +28,7 @@ Class notes, assignments, laboratory guides, exercises and solutions used as an 
 | :--- | :--- | :--- |
 | [Measurement lab guides](Analog_Circuit_Testing/Measurement_Lab_Guides/README_ENG.md) | Multimeters, circuit theorems, AC voltmeters and oscilloscopes | Word, PDF |
 | [Circuit analysis](Analog_Circuit_Testing/Circuit_Analysis/README_ENG.md) | Resistor networks, nodes, superposition, capacitors and AC | PDF |
+| [Exams](Analog_Circuit_Testing/Exams/README_ENG.md) | Exams from 2024 and 2025, several with solutions | Word, PDF |
 
 ---
 

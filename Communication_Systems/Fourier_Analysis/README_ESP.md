@@ -1,6 +1,6 @@
 # Análisis de Fourier
 
-**Descripción Breve:** Ejercicios de series y transformada de Fourier aplicadas a comunicaciones: espectro de señales, espectro de potencia, filtrado de armónicos y multiplicación por una portadora. Material de 2021 y 2024.
+**Descripción Breve:** Ejercicios de series y transformada de Fourier aplicadas a comunicaciones: espectro de señales, espectro de potencia, filtrado de armónicos y multiplicación por una portadora. Trabajos, parciales y resoluciones de 2021 a 2024.
 
 ---
 
@@ -24,6 +24,11 @@
 | [Fourier_Series_Exercises.pdf](ESP_Fourier_Series_Exercises.pdf) | Efecto de un filtro de primer orden sobre los armónicos y el valor medio |
 | [TP2_2021_Fourier_Transform.pdf](ESP_TP2_2021_Fourier_Transform.pdf) | Transformada, frecuencias límite y producto por un coseno |
 | [Additional_Problems_2024.pdf](ESP_Additional_Problems_2024.pdf) | Densidad espectral de una exponencial decreciente, producto por un coseno y solapamiento de espectros |
+| [Fourier_Analysis_Of_Noisy_Signals.pdf](ESP_Fourier_Analysis_Of_Noisy_Signals.pdf) | Cómo el espectro permite recuperar una señal tapada por ruido |
+| Primer parcial 2022 | [Examen](Exams/ESP_Midterm_1st_Term_2022.pdf) y [recuperatorio](Exams/ESP_Midterm_1st_Term_2022_Makeup.pdf) |
+| Primer parcial 2023 | [Temas 1 y 2](Exams/ESP_Midterm_1st_Term_2023.pdf) |
+| Recuperatorio del primer parcial 2023 y 2024 | [Examen](Exams/ESP_Midterm_1st_Term_2023_2024_Makeup.pdf) y [resolución](Exams/ESP_Midterm_1st_Term_2023_2024_Makeup_Solution.pdf) |
+| Primer parcial 2024 | [Examen](Exams/ESP_Midterm_1st_Term_2024.pdf) |
 
 ---
 
@@ -46,8 +51,10 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Fourier_Analysis
 
 ## Problemas Comunes
 1. **El espectro en dBm necesita una carga:** los ejercicios suponen 50 Ω. Con otra resistencia cambia la potencia de cada armónico.
-2. **No todos los trabajos tienen respuestas:** solo los archivos con `Solution` o `Solved` en el nombre incluyen resultados.
-3. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
+2. **Un mismo examen corresponde a dos años:** los archivos con `2023_2024` en el nombre se usaron en los dos cursos.
+3. **No todos los trabajos tienen respuestas:** solo los archivos con `Solution` o `Solved` en el nombre incluyen resultados.
+4. **Algunas resoluciones se escribieron a mano en clase:** se publican pasadas en limpio, con los valores calculados de nuevo, por lo que el formato puede diferir del original.
+5. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 

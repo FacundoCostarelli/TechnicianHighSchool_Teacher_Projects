@@ -81,6 +81,8 @@ Cada clase tiene un PDF y un archivo `.docx` editable.
 | 34 | [Generación de FM](5_FM_And_PM/ESP_Class_34_FM_Generation.pdf) |
 | 35 | [Recepción de FM](5_FM_And_PM/ESP_Class_35_FM_Reception.pdf) |
 
+El [resumen de fórmulas](ESP_Formula_Summary.pdf) reúne en una página las expresiones más usadas del curso.
+
 La modulación digital tiene su propia carpeta, con apuntes y presentaciones: [Digital_Modulation](../Digital_Modulation/README_ESP.md).
 
 ---

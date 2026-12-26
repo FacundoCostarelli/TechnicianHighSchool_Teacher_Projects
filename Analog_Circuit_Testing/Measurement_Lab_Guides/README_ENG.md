@@ -25,6 +25,8 @@
 | [TP1_TP2_Ohm_Law_And_Meters](ENG_TP1_TP2_Ohm_Law_And_Meters.pdf) | Ohm's law, Kirchhoff's laws and use of voltmeter and ammeter |
 | [TP3_Circuit_Theorems](ENG_TP3_Circuit_Theorems.pdf) | Superposition, Thévenin, Norton and maximum power transfer |
 | [TP4_AC_Voltmeters](ENG_TP4_AC_Voltmeters.pdf) | Digital voltmeter compared with True RMS for sine, square and triangular waves, and frequency response from 10 Hz to 10 kHz |
+| [AC_Voltmeters_Theory_And_Solved_Exercise](ENG_AC_Voltmeters_Theory_And_Solved_Exercise.pdf) | How average-responding, True RMS and analog voltmeters work, step by step, with a solved exercise |
+| [TP3_TP4_Calculated_Values](ENG_TP3_TP4_Calculated_Values.pdf) | Calculated values to compare with the measurements of guides 3 and 4 |
 | [TP5_Oscilloscopes](ENG_TP5_Oscilloscopes.pdf) | Rise time, bandwidth and ×1 and ×10 probes |
 
 ---
