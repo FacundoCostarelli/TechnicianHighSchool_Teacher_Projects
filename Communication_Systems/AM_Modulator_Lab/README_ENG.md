@@ -41,6 +41,7 @@
 | [TP3_2026_Low_Level_AM_Modulator](ENG_TP3_2026_Low_Level_AM_Modulator.pdf) | Extended version, with theory about oscillators |
 | [Schematics](Schematics) | Circuit with and without microphone |
 | [Simulation](Simulation) | LTspice template |
+| [Lab results](../Lab_Results_2025_2026/README_ENG.md) | What the groups obtained in 2025 and 2026 |
 
 ![Modulator with microphone](Images/ENG_Colpitts_With_Microphone.png)
 

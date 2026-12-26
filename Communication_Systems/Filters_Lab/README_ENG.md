@@ -31,6 +31,8 @@ Design an RC filter, simulate it in LTspice, build it and compare calculated, si
 | [3](Passive_Filters/Group_Data/ENG_Group_3.pdf) | Low-pass | 10 kHz | 1 and 15 kHz |
 | [4](Passive_Filters/Group_Data/ENG_Group_4.pdf) | High-pass | 10 kHz | 1 and 20 kHz |
 
+What the 2025 groups measured is in [Lab results](../Lab_Results_2025_2026/README_ENG.md).
+
 - [TP2_2023](Passive_Filters/ENG_TP2_2023.pdf) and [TP2_2026_Assignment](Passive_Filters/ENG_TP2_2026_Assignment.pdf): two versions of the assignment.
 - [Simulation_Report_Guidelines](Passive_Filters/ENG_Simulation_Report_Guidelines.pdf): how to present the simulation report.
 

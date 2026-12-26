@@ -31,6 +31,8 @@ Diseñar un filtro RC, simularlo en LTspice, armarlo y comparar los valores calc
 | [3](Passive_Filters/Group_Data/ESP_Group_3.pdf) | Pasa bajos | 10 kHz | 1 y 15 kHz |
 | [4](Passive_Filters/Group_Data/ESP_Group_4.pdf) | Pasa altos | 10 kHz | 1 y 20 kHz |
 
+Lo que midieron los grupos de 2025 está en [Resultados de laboratorio](../Lab_Results_2025_2026/README_ESP.md).
+
 - [TP2_2023](Passive_Filters/ESP_TP2_2023.pdf) y [TP2_2026_Assignment](Passive_Filters/ESP_TP2_2026_Assignment.pdf): dos versiones de la consigna.
 - [Simulation_Report_Guidelines](Passive_Filters/ESP_Simulation_Report_Guidelines.pdf): pautas para presentar el informe de simulación.
 
