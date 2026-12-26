@@ -18,6 +18,7 @@ Assignments, laboratory guides and exercises used as an electronics teacher at I
 | [AM modulation theory](Communication_Systems/AM_Modulation_Theory/README_ENG.md) | Modulation index, spectrum, power and receivers | Word, PDF |
 | [AM modulator lab](Communication_Systems/AM_Modulator_Lab/README_ENG.md) | Low-level modulator with Colpitts oscillator | LTspice |
 | [FM, PM and superheterodyne receiver](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ENG.md) | Complete unit with solved guides and practice models | Word, PDF |
+| [Digital modulation](Communication_Systems/Digital_Modulation/README_ENG.md) | Five classes with notes and slides, and 20 solved exercises | Word, PowerPoint |
 | [Lab results 2025 and 2026](Communication_Systems/Lab_Results_2025_2026/README_ENG.md) | Measurements, waveforms and boards of the filter and AM labs | CSV |
 
 ### Analog circuit testing (AMESEA)

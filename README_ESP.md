@@ -18,6 +18,7 @@ Trabajos prácticos, guías de laboratorio y ejercicios usados como docente de e
 | [Teoría de modulación AM](Communication_Systems/AM_Modulation_Theory/README_ESP.md) | Índice de modulación, espectro, potencia y receptores | Word, PDF |
 | [Laboratorio de modulador AM](Communication_Systems/AM_Modulator_Lab/README_ESP.md) | Modulador de bajo nivel con oscilador Colpitts | LTspice |
 | [FM, PM y receptor superheterodino](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ESP.md) | Unidad completa con guías resueltas y modelos de práctica | Word, PDF |
+| [Modulación digital](Communication_Systems/Digital_Modulation/README_ESP.md) | Cinco clases con apunte y presentación, y 20 ejercicios resueltos | Word, PowerPoint |
 | [Resultados de laboratorio 2025 y 2026](Communication_Systems/Lab_Results_2025_2026/README_ESP.md) | Mediciones, formas de onda y placas de los laboratorios de filtros y AM | CSV |
 
 ### Ensayos de circuitos analógicos (AMESEA)
