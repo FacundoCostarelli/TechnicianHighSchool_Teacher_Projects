@@ -1,0 +1,95 @@
+# Decibels, Noise and Radio Links
+
+**Brief Description:** Assignments and exercises from 2021 to 2026 about power budgets in communication systems: decibels, thermal noise, noise figure, signal-to-noise ratio and channel attenuation.
+
+![Radio link with receiver gains](Images/Radio_Link.png)
+
+---
+
+## Table of Contents
+1. [Topics](#topics)
+2. [Contents](#contents)
+3. [Installation and Usage](#installation-and-usage)
+4. [Common Issues](#common-issues)
+5. [References](#references)
+6. [Contribution](#contribution)
+7. [License](#license)
+8. [Authors](#authors)
+9. [Acknowledgments](#acknowledgments)
+
+---
+
+## Topics
+
+- Power in dBm and dBW, gain and attenuation in dB, antenna gain in dBi.
+- Noise power at room temperature: N (dBm) = −174 + 10·log(BW), with BW in Hz.
+- Output signal-to-noise ratio in dB: (S/N)o = Pt − A − N − NF.
+- Current and voltage gain needed for a given output power.
+- Sine wave parameters, wavelength and frequency. The 2022 assignment also includes Fourier series.
+
+---
+
+## Contents
+
+| Folder | Content |
+| :--- | :--- |
+| [2022](2022) | Assignment 1 and makeup |
+| [2023](2023) | Assignment 1 |
+| [2024](2024) | Assignment 1 and makeup |
+| [2025](2025) | Assignment 1, versions 1 and 2, and makeup |
+| [2026](2026) | Assignment 1, versions 1 and 2 |
+| [Exercises](Exercises) | Formula sheet, 2021 noise exercises, review for the 2026 assignment and a solved real case: the 5.2 GHz link between a Wi-Fi access point and an outdoor NanoStation, 50 m apart with a wall between them |
+
+---
+
+## Installation and Usage
+
+**Prerequisites:**
+
+- A PDF reader. Microsoft Word or LibreOffice only to edit the `.docx` files.
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Projects.git
+cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Decibels_Noise_And_Radio_Links"
+```
+
+2. Open the PDF of the assignment, or the `.docx` version to adapt it.
+3. Start with `Exercises/Decibel_Formula_Sheet.pdf` and then solve the review exercises.
+
+---
+
+## Common Issues
+1. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
+2. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+
+---
+
+## References
+- Suggested reading: Tomasi, W. *Electronic Communications Systems*.
+
+---
+
+## Contribution
+Contributions are welcome: fork the repository, create a branch, commit your changes and open a pull request describing them.
+
+---
+
+## License
+This project is licensed under the GNU General Public License v3.0. See the [LICENSE](../../LICENSE) file.
+
+---
+
+## Authors
+- Facundo Costarelli
+- Adrián Darío Rosa: assignments from 2021 to 2024
+- Carolina Castiglione (2025)
+- Germán Lenne (2026)
+
+---
+
+## Acknowledgments
+- Instituto Industrial Luis A. Huergo, Buenos Aires.
+
+**Abbreviations:** A: channel attenuation. BW: bandwidth. NF: noise figure. Pt: transmitted power. S/N: signal-to-noise ratio.

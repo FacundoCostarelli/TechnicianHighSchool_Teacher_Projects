@@ -1,0 +1,78 @@
+# Análisis de Fourier
+
+**Descripción Breve:** Ejercicios de series y transformada de Fourier aplicadas a comunicaciones: espectro de señales, espectro de potencia, filtrado de armónicos y multiplicación por una portadora. Material de 2021 y 2024.
+
+---
+
+## Tabla de Contenidos
+1. [Contenido](#contenido)
+2. [Instalación y Uso](#instalación-y-uso)
+3. [Problemas Comunes](#problemas-comunes)
+4. [Fuentes De Consulta](#fuentes-de-consulta)
+5. [Contribución](#contribución)
+6. [Licencia](#licencia)
+7. [Autores](#autores)
+8. [Reconocimientos](#reconocimientos)
+
+---
+
+## Contenido
+
+| Archivo | Contenido |
+| :--- | :--- |
+| [TP_2024_Fourier_Series.pdf](TP_2024_Fourier_Series.pdf) | Series de ondas diente de sierra, cuadrada y triangular usando tabla, suma de ondas y espectro de potencia en dBm |
+| [Fourier_Series_Exercises.pdf](Fourier_Series_Exercises.pdf) | Efecto de un filtro de primer orden sobre los armónicos y el valor medio |
+| [TP2_2021_Fourier_Transform.pdf](TP2_2021_Fourier_Transform.pdf) | Transformada, frecuencias límite y producto por un coseno |
+| [Additional_Problems_2024.pdf](Additional_Problems_2024.pdf) | Densidad espectral de una exponencial decreciente, producto por un coseno y solapamiento de espectros |
+
+---
+
+## Instalación y Uso
+
+**Requisitos Previos:**
+
+- Un lector de PDF. Microsoft Word o LibreOffice solo para editar los archivos `.docx`.
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Projects.git
+cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Fourier_Analysis"
+```
+
+2. Abrir el PDF del trabajo, o la versión `.docx` para adaptarlo.
+
+---
+
+## Problemas Comunes
+1. **El espectro en dBm necesita una carga:** los ejercicios suponen 50 Ω. Con otra resistencia cambia la potencia de cada armónico.
+2. **No hay respuestas de los trabajos evaluados:** solo las guías de ejercicios marcadas como resueltas incluyen resultados.
+3. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+
+---
+
+## Fuentes De Consulta
+- Lectura sugerida: Tomasi, W. *Sistemas de comunicaciones electrónicas*.
+
+---
+
+## Contribución
+Toda colaboración es bienvenida: realizá un fork del repositorio, creá una rama, hacé commit de los cambios y abrí un pull request que los describa.
+
+---
+
+## Licencia
+Este proyecto está licenciado bajo la Licencia Pública General GNU v3.0. Ver el archivo [LICENSE](../../LICENSE).
+
+---
+
+## Autores
+- Facundo Costarelli
+- Adrián Darío Rosa: trabajos de 2021 a 2024
+
+---
+
+## Reconocimientos
+- Instituto Industrial Luis A. Huergo, Buenos Aires.
+
+**Abreviaturas:** dBm: decibeles referidos a 1 mW.

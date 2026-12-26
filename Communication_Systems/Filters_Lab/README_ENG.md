@@ -1,0 +1,104 @@
+# Filters Lab
+
+**Brief Description:** Laboratory assignments to design, simulate, build and measure passive and active filters, and to plot their frequency response. Each group receives its own filter type, cutoff frequency and test signals.
+
+![Test benches for the low-pass and high-pass filters](Images/Filter_Test_Benches.png)
+
+---
+
+## Table of Contents
+1. [Passive filters](#passive-filters)
+2. [Active filters](#active-filters)
+3. [Simulation](#simulation)
+4. [Installation and Usage](#installation-and-usage)
+5. [Common Issues](#common-issues)
+6. [References](#references)
+7. [Contribution](#contribution)
+8. [License](#license)
+9. [Authors](#authors)
+10. [Acknowledgments](#acknowledgments)
+
+---
+
+## Passive filters
+
+Design an RC filter, simulate it in LTspice, build it and compare calculated, simulated and measured values. The cutoff frequency is fc = 1 / (2π·R·C).
+
+| Group | Filter | Cutoff | Square wave |
+| :---: | :--- | :---: | :--- |
+| [1](Passive_Filters/Group_Data/Group_1.pdf) | Low-pass | 5 kHz | 4 and 10 kHz |
+| [2](Passive_Filters/Group_Data/Group_2.pdf) | High-pass | 5 kHz | 0.5 and 10 kHz |
+| [3](Passive_Filters/Group_Data/Group_3.pdf) | Low-pass | 10 kHz | 1 and 15 kHz |
+| [4](Passive_Filters/Group_Data/Group_4.pdf) | High-pass | 10 kHz | 1 and 20 kHz |
+
+- [TP2_2023](Passive_Filters/TP2_2023.pdf) and [TP2_2026_Assignment](Passive_Filters/TP2_2026_Assignment.pdf): two versions of the assignment.
+- [Simulation_Report_Guidelines](Passive_Filters/Simulation_Report_Guidelines.pdf): how to present the simulation report.
+
+---
+
+## Active filters
+
+[TP2_2024_Active_Filters](Active_Filters/TP2_2024_Active_Filters.pdf): design of an active filter with the gain, cutoff frequency and type given to each group, assembly on a breadboard, measurement and magnitude plot in dB on a logarithmic axis.
+
+---
+
+## Simulation
+
+[Band_Pass_Frequency_Response.asc](Simulation/Band_Pass_Frequency_Response.asc): LTspice example of a band-pass RC network (100 nF, 5.6 kΩ, 47 kΩ, 1 nF) driven by a ±5 V square wave with a period of 2 ms.
+
+---
+
+## Installation and Usage
+
+**Prerequisites:**
+
+- A PDF reader. Microsoft Word or LibreOffice only to edit the `.docx` files.
+- LTspice to open the `.asc` files.
+- Function generator, two-channel oscilloscope and frequency counter for the laboratory.
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Projects.git
+cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Filters_Lab"
+```
+
+2. Open the PDF of the assignment, or the `.docx` version to adapt it.
+3. Open the `.asc` file in LTspice and run it.
+
+---
+
+## Common Issues
+1. **The example shows a time response:** it is set up as a transient analysis (`.tran 10ms`). For the Bode plot, replace that directive with an `.ac` analysis. The source already has its AC amplitude set.
+2. **The measured cutoff differs from the calculated one:** use the real value of the components and consider the output resistance of the generator.
+3. **The documents are in Spanish:** they are the original course material. Only the READMEs are translated.
+
+---
+
+## References
+- LTspice help, Analog Devices.
+
+---
+
+## Contribution
+Contributions are welcome: fork the repository, create a branch, commit your changes and open a pull request describing them.
+
+---
+
+## License
+This project is licensed under the GNU General Public License v3.0. See the [LICENSE](../../LICENSE) file.
+
+---
+
+## Authors
+- Facundo Costarelli
+- Adrián Darío Rosa: assignments from 2021 to 2024
+- Carolina Castiglione (2025)
+- Germán Lenne (2026)
+
+---
+
+## Acknowledgments
+- Instituto Industrial Luis A. Huergo, Buenos Aires.
+
+**Abbreviations:** AC: Alternating Current. fc: cutoff frequency. RC: resistor-capacitor.

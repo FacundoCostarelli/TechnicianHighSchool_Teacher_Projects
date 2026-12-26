@@ -1,0 +1,104 @@
+# Laboratorio de filtros
+
+**Descripción Breve:** Trabajos de laboratorio para diseñar, simular, armar y medir filtros pasivos y activos, y trazar su respuesta en frecuencia. Cada grupo recibe su tipo de filtro, frecuencia de corte y señales de prueba.
+
+![Bancos de medición de los filtros pasa bajos y pasa altos](Images/Filter_Test_Benches.png)
+
+---
+
+## Tabla de Contenidos
+1. [Filtros pasivos](#filtros-pasivos)
+2. [Filtros activos](#filtros-activos)
+3. [Simulación](#simulación)
+4. [Instalación y Uso](#instalación-y-uso)
+5. [Problemas Comunes](#problemas-comunes)
+6. [Fuentes De Consulta](#fuentes-de-consulta)
+7. [Contribución](#contribución)
+8. [Licencia](#licencia)
+9. [Autores](#autores)
+10. [Reconocimientos](#reconocimientos)
+
+---
+
+## Filtros pasivos
+
+Diseñar un filtro RC, simularlo en LTspice, armarlo y comparar los valores calculados, simulados y medidos. La frecuencia de corte es fc = 1 / (2π·R·C).
+
+| Grupo | Filtro | Corte | Onda cuadrada |
+| :---: | :--- | :---: | :--- |
+| [1](Passive_Filters/Group_Data/Group_1.pdf) | Pasa bajos | 5 kHz | 4 y 10 kHz |
+| [2](Passive_Filters/Group_Data/Group_2.pdf) | Pasa altos | 5 kHz | 0,5 y 10 kHz |
+| [3](Passive_Filters/Group_Data/Group_3.pdf) | Pasa bajos | 10 kHz | 1 y 15 kHz |
+| [4](Passive_Filters/Group_Data/Group_4.pdf) | Pasa altos | 10 kHz | 1 y 20 kHz |
+
+- [TP2_2023](Passive_Filters/TP2_2023.pdf) y [TP2_2026_Assignment](Passive_Filters/TP2_2026_Assignment.pdf): dos versiones de la consigna.
+- [Simulation_Report_Guidelines](Passive_Filters/Simulation_Report_Guidelines.pdf): pautas para presentar el informe de simulación.
+
+---
+
+## Filtros activos
+
+[TP2_2024_Active_Filters](Active_Filters/TP2_2024_Active_Filters.pdf): diseño de un filtro activo con la ganancia, frecuencia de corte y tipo dados a cada grupo, armado en protoboard, medición y curva del módulo en dB sobre eje logarítmico.
+
+---
+
+## Simulación
+
+[Band_Pass_Frequency_Response.asc](Simulation/Band_Pass_Frequency_Response.asc): ejemplo en LTspice de una red RC pasa banda (100 nF, 5,6 kΩ, 47 kΩ, 1 nF) excitada por una onda cuadrada de ±5 V con período de 2 ms.
+
+---
+
+## Instalación y Uso
+
+**Requisitos Previos:**
+
+- Un lector de PDF. Microsoft Word o LibreOffice solo para editar los archivos `.docx`.
+- LTspice para abrir los archivos `.asc`.
+- Generador de funciones, osciloscopio de dos canales y frecuencímetro para el laboratorio.
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Projects.git
+cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Filters_Lab"
+```
+
+2. Abrir el PDF del trabajo, o la versión `.docx` para adaptarlo.
+3. Abrir el archivo `.asc` en LTspice y ejecutarlo.
+
+---
+
+## Problemas Comunes
+1. **El ejemplo muestra una respuesta temporal:** está configurado como análisis transitorio (`.tran 10ms`). Para el diagrama de Bode, reemplazar esa directiva por un análisis `.ac`. La fuente ya tiene definida su amplitud AC.
+2. **El corte medido no coincide con el calculado:** usar el valor real de los componentes y considerar la resistencia de salida del generador.
+3. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+
+---
+
+## Fuentes De Consulta
+- Ayuda de LTspice, Analog Devices.
+
+---
+
+## Contribución
+Toda colaboración es bienvenida: realizá un fork del repositorio, creá una rama, hacé commit de los cambios y abrí un pull request que los describa.
+
+---
+
+## Licencia
+Este proyecto está licenciado bajo la Licencia Pública General GNU v3.0. Ver el archivo [LICENSE](../../LICENSE).
+
+---
+
+## Autores
+- Facundo Costarelli
+- Adrián Darío Rosa: trabajos de 2021 a 2024
+- Carolina Castiglione (2025)
+- Germán Lenne (2026)
+
+---
+
+## Reconocimientos
+- Instituto Industrial Luis A. Huergo, Buenos Aires.
+
+**Abreviaturas:** AC: Corriente Alterna. fc: frecuencia de corte. RC: resistencia-capacitor.

@@ -1,0 +1,56 @@
+# Proyectos docentes en la escuela técnica
+
+[English](README.md) | **Español**
+
+Trabajos prácticos, guías de laboratorio y ejercicios usados como docente de electrónica en el Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), en las materias Sistemas de Comunicaciones y Análisis, Mediciones y Ensayos de Sistemas Electrónicos Analógicos (AMESEA). Cada carpeta tiene su propia documentación en español e inglés.
+
+---
+
+## Proyectos
+
+### Sistemas de Comunicaciones
+
+| Proyecto | Descripción | Herramientas |
+| :--- | :--- | :--- |
+| [Decibeles, ruido y radioenlaces](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ESP.md) | Balances de potencia, índice de ruido y relación señal a ruido, 2021 a 2026 | Word, PDF |
+| [Análisis de Fourier](Communication_Systems/Fourier_Analysis/README_ESP.md) | Series, transformada y espectro de potencia | PDF |
+| [Laboratorio de filtros](Communication_Systems/Filters_Lab/README_ESP.md) | Filtros pasivos y activos: diseño, simulación y medición | LTspice |
+| [Teoría de modulación AM](Communication_Systems/AM_Modulation_Theory/README_ESP.md) | Índice de modulación, espectro, potencia y receptores | Word, PDF |
+| [Laboratorio de modulador AM](Communication_Systems/AM_Modulator_Lab/README_ESP.md) | Modulador de bajo nivel con oscilador Colpitts | LTspice |
+| [FM, PM y receptor superheterodino](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ESP.md) | Unidad completa con guías resueltas y modelos de práctica | Word, PDF |
+
+### AMESEA
+
+| Proyecto | Descripción | Herramientas |
+| :--- | :--- | :--- |
+| [Guías de laboratorio de mediciones](AMESEA/Measurement_Lab_Guides/README_ESP.md) | Multímetros, teoremas de circuitos, voltímetros de alterna y osciloscopios | Word, PDF |
+| [Análisis de circuitos](AMESEA/Circuit_Analysis/README_ESP.md) | Redes de resistencias, nodos, superposición, capacitores y alterna | PDF |
+
+---
+
+## Primeros Pasos
+```bash
+git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Projects.git
+```
+Para descargar una sola carpeta:
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Projects.git
+cd TechnicianHighSchool_Teacher_Projects
+git sparse-checkout set "Communication_Systems/AM_Modulator_Lab"
+```
+En Windows, algunas rutas son largas. Si el checkout falla, ejecutar antes `git config --global core.longpaths true`.
+
+---
+
+## Sobre el material
+Se publican solo consignas y ejercicios. El repositorio no contiene nombres, entregas ni notas de estudiantes, ni respuestas de evaluaciones.
+
+---
+
+## Licencia
+Licenciado bajo la [Licencia Pública General GNU v3.0](LICENSE), salvo el material de terceros (figuras de libros, logo de la escuela), que conserva sus propios términos.
+
+---
+
+## Autor

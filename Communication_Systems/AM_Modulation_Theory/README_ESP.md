@@ -1,0 +1,92 @@
+# Teoría de modulación AM
+
+**Descripción Breve:** Trabajos prácticos escritos y ejercicios de modulación de amplitud de 2022 a 2025: índice de modulación, espectro, distribución de potencia, modulador de bajo nivel, detector de envolvente y receptores de AM.
+
+![Modulador por emisor del trabajo de 2022](Images/AM_Modulator_2022.png)
+
+---
+
+## Tabla de Contenidos
+1. [Temas](#temas)
+2. [Contenido](#contenido)
+3. [Instalación y Uso](#instalación-y-uso)
+4. [Problemas Comunes](#problemas-comunes)
+5. [Fuentes De Consulta](#fuentes-de-consulta)
+6. [Contribución](#contribución)
+7. [Licencia](#licencia)
+8. [Autores](#autores)
+9. [Reconocimientos](#reconocimientos)
+
+---
+
+## Temas
+
+- Índice de modulación a partir de la onda en el tiempo o del diagrama trapezoidal: m = (Vmáx − Vmín) / (Vmáx + Vmín).
+- Expresión y espectro de AM: portadora y dos bandas laterales.
+- Potencia total: Pt = Pc·(1 + m²/2).
+- Modulador de bajo nivel: ganancia máxima y mínima a partir de la ganancia en reposo y el índice.
+- Receptores: factor y temperatura de ruido, pérdida de inserción, ganancia por etapa, factor de mérito y superheterodino.
+
+---
+
+## Contenido
+
+| Año | Archivos |
+| :--- | :--- |
+| 2022 | [Trabajo práctico 1](TP1_2nd_Term_2022.pdf) y [recuperatorio](TP1_2nd_Term_2022_Makeup.pdf) |
+| 2023 | [Trabajo práctico 1](TP1_2nd_Term_2023.pdf) |
+| 2024 | [Trabajo práctico 1](TP1_2nd_Term_2024.pdf) y [problemas adicionales](Exercises/AM_Additional_Problems_2024.pdf) |
+| 2025 | Trabajo práctico 1, [tema 1](TP1_2nd_Term_2025_Version_1.pdf) y [tema 2](TP1_2nd_Term_2025_Version_2.pdf) |
+| Ejercicios | [Receptores de AM](Exercises/AM_Receiver_Exercises.pdf) |
+
+---
+
+## Instalación y Uso
+
+**Requisitos Previos:**
+
+- Un lector de PDF. Microsoft Word o LibreOffice solo para editar los archivos `.docx`.
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Projects.git
+cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/AM_Modulation_Theory"
+```
+
+2. Abrir el PDF del trabajo, o la versión `.docx` para adaptarlo.
+
+---
+
+## Problemas Comunes
+1. **No hay respuestas de los trabajos evaluados:** solo las guías de ejercicios marcadas como resueltas incluyen resultados.
+2. **Los nombres de carpetas y archivos están en inglés:** el contenido de los documentos es el original, en español.
+
+---
+
+## Fuentes De Consulta
+- Lectura sugerida: Tomasi, W. *Sistemas de comunicaciones electrónicas*.
+
+---
+
+## Contribución
+Toda colaboración es bienvenida: realizá un fork del repositorio, creá una rama, hacé commit de los cambios y abrí un pull request que los describa.
+
+---
+
+## Licencia
+Este proyecto está licenciado bajo la Licencia Pública General GNU v3.0. Ver el archivo [LICENSE](../../LICENSE).
+
+---
+
+## Autores
+- Facundo Costarelli
+- Adrián Darío Rosa: trabajos de 2021 a 2024
+- Carolina Castiglione (2025)
+
+---
+
+## Reconocimientos
+- Instituto Industrial Luis A. Huergo, Buenos Aires.
+
+**Abreviaturas:** AM: Modulación de Amplitud. m: índice de modulación. Pc: potencia de portadora. Pt: potencia total.

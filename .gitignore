@@ -1,0 +1,17 @@
+# Office and Windows temporary files
+~$*
+desktop.ini
+Thumbs.db
+
+# KiCad backups
+*.bak
+*-bak
+*.kicad_pcb-bak
+_autosave-*
+*-backups/
+fp-info-cache
+
+# LTspice results
+*.raw
+*.log
+*.op.raw
