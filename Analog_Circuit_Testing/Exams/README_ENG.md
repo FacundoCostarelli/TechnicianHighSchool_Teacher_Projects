@@ -1,6 +1,6 @@
 # AMESEA Exams
 
-**Brief Description:** Bimester, term and integrative exams from 2024 and 2025 of the course Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA), several of them solved: circuits, voltmeters, transients, magnetism, transformers and alternating current.
+**Brief Description:** Bimester, term and integrative exams from 2024 and 2025 of the course Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA), most of them solved: circuits, voltmeters, transients, magnetism, transformers and alternating current.
 
 ---
 
@@ -25,10 +25,12 @@
 | 4th bimester 2024: [version 1](ENG_Exam_4th_Bimester_2024_Version_1.pdf), [version 2](ENG_Exam_4th_Bimester_2024_Version_2.pdf) | AC circuits, power factor, Thévenin, magnetic force, transformer | - |
 | [Integrative exam, 1st term 2025](ENG_Integrative_1st_Term_2025.pdf) | Circuits, DVM and True RMS, Thévenin, capacitor transient | [All exercises](ENG_Integrative_1st_Term_2025_Solution.pdf) |
 | [3rd bimester 2025](ENG_Exam_3rd_Bimester_2025.pdf) | Magnetic field, induced emf, generator, inductance, transformer | [Both versions](ENG_Exam_3rd_Bimester_2025_Solution.pdf) |
-| [1st-term midterm, December 2025](ENG_Midterm_1st_Term_December_2025.pdf) | Thévenin, resistor network, DVM, analog voltmeter | - |
-| 1st-term makeup, December | Capacitor transient, DVM, capacitors in parallel | [Questions and solution, exercises 2 to 4](ENG_Makeup_1st_Term_December_Solved_Exercises.pdf) |
-| [2nd term, December 2025](ENG_Exam_2nd_Term_December_2025.pdf) | Induction, magnetic force, AC power | [Exercises 2 and 4](ENG_Exam_2nd_Term_December_2025_Solution.pdf) |
-| Integrative exams, 2nd term 2025: [first](ENG_Integrative_2nd_Term_2025.pdf), [December](ENG_Integrative_December_2025.pdf) | Thévenin in AC, magnetism, transformer, AC power | [Exercise 2 of both](ENG_Integrative_2nd_Term_2025_Solved_Magnetic_Field_Exercises.pdf) |
+| [1st-term midterm, December 2025](ENG_Midterm_1st_Term_December_2025.pdf) | Thévenin, resistor network, DVM, analog voltmeter | [All exercises](ENG_Midterm_1st_Term_December_2025_Solution.pdf) |
+| [2nd bimester](ENG_Exam_2nd_Bimester.pdf) | Thévenin, analog voltmeter, DVM and True RMS | [All exercises](ENG_Exam_2nd_Bimester_Solution.pdf) |
+| [1st-term makeup, December](ENG_Makeup_1st_Term_December.pdf) | Thévenin, capacitor transient, DVM, capacitors in parallel | [All exercises](ENG_Makeup_1st_Term_December_Solution.pdf) |
+| [2nd term, December 2025](ENG_Exam_2nd_Term_December_2025.pdf) | Induction, magnetic force, AC power | [All exercises](ENG_Exam_2nd_Term_December_2025_Solution.pdf) |
+| Integrative exams, 2nd term 2025: [first](ENG_Integrative_2nd_Term_2025.pdf), [December](ENG_Integrative_December_2025.pdf) | Thévenin in AC, magnetism, transformer, AC power | [First](ENG_Integrative_2nd_Term_2025_Solution.pdf), [December](ENG_Integrative_December_2025_Solution.pdf) |
+| [Final exam session](ENG_Final_Exam_Session.pdf) | Capacitor transient, DVM, induced emf, AC power | - |
 
 ---
 

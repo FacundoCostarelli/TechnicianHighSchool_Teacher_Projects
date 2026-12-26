@@ -1,6 +1,6 @@
 # Exámenes de AMESEA
 
-**Descripción Breve:** Exámenes bimestrales, cuatrimestrales e integradores de 2024 y 2025 de la materia Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA), varios con resolución: circuitos, voltímetros, transitorios, magnetismo, transformadores y corriente alterna.
+**Descripción Breve:** Exámenes bimestrales, cuatrimestrales e integradores de 2024 y 2025 de la materia Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA), la mayoría con resolución: circuitos, voltímetros, transitorios, magnetismo, transformadores y corriente alterna.
 
 ---
 
@@ -25,10 +25,12 @@
 | Cuarto bimestre 2024: [tema 1](ESP_Exam_4th_Bimester_2024_Version_1.pdf), [tema 2](ESP_Exam_4th_Bimester_2024_Version_2.pdf) | Circuitos en alterna, factor de potencia, Thévenin, fuerza magnética, transformador | - |
 | [Integradora, primer cuatrimestre 2025](ESP_Integrative_1st_Term_2025.pdf) | Circuitos, DVM y True RMS, Thévenin, transitorio de un capacitor | [Todos los ejercicios](ESP_Integrative_1st_Term_2025_Solution.pdf) |
 | [Tercer bimestre 2025](ESP_Exam_3rd_Bimester_2025.pdf) | Campo magnético, fem inducida, generador, inductancia, transformador | [Los dos temas](ESP_Exam_3rd_Bimester_2025_Solution.pdf) |
-| [Parcial del primer cuatrimestre, diciembre de 2025](ESP_Midterm_1st_Term_December_2025.pdf) | Thévenin, red de resistencias, DVM, voltímetro analógico | - |
-| Recuperatorio del primer cuatrimestre, diciembre | Transitorio de un capacitor, DVM, capacitores en paralelo | [Enunciado y resolución, ejercicios 2 a 4](ESP_Makeup_1st_Term_December_Solved_Exercises.pdf) |
-| [Segundo cuatrimestre, diciembre de 2025](ESP_Exam_2nd_Term_December_2025.pdf) | Inducción, fuerza magnética, potencia en alterna | [Ejercicios 2 y 4](ESP_Exam_2nd_Term_December_2025_Solution.pdf) |
-| Integradoras del segundo cuatrimestre de 2025: [primera](ESP_Integrative_2nd_Term_2025.pdf), [diciembre](ESP_Integrative_December_2025.pdf) | Thévenin en alterna, magnetismo, transformador, potencia en alterna | [Ejercicio 2 de las dos](ESP_Integrative_2nd_Term_2025_Solved_Magnetic_Field_Exercises.pdf) |
+| [Parcial del primer cuatrimestre, diciembre de 2025](ESP_Midterm_1st_Term_December_2025.pdf) | Thévenin, red de resistencias, DVM, voltímetro analógico | [Todos los ejercicios](ESP_Midterm_1st_Term_December_2025_Solution.pdf) |
+| [Segundo bimestre](ESP_Exam_2nd_Bimester.pdf) | Thévenin, voltímetro analógico, DVM y True RMS | [Todos los ejercicios](ESP_Exam_2nd_Bimester_Solution.pdf) |
+| [Recuperatorio del primer cuatrimestre, diciembre](ESP_Makeup_1st_Term_December.pdf) | Thévenin, transitorio de un capacitor, DVM, capacitores en paralelo | [Todos los ejercicios](ESP_Makeup_1st_Term_December_Solution.pdf) |
+| [Segundo cuatrimestre, diciembre de 2025](ESP_Exam_2nd_Term_December_2025.pdf) | Inducción, fuerza magnética, potencia en alterna | [Todos los ejercicios](ESP_Exam_2nd_Term_December_2025_Solution.pdf) |
+| Integradoras del segundo cuatrimestre de 2025: [primera](ESP_Integrative_2nd_Term_2025.pdf), [diciembre](ESP_Integrative_December_2025.pdf) | Thévenin en alterna, magnetismo, transformador, potencia en alterna | [Primera](ESP_Integrative_2nd_Term_2025_Solution.pdf), [diciembre](ESP_Integrative_December_2025_Solution.pdf) |
+| [Mesas de examen](ESP_Final_Exam_Session.pdf) | Transitorio de un capacitor, DVM, fem inducida, potencia en alterna | - |
 
 ---
 
