@@ -84,7 +84,7 @@ Este proyecto está licenciado bajo la Licencia Pública General GNU v3.0. Ver e
 ---
 
 ## Autores
-- Facundo Costarelli
+- Facundo Costarelli: docente de Sistemas de Comunicaciones desde 2022
 - Germán Lenne (2026)
 
 ---

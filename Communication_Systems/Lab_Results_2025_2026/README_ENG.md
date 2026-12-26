@@ -124,7 +124,7 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 ---
 
 ## Authors
-- Facundo Costarelli: summary
+- Facundo Costarelli: summary. Teacher of Communication Systems since 2022
 - 5th-year students of 2025 and 2026: circuits, measurements and photographs. Their names are omitted to protect their privacy.
 - Carolina Castiglione (2025) and Germán Lenne (2026): teachers of the course
 

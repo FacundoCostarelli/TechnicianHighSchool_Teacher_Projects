@@ -73,7 +73,7 @@ Este proyecto está licenciado bajo la Licencia Pública General GNU v3.0. Ver e
 
 ## Autores
 - Adrián Darío Rosa
-- Facundo Costarelli
+- Facundo Costarelli: docente de AMESEA en 2025
 
 ---
 
