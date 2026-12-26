@@ -100,7 +100,7 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 ---
 
 ## Authors
-- Facundo Costarelli: teacher of Communication Systems since 2022
+- Eng. and Prof. Facundo Costarelli: teacher of Communication Systems since 2022
 - Eng. and Prof. Germán Lenne: teacher of Communication Systems in 2026
 
 ---
