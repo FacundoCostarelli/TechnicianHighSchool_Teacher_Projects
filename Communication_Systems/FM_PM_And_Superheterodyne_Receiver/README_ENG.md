@@ -40,7 +40,8 @@
 | [Guide 1](Exercise_Guides/ENG_FM_PM_Guide_1_Solved.pdf) | 18 solved exercises: deviation, index and FM compared with PM |
 | [Guide 2](Exercise_Guides/ENG_FM_PM_Guide_2_Solved.pdf) | 26 solved exercises: spectrum, generation and reception |
 | [Practice_Models](Practice_Models) | Five models to prepare the assignment |
-| [Version A](ENG_TP4_2026_Version_A.pdf) and [version B](ENG_TP4_2026_Version_B.pdf) | Assignment 4, October 2026 |
+| [2nd-term guide 2025](Exercise_Guides/ENG_Exercise_Guide_2nd_Term_2025.pdf) | 16 exercises on FM and PM |
+| [Version A](ENG_TP4_2026_Version_A.pdf) and [version B](ENG_TP4_2026_Version_B.pdf) | Assignment 4, October 2026, with solutions for [version A](ENG_TP4_2026_Version_A_Solution.pdf) and [version B](ENG_TP4_2026_Version_B_Solution.pdf) |
 
 ---
 
@@ -63,7 +64,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/FM_PM_And_Superh
 
 ## Common Issues
 1. **The real bandwidth is not equal to the Carson value:** Carson is an approximation. The guides compare both.
-2. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
+2. **Not every assignment has an answer key:** only the files with `Solution` or `Solved` in the name include results.
 3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
@@ -85,6 +86,7 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 
 ## Authors
 - Eng. and Prof. Facundo Costarelli: teacher of Communication Systems since 2022
+- Eng. and Prof. Carolina Castiglione: teacher of Communication Systems in 2025
 - Eng. and Prof. Germán Lenne: teacher of Communication Systems in 2026
 
 ---

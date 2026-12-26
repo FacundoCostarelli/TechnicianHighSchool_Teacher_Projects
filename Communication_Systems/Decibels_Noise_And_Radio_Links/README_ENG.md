@@ -36,9 +36,9 @@
 | [2022](2022) | Assignment 1 and makeup |
 | [2023](2023) | Assignment 1 |
 | [2024](2024) | Assignment 1 and makeup |
-| [2025](2025) | Assignment 1, versions 1 and 2, and makeup |
-| [2026](2026) | Assignment 1, versions 1 and 2 |
-| [Exercises](Exercises) | Formula sheet, 2021 noise exercises, review for the 2026 assignment and a solved real case: the 5.2 GHz link between a Wi-Fi access point and an outdoor NanoStation, 50 m apart with a wall between them |
+| [2025](2025) | Assignment 1, versions 1 and 2, makeup, and special exam with solutions for [version 1](2025/ENG_TP1_2025_Special_Exam_Version_1_Solution.pdf) and [version 2](2025/ENG_TP1_2025_Special_Exam_Version_2_Solution.pdf) |
+| [2026](2026) | Assignment 1, versions 1 and 2, with solutions for [version 1](2026/ENG_TP1_2026_Version_1_Solution.pdf) and [version 2](2026/ENG_TP1_2026_Version_2_Solution.pdf) |
+| [Exercises](Exercises) | Formula sheet, [notes on the decibel with solved exercises](Exercises/ENG_Decibel_Notes_And_Exercises_Solved.pdf), [solved exercise on maximum bandwidth](Exercises/ENG_Maximum_Bandwidth_Exercise_Solved.pdf), 2021 noise exercises, review for the 2026 assignment and a solved real case: the 5.2 GHz link between a Wi-Fi access point and an outdoor NanoStation, 50 m apart with a wall between them |
 
 ---
 
@@ -61,8 +61,9 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Decibels_Noise_A
 ---
 
 ## Common Issues
-1. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
-2. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
+1. **Not every assignment has an answer key:** only the files with `Solution` or `Solved` in the name include results.
+2. **Some solutions were written by hand in class:** they are published as typed versions with the values calculated again, so they can differ in format from the original.
+3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 

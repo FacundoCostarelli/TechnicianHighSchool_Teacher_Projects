@@ -2,7 +2,7 @@
 
 **English** | [Español](README_ESP.md)
 
-Assignments, laboratory guides and exercises used as an electronics teacher at Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), in the courses Communication Systems and Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA). Every folder has its own documentation, and every document has an English version (`ENG_`) and the original in Spanish (`ESP_`).
+Class notes, assignments, laboratory guides, exercises and solutions used as an electronics teacher at Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), in the courses Communication Systems and Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA). Every folder has its own documentation, and every document has an English version (`ENG_`) and the original in Spanish (`ESP_`).
 
 ---
 
@@ -12,10 +12,11 @@ Assignments, laboratory guides and exercises used as an electronics teacher at I
 
 | Project | Description | Tools |
 | :--- | :--- | :--- |
+| [Class notes 2026](Communication_Systems/Class_Notes_2026/README_ENG.md) | Theory, solved examples and exercises of the whole course, class by class | Word, PDF |
 | [Decibels, noise and radio links](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ENG.md) | Power budgets, noise figure and signal-to-noise ratio, 2021 to 2026 | Word, PDF |
 | [Fourier analysis](Communication_Systems/Fourier_Analysis/README_ENG.md) | Series, transform and power spectrum | PDF |
 | [Filters lab](Communication_Systems/Filters_Lab/README_ENG.md) | Passive and active filters: design, simulation and measurement | LTspice |
-| [AM modulation theory](Communication_Systems/AM_Modulation_Theory/README_ENG.md) | Modulation index, spectrum, power and receivers | Word, PDF |
+| [AM modulation theory](Communication_Systems/AM_Modulation_Theory/README_ENG.md) | Midterm exams, assignments and solutions: modulation index, spectrum, power and receivers | Word, PDF |
 | [AM modulator lab](Communication_Systems/AM_Modulator_Lab/README_ENG.md) | Low-level modulator with Colpitts oscillator | LTspice |
 | [FM, PM and superheterodyne receiver](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ENG.md) | Complete unit with solved guides and practice models | Word, PDF |
 | [Digital modulation](Communication_Systems/Digital_Modulation/README_ENG.md) | Five classes with notes and slides, and 20 solved exercises | Word, PowerPoint |
@@ -46,7 +47,7 @@ On Windows, some paths are long. If the checkout fails, run `git config --global
 ---
 
 ## About the material
-Assignments, exercises and a [summary of lab results](Communication_Systems/Lab_Results_2025_2026/README_ENG.md) are published. The summary uses measurements and cropped photographs from the students' work, without identifying them. The repository contains no student names, faces, full reports, grades or answer keys of evaluations.
+Class notes, assignments, exercises, solutions and a [summary of lab results](Communication_Systems/Lab_Results_2025_2026/README_ENG.md) are published. The summary uses measurements and cropped photographs from the students' work, without identifying them. The repository contains no student names, faces, full reports or grades.
 
 ---
 

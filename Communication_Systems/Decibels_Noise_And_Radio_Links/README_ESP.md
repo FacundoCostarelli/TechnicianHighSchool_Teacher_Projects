@@ -36,9 +36,9 @@
 | [2022](2022) | Trabajo práctico 1 y recuperatorio |
 | [2023](2023) | Trabajo práctico 1 |
 | [2024](2024) | Trabajo práctico 1 y recuperatorio |
-| [2025](2025) | Trabajo práctico 1, temas 1 y 2, y recuperatorio |
-| [2026](2026) | Trabajo práctico 1, temas 1 y 2 |
-| [Exercises](Exercises) | Hoja de fórmulas, ejercicios de ruido de 2021, repaso para el trabajo de 2026 y un caso real resuelto: el enlace de 5,2 GHz entre un punto de acceso Wi-Fi y un NanoStation exterior, a 50 m y con una pared de por medio |
+| [2025](2025) | Trabajo práctico 1, temas 1 y 2, recuperatorio, y examen especial con resolución del [tema 1](2025/ESP_TP1_2025_Special_Exam_Version_1_Solution.pdf) y del [tema 2](2025/ESP_TP1_2025_Special_Exam_Version_2_Solution.pdf) |
+| [2026](2026) | Trabajo práctico 1, temas 1 y 2, con resolución del [tema 1](2026/ESP_TP1_2026_Version_1_Solution.pdf) y del [tema 2](2026/ESP_TP1_2026_Version_2_Solution.pdf) |
+| [Exercises](Exercises) | Hoja de fórmulas, [apunte del decibel con ejercicios resueltos](Exercises/ESP_Decibel_Notes_And_Exercises_Solved.pdf), [ejercicio resuelto de ancho de banda máximo](Exercises/ESP_Maximum_Bandwidth_Exercise_Solved.pdf), ejercicios de ruido de 2021, repaso para el trabajo de 2026 y un caso real resuelto: el enlace de 5,2 GHz entre un punto de acceso Wi-Fi y un NanoStation exterior, a 50 m y con una pared de por medio |
 
 ---
 
@@ -61,8 +61,9 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Decibels_Noise_A
 ---
 
 ## Problemas Comunes
-1. **No hay respuestas de los trabajos evaluados:** solo las guías de ejercicios marcadas como resueltas incluyen resultados.
-2. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
+1. **No todos los trabajos tienen respuestas:** solo los archivos con `Solution` o `Solved` en el nombre incluyen resultados.
+2. **Algunas resoluciones se escribieron a mano en clase:** se publican pasadas en limpio, con los valores calculados de nuevo, por lo que el formato puede diferir del original.
+3. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 

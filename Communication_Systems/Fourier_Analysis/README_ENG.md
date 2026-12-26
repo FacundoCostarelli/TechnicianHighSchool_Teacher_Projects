@@ -46,7 +46,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Fourier_Analysis
 
 ## Common Issues
 1. **The spectrum in dBm requires a load:** the exercises assume 50 Ω. With another resistance, the power of each harmonic changes.
-2. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
+2. **Not every assignment has an answer key:** only the files with `Solution` or `Solved` in the name include results.
 3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---

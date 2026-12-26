@@ -1,6 +1,6 @@
 # AM Modulation Theory
 
-**Brief Description:** Written assignments and exercises about amplitude modulation from 2022 to 2025: modulation index, spectrum, power distribution, low-level modulator, envelope detector and AM receivers.
+**Brief Description:** Midterm exams, written assignments and exercises about amplitude modulation from 2022 to 2026, many of them solved: modulation index, spectrum, power distribution, low-level modulator, envelope detector and AM receivers.
 
 ![Emitter modulator of the 2022 assignment](Images/AM_Modulator_2022.png)
 
@@ -36,8 +36,10 @@
 | 2022 | [Assignment 1](ENG_TP1_2nd_Term_2022.pdf) and [makeup](ENG_TP1_2nd_Term_2022_Makeup.pdf) |
 | 2023 | [Assignment 1](ENG_TP1_2nd_Term_2023.pdf) |
 | 2024 | [Assignment 1](ENG_TP1_2nd_Term_2024.pdf) and [additional problems](Exercises/ENG_AM_Additional_Problems_2024.pdf) |
-| 2025 | Assignment 1, [version 1](ENG_TP1_2nd_Term_2025_Version_1.pdf) and [version 2](ENG_TP1_2nd_Term_2025_Version_2.pdf) |
-| Exercises | [AM receivers](Exercises/ENG_AM_Receiver_Exercises.pdf) |
+| 2025, 1st-term midterm | [Version 1](ENG_Midterm_1st_Term_2025_Version_1.pdf), [Version 2](ENG_Midterm_1st_Term_2025_Version_2.pdf), [Version 3](ENG_Midterm_1st_Term_2025_Version_3.pdf), [Version 4](ENG_Midterm_1st_Term_2025_Version_4.pdf). Solutions: [version 1](ENG_Midterm_1st_Term_2025_Version_1_Solution.pdf), [version 2](ENG_Midterm_1st_Term_2025_Version_2_Solution.pdf), [version 3](ENG_Midterm_1st_Term_2025_Version_3_Solution.pdf), [version 4](ENG_Midterm_1st_Term_2025_Version_4_Solution.pdf). [Makeup with solution](ENG_Midterm_Makeup_1st_Term_2025_Solution.pdf) |
+| 2025, 2nd term | Assignment 1, [version 1](ENG_TP1_2nd_Term_2025_Version_1.pdf) and [version 2](ENG_TP1_2nd_Term_2025_Version_2.pdf). Solutions: version 1, [exercises 1 to 3](ENG_TP1_2nd_Term_2025_Version_1_Solution_1_To_3.pdf) and [exercise 4](ENG_TP1_2nd_Term_2025_Version_1_Solution_4.pdf); version 2, [exercises 1 to 3](ENG_TP1_2nd_Term_2025_Version_2_Solution_1_To_3.pdf) and [exercise 4](ENG_TP1_2nd_Term_2025_Version_2_Solution_4.pdf) |
+| 2026, 1st-term midterm | [Version 1](ENG_Midterm_1st_Term_2026_Version_1.pdf), [Version 2](ENG_Midterm_1st_Term_2026_Version_2.pdf) |
+| Exercises | [AM receivers](Exercises/ENG_AM_Receiver_Exercises.pdf), [1st-term guide 2025](Exercises/ENG_Exercise_Guide_1st_Term_2025.pdf) (decibels, noise and AM) and [model exercises for the midterm](Exercises/ENG_Midterm_Model_Exercises_2025.pdf) |
 
 ---
 
@@ -59,8 +61,9 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/AM_Modulation_Th
 ---
 
 ## Common Issues
-1. **There are no answer keys for the evaluated assignments:** only the exercise guides marked as solved include results.
-2. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
+1. **Not every assignment has an answer key:** only the files with `Solution` or `Solved` in the name include results.
+2. **Some solutions were written by hand in class:** they are published as typed versions with the values calculated again, so they can differ in format from the original.
+3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 
 ---
 
@@ -83,6 +86,7 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 - Eng. and Prof. Facundo Costarelli: teacher of Communication Systems since 2022
 - Eng. and Prof. Adrián Darío Rosa: teacher of Communication Systems in 2021, 2022, 2023 and 2024
 - Eng. and Prof. Carolina Castiglione: teacher of Communication Systems in 2025
+- Eng. and Prof. Germán Lenne: teacher of Communication Systems in 2026
 
 ---
 

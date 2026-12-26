@@ -2,7 +2,7 @@
 
 [English](README.md) | **Español**
 
-Trabajos prácticos, guías de laboratorio y ejercicios usados como docente de electrónica en el Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), en las materias Sistemas de Comunicaciones y Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA). Cada carpeta tiene su propia documentación, y cada documento está en español (`ESP_`, el original) y en inglés (`ENG_`).
+Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resoluciones usados como docente de electrónica en el Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), en las materias Sistemas de Comunicaciones y Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA). Cada carpeta tiene su propia documentación, y cada documento está en español (`ESP_`, el original) y en inglés (`ENG_`).
 
 ---
 
@@ -12,10 +12,11 @@ Trabajos prácticos, guías de laboratorio y ejercicios usados como docente de e
 
 | Proyecto | Descripción | Herramientas |
 | :--- | :--- | :--- |
+| [Apuntes de clase 2026](Communication_Systems/Class_Notes_2026/README_ESP.md) | Teoría, ejemplos resueltos y ejercicios de todo el curso, clase por clase | Word, PDF |
 | [Decibeles, ruido y radioenlaces](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ESP.md) | Balances de potencia, índice de ruido y relación señal a ruido, 2021 a 2026 | Word, PDF |
 | [Análisis de Fourier](Communication_Systems/Fourier_Analysis/README_ESP.md) | Series, transformada y espectro de potencia | PDF |
 | [Laboratorio de filtros](Communication_Systems/Filters_Lab/README_ESP.md) | Filtros pasivos y activos: diseño, simulación y medición | LTspice |
-| [Teoría de modulación AM](Communication_Systems/AM_Modulation_Theory/README_ESP.md) | Índice de modulación, espectro, potencia y receptores | Word, PDF |
+| [Teoría de modulación AM](Communication_Systems/AM_Modulation_Theory/README_ESP.md) | Parciales, trabajos y resoluciones: índice de modulación, espectro, potencia y receptores | Word, PDF |
 | [Laboratorio de modulador AM](Communication_Systems/AM_Modulator_Lab/README_ESP.md) | Modulador de bajo nivel con oscilador Colpitts | LTspice |
 | [FM, PM y receptor superheterodino](Communication_Systems/FM_PM_And_Superheterodyne_Receiver/README_ESP.md) | Unidad completa con guías resueltas y modelos de práctica | Word, PDF |
 | [Modulación digital](Communication_Systems/Digital_Modulation/README_ESP.md) | Cinco clases con apunte y presentación, y 20 ejercicios resueltos | Word, PowerPoint |
@@ -46,7 +47,7 @@ En Windows, algunas rutas son largas. Si el checkout falla, ejecutar antes `git 
 ---
 
 ## Sobre el material
-Se publican consignas, ejercicios y un [resumen de resultados de laboratorio](Communication_Systems/Lab_Results_2025_2026/README_ESP.md). El resumen usa mediciones y fotografías recortadas de los trabajos de los estudiantes, sin identificarlos. El repositorio no contiene nombres, caras, informes completos ni notas de estudiantes, ni respuestas de evaluaciones.
+Se publican apuntes de clase, consignas, ejercicios, resoluciones y un [resumen de resultados de laboratorio](Communication_Systems/Lab_Results_2025_2026/README_ESP.md). El resumen usa mediciones y fotografías recortadas de los trabajos de los estudiantes, sin identificarlos. El repositorio no contiene nombres, caras, informes completos ni calificaciones de estudiantes.
 
 ---
 

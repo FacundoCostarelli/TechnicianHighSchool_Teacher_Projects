@@ -1,6 +1,6 @@
 # Teoría de modulación AM
 
-**Descripción Breve:** Trabajos prácticos escritos y ejercicios de modulación de amplitud de 2022 a 2025: índice de modulación, espectro, distribución de potencia, modulador de bajo nivel, detector de envolvente y receptores de AM.
+**Descripción Breve:** Parciales, trabajos prácticos escritos y ejercicios de modulación de amplitud de 2022 a 2026, muchos con resolución: índice de modulación, espectro, distribución de potencia, modulador de bajo nivel, detector de envolvente y receptores de AM.
 
 ![Modulador por emisor del trabajo de 2022](Images/AM_Modulator_2022.png)
 
@@ -36,8 +36,10 @@
 | 2022 | [Trabajo práctico 1](ESP_TP1_2nd_Term_2022.pdf) y [recuperatorio](ESP_TP1_2nd_Term_2022_Makeup.pdf) |
 | 2023 | [Trabajo práctico 1](ESP_TP1_2nd_Term_2023.pdf) |
 | 2024 | [Trabajo práctico 1](ESP_TP1_2nd_Term_2024.pdf) y [problemas adicionales](Exercises/ESP_AM_Additional_Problems_2024.pdf) |
-| 2025 | Trabajo práctico 1, [tema 1](ESP_TP1_2nd_Term_2025_Version_1.pdf) y [tema 2](ESP_TP1_2nd_Term_2025_Version_2.pdf) |
-| Ejercicios | [Receptores de AM](Exercises/ESP_AM_Receiver_Exercises.pdf) |
+| 2025, parcial del 1.º cuatrimestre | [Tema 1](ESP_Midterm_1st_Term_2025_Version_1.pdf), [Tema 2](ESP_Midterm_1st_Term_2025_Version_2.pdf), [Tema 3](ESP_Midterm_1st_Term_2025_Version_3.pdf), [Tema 4](ESP_Midterm_1st_Term_2025_Version_4.pdf). Resoluciones: [tema 1](ESP_Midterm_1st_Term_2025_Version_1_Solution.pdf), [tema 2](ESP_Midterm_1st_Term_2025_Version_2_Solution.pdf), [tema 3](ESP_Midterm_1st_Term_2025_Version_3_Solution.pdf), [tema 4](ESP_Midterm_1st_Term_2025_Version_4_Solution.pdf). [Recuperatorio con resolución](ESP_Midterm_Makeup_1st_Term_2025_Solution.pdf) |
+| 2025, 2.º cuatrimestre | Trabajo práctico 1, [tema 1](ESP_TP1_2nd_Term_2025_Version_1.pdf) y [tema 2](ESP_TP1_2nd_Term_2025_Version_2.pdf). Resoluciones: tema 1, [ejercicios 1 a 3](ESP_TP1_2nd_Term_2025_Version_1_Solution_1_To_3.pdf) y [ejercicio 4](ESP_TP1_2nd_Term_2025_Version_1_Solution_4.pdf); tema 2, [ejercicios 1 a 3](ESP_TP1_2nd_Term_2025_Version_2_Solution_1_To_3.pdf) y [ejercicio 4](ESP_TP1_2nd_Term_2025_Version_2_Solution_4.pdf) |
+| 2026, parcial del 1.º cuatrimestre | [Tema 1](ESP_Midterm_1st_Term_2026_Version_1.pdf), [Tema 2](ESP_Midterm_1st_Term_2026_Version_2.pdf) |
+| Ejercicios | [Receptores de AM](Exercises/ESP_AM_Receiver_Exercises.pdf), [guía del 1.º cuatrimestre de 2025](Exercises/ESP_Exercise_Guide_1st_Term_2025.pdf) (decibeles, ruido y AM) y [ejercicios modelo del parcial](Exercises/ESP_Midterm_Model_Exercises_2025.pdf) |
 
 ---
 
@@ -59,8 +61,9 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/AM_Modulation_Th
 ---
 
 ## Problemas Comunes
-1. **No hay respuestas de los trabajos evaluados:** solo las guías de ejercicios marcadas como resueltas incluyen resultados.
-2. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
+1. **No todos los trabajos tienen respuestas:** solo los archivos con `Solution` o `Solved` en el nombre incluyen resultados.
+2. **Algunas resoluciones se escribieron a mano en clase:** se publican pasadas en limpio, con los valores calculados de nuevo, por lo que el formato puede diferir del original.
+3. **Cada documento tiene dos versiones:** los archivos que empiezan con `ESP_` están en español y los que empiezan con `ENG_` están en inglés. La versión en español es la original.
 
 ---
 
@@ -83,6 +86,7 @@ Este proyecto está licenciado bajo la Licencia Pública General GNU v3.0. Ver e
 - Ing. y Prof. Facundo Costarelli: docente de Sistemas de Comunicaciones desde 2022
 - Ing. y Prof. Adrián Darío Rosa: docente de Sistemas de Comunicaciones en 2021, 2022, 2023 y 2024
 - Ing. y Prof. Carolina Castiglione: docente de Sistemas de Comunicaciones en 2025
+- Ing. y Prof. Germán Lenne: docente de Sistemas de Comunicaciones en 2026
 
 ---
 
