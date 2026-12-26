@@ -100,7 +100,7 @@ Este proyecto está licenciado bajo la Licencia Pública General GNU v3.0. Ver e
 
 ## Autores
 - Ing. y Prof. Facundo Costarelli: docente de Sistemas de Comunicaciones desde 2022
-- Ing. y Prof. Adrián Darío Rosa: docente de Sistemas de Comunicaciones en 2022, 2023 y 2024
+- Ing. y Prof. Adrián Darío Rosa: docente de Sistemas de Comunicaciones en 2021, 2022, 2023 y 2024
 - Ing. y Prof. Carolina Castiglione: docente de Sistemas de Comunicaciones en 2025
 - Ing. y Prof. Germán Lenne: docente de Sistemas de Comunicaciones en 2026
 

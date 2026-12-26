@@ -68,7 +68,7 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 
 ## Authors
 - Eng. and Prof. Facundo Costarelli: teacher of Communication Systems since 2022
-- Eng. and Prof. Adrián Darío Rosa: teacher of Communication Systems in 2022, 2023 and 2024
+- Eng. and Prof. Adrián Darío Rosa: teacher of Communication Systems in 2021, 2022, 2023 and 2024
 
 ---
 
