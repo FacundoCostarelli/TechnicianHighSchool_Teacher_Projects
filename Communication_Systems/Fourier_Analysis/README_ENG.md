@@ -1,6 +1,6 @@
 # Fourier Analysis
 
-**Brief Description:** Exercises about Fourier series and transform applied to communications: signal spectrum, power spectrum, filtering of harmonics and multiplication by a carrier. Assignments, midterm exams and solutions from 2021 to 2024.
+**Brief Description:** Exercises about Fourier series and transform applied to communications: signal spectrum, power spectrum, filtering of harmonics and multiplication by a carrier. Assignments, midterm exams and solutions from 2022 to 2024.
 
 ---
 
@@ -21,8 +21,6 @@
 | File | Content |
 | :--- | :--- |
 | [TP_2024_Fourier_Series.pdf](ENG_TP_2024_Fourier_Series.pdf) | Series of sawtooth, square and triangular waves using a table, sum of waveforms and power spectrum in dBm |
-| [Fourier_Series_Exercises.pdf](ENG_Fourier_Series_Exercises.pdf) | Effect of a first-order filter on the harmonics and on the mean value |
-| [TP2_2021_Fourier_Transform.pdf](ENG_TP2_2021_Fourier_Transform.pdf) | Transform, band limits and product by a cosine |
 | [Additional_Problems_2024.pdf](ENG_Additional_Problems_2024.pdf) | Spectral density of a decaying exponential, product by a cosine and spectral overlap |
 | [Fourier_Analysis_Of_Noisy_Signals.pdf](ENG_Fourier_Analysis_Of_Noisy_Signals.pdf) | How the spectrum recovers a signal hidden by noise |
 | 1st-term midterm 2022 | [Exam](Exams/ENG_Midterm_1st_Term_2022.pdf) and [makeup](Exams/ENG_Midterm_1st_Term_2022_Makeup.pdf) |

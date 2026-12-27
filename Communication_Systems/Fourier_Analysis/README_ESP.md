@@ -1,6 +1,6 @@
 # Análisis de Fourier
 
-**Descripción Breve:** Ejercicios de series y transformada de Fourier aplicadas a comunicaciones: espectro de señales, espectro de potencia, filtrado de armónicos y multiplicación por una portadora. Trabajos, parciales y resoluciones de 2021 a 2024.
+**Descripción Breve:** Ejercicios de series y transformada de Fourier aplicadas a comunicaciones: espectro de señales, espectro de potencia, filtrado de armónicos y multiplicación por una portadora. Trabajos, parciales y resoluciones de 2022 a 2024.
 
 ---
 
@@ -21,8 +21,6 @@
 | Archivo | Contenido |
 | :--- | :--- |
 | [TP_2024_Fourier_Series.pdf](ESP_TP_2024_Fourier_Series.pdf) | Series de ondas diente de sierra, cuadrada y triangular usando tabla, suma de ondas y espectro de potencia en dBm |
-| [Fourier_Series_Exercises.pdf](ESP_Fourier_Series_Exercises.pdf) | Efecto de un filtro de primer orden sobre los armónicos y el valor medio |
-| [TP2_2021_Fourier_Transform.pdf](ESP_TP2_2021_Fourier_Transform.pdf) | Transformada, frecuencias límite y producto por un coseno |
 | [Additional_Problems_2024.pdf](ESP_Additional_Problems_2024.pdf) | Densidad espectral de una exponencial decreciente, producto por un coseno y solapamiento de espectros |
 | [Fourier_Analysis_Of_Noisy_Signals.pdf](ESP_Fourier_Analysis_Of_Noisy_Signals.pdf) | Cómo el espectro permite recuperar una señal tapada por ruido |
 | Primer parcial 2022 | [Examen](Exams/ESP_Midterm_1st_Term_2022.pdf) y [recuperatorio](Exams/ESP_Midterm_1st_Term_2022_Makeup.pdf) |

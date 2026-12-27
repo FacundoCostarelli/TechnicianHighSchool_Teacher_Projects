@@ -13,7 +13,7 @@ Class notes, assignments, laboratory guides, exercises and solutions used as an 
 | Project | Description | Tools |
 | :--- | :--- | :--- |
 | [Class notes 2026](Communication_Systems/Class_Notes_2026/README_ENG.md) | Theory, solved examples and exercises of the whole course, class by class | Word, PDF |
-| [Decibels, noise and radio links](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ENG.md) | Power budgets, noise figure and signal-to-noise ratio, 2021 to 2026 | Word, PDF |
+| [Decibels, noise and radio links](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ENG.md) | Power budgets, noise figure and signal-to-noise ratio, 2022 to 2026 | Word, PDF |
 | [Fourier analysis](Communication_Systems/Fourier_Analysis/README_ENG.md) | Series, transform and power spectrum, with midterm exams | Word, PDF |
 | [Filters lab](Communication_Systems/Filters_Lab/README_ENG.md) | Passive and active filters: design, simulation and measurement | LTspice |
 | [AM modulation theory](Communication_Systems/AM_Modulation_Theory/README_ENG.md) | Midterm exams, assignments and solutions: modulation index, spectrum, power and receivers | Word, PDF |
@@ -58,3 +58,4 @@ Licensed under the [GNU General Public License v3.0](LICENSE), except for third-
 ---
 
 ## Author
+Eng. and Prof. Facundo Costarelli, electronics teacher: Communication Systems since 2022, and AMESEA in 2025. Several assignments were written by or together with other teachers of the school: Eng. and Prof. Adrián Darío Rosa (Communication Systems in 2021, 2022, 2023 and 2024), Eng. and Prof. Carolina Castiglione (2025) and Eng. and Prof. Germán Lenne (2026). The authors are named in each folder.

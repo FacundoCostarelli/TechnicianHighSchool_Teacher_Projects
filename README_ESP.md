@@ -13,7 +13,7 @@ Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resol
 | Proyecto | Descripción | Herramientas |
 | :--- | :--- | :--- |
 | [Apuntes de clase 2026](Communication_Systems/Class_Notes_2026/README_ESP.md) | Teoría, ejemplos resueltos y ejercicios de todo el curso, clase por clase | Word, PDF |
-| [Decibeles, ruido y radioenlaces](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ESP.md) | Balances de potencia, índice de ruido y relación señal a ruido, 2021 a 2026 | Word, PDF |
+| [Decibeles, ruido y radioenlaces](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ESP.md) | Balances de potencia, índice de ruido y relación señal a ruido, 2022 a 2026 | Word, PDF |
 | [Análisis de Fourier](Communication_Systems/Fourier_Analysis/README_ESP.md) | Series, transformada y espectro de potencia, con parciales | Word, PDF |
 | [Laboratorio de filtros](Communication_Systems/Filters_Lab/README_ESP.md) | Filtros pasivos y activos: diseño, simulación y medición | LTspice |
 | [Teoría de modulación AM](Communication_Systems/AM_Modulation_Theory/README_ESP.md) | Parciales, trabajos y resoluciones: índice de modulación, espectro, potencia y receptores | Word, PDF |
@@ -58,3 +58,4 @@ Licenciado bajo la [Licencia Pública General GNU v3.0](LICENSE), salvo el mater
 ---
 
 ## Autor
+Ing. y Prof. Facundo Costarelli, docente de electrónica: Sistemas de Comunicaciones desde 2022, y AMESEA en 2025. Varios trabajos fueron escritos por otros docentes de la escuela o junto con ellos: Ing. y Prof. Adrián Darío Rosa (Sistemas de Comunicaciones en 2021, 2022, 2023 y 2024), Ing. y Prof. Carolina Castiglione (2025) e Ing. y Prof. Germán Lenne (2026). Los autores figuran en cada carpeta.

@@ -1,6 +1,6 @@
 # Decibels, Noise and Radio Links
 
-**Brief Description:** Assignments and exercises from 2021 to 2026 about power budgets in communication systems: decibels, thermal noise, noise figure, signal-to-noise ratio and channel attenuation.
+**Brief Description:** Assignments and exercises from 2022 to 2026 about power budgets in communication systems: decibels, thermal noise, noise figure, signal-to-noise ratio and channel attenuation.
 
 ![Radio link with receiver gains](Images/ENG_Radio_Link.png)
 
@@ -38,7 +38,7 @@
 | [2024](2024) | Assignment 1 and makeup |
 | [2025](2025) | Assignment 1, versions 1 and 2, makeup, and special exam with solutions for [version 1](2025/ENG_TP1_2025_Special_Exam_Version_1_Solution.pdf) and [version 2](2025/ENG_TP1_2025_Special_Exam_Version_2_Solution.pdf) |
 | [2026](2026) | Assignment 1, versions 1 and 2, with solutions for [version 1](2026/ENG_TP1_2026_Version_1_Solution.pdf) and [version 2](2026/ENG_TP1_2026_Version_2_Solution.pdf) |
-| [Exercises](Exercises) | Formula sheet, [notes on the decibel with solved exercises](Exercises/ENG_Decibel_Notes_And_Exercises_Solved.pdf), [solved exercise on maximum bandwidth](Exercises/ENG_Maximum_Bandwidth_Exercise_Solved.pdf), 2021 noise exercises, review for the 2026 assignment and a solved real case: the 5.2 GHz link between a Wi-Fi access point and an outdoor NanoStation, 50 m apart with a wall between them |
+| [Exercises](Exercises) | Formula sheet, [notes on the decibel with solved exercises](Exercises/ENG_Decibel_Notes_And_Exercises_Solved.pdf), [solved exercise on maximum bandwidth](Exercises/ENG_Maximum_Bandwidth_Exercise_Solved.pdf), review for the 2026 assignment and a solved real case: the 5.2 GHz link between a Wi-Fi access point and an outdoor NanoStation, 50 m apart with a wall between them |
 
 ---
 

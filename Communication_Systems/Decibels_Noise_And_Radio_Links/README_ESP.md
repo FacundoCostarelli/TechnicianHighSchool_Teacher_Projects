@@ -1,6 +1,6 @@
 # Decibeles, ruido y radioenlaces
 
-**Descripción Breve:** Trabajos prácticos y ejercicios de 2021 a 2026 sobre balances de potencia en sistemas de comunicaciones: decibeles, ruido térmico, índice de ruido, relación señal a ruido y atenuación del canal.
+**Descripción Breve:** Trabajos prácticos y ejercicios de 2022 a 2026 sobre balances de potencia en sistemas de comunicaciones: decibeles, ruido térmico, índice de ruido, relación señal a ruido y atenuación del canal.
 
 ![Radioenlace con las ganancias del receptor](Images/ESP_Radio_Link.png)
 
@@ -38,7 +38,7 @@
 | [2024](2024) | Trabajo práctico 1 y recuperatorio |
 | [2025](2025) | Trabajo práctico 1, temas 1 y 2, recuperatorio, y examen especial con resolución del [tema 1](2025/ESP_TP1_2025_Special_Exam_Version_1_Solution.pdf) y del [tema 2](2025/ESP_TP1_2025_Special_Exam_Version_2_Solution.pdf) |
 | [2026](2026) | Trabajo práctico 1, temas 1 y 2, con resolución del [tema 1](2026/ESP_TP1_2026_Version_1_Solution.pdf) y del [tema 2](2026/ESP_TP1_2026_Version_2_Solution.pdf) |
-| [Exercises](Exercises) | Hoja de fórmulas, [apunte del decibel con ejercicios resueltos](Exercises/ESP_Decibel_Notes_And_Exercises_Solved.pdf), [ejercicio resuelto de ancho de banda máximo](Exercises/ESP_Maximum_Bandwidth_Exercise_Solved.pdf), ejercicios de ruido de 2021, repaso para el trabajo de 2026 y un caso real resuelto: el enlace de 5,2 GHz entre un punto de acceso Wi-Fi y un NanoStation exterior, a 50 m y con una pared de por medio |
+| [Exercises](Exercises) | Hoja de fórmulas, [apunte del decibel con ejercicios resueltos](Exercises/ESP_Decibel_Notes_And_Exercises_Solved.pdf), [ejercicio resuelto de ancho de banda máximo](Exercises/ESP_Maximum_Bandwidth_Exercise_Solved.pdf), repaso para el trabajo de 2026 y un caso real resuelto: el enlace de 5,2 GHz entre un punto de acceso Wi-Fi y un NanoStation exterior, a 50 m y con una pared de por medio |
 
 ---
 
