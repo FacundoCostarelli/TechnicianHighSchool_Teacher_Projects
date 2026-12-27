@@ -2,7 +2,7 @@
 
 [English](README.md) | **Español**
 
-Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resoluciones usados como docente de electrónica en el Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), en las materias Sistemas de Comunicaciones y Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA). Cada carpeta tiene su propia documentación, y cada documento está en español (`ESP_`, el original) y en inglés (`ENG_`).
+Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resoluciones usados como docente de electrónica en el Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), en las materias Sistemas de Comunicaciones y Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA). Cada carpeta tiene su propia documentación, y cada documento está en español (`ESP_`, el original) y en inglés (`ENG_`), salvo los apuntes de teoría, que están solo en español.
 
 ---
 
@@ -13,6 +13,7 @@ Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resol
 | Proyecto | Descripción | Herramientas |
 | :--- | :--- | :--- |
 | [Apuntes de clase 2026](Communication_Systems/Class_Notes_2026/README_ESP.md) | Teoría, ejemplos resueltos y ejercicios de todo el curso, clase por clase | Word, PDF |
+| [Apuntes de teoría](Communication_Systems/Theory_Notes/README_ESP.md) | Señales, ruido, ondas, FM y transistores, de Adrián Darío Rosa | PDF |
 | [Decibeles, ruido y radioenlaces](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ESP.md) | Balances de potencia, índice de ruido y relación señal a ruido, 2022 a 2026 | Word, PDF |
 | [Análisis de Fourier](Communication_Systems/Fourier_Analysis/README_ESP.md) | Series, transformada y espectro de potencia, con parciales | Word, PDF |
 | [Laboratorio de filtros](Communication_Systems/Filters_Lab/README_ESP.md) | Filtros pasivos y activos: diseño, simulación y medición | LTspice |
@@ -26,6 +27,7 @@ Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resol
 
 | Proyecto | Descripción | Herramientas |
 | :--- | :--- | :--- |
+| [Apuntes de teoría](Analog_Circuit_Testing/Theory_Notes/README_ESP.md) | Circuitos, magnetismo, corriente alterna y resonancia, de Adrián Darío Rosa | PDF |
 | [Guías de laboratorio de mediciones](Analog_Circuit_Testing/Measurement_Lab_Guides/README_ESP.md) | Multímetros, teoremas de circuitos, voltímetros de alterna y osciloscopios | Word, PDF |
 | [Análisis de circuitos](Analog_Circuit_Testing/Circuit_Analysis/README_ESP.md) | Redes de resistencias, nodos, superposición, capacitores y alterna | PDF |
 | [Exámenes](Analog_Circuit_Testing/Exams/README_ESP.md) | Exámenes de 2024 y 2025, varios con resolución | Word, PDF |
@@ -53,7 +55,7 @@ Se publican apuntes de clase, consignas, ejercicios, resoluciones y un [resumen 
 ---
 
 ## Licencia
-Licenciado bajo la [Licencia Pública General GNU v3.0](LICENSE), salvo el material de terceros (figuras de libros, logo de la escuela, fotografías tomadas por estudiantes), que conserva sus propios términos.
+Licenciado bajo la [Licencia Pública General GNU v3.0](LICENSE), salvo el material de terceros (apuntes de teoría de Adrián Darío Rosa, figuras de libros, logo de la escuela, fotografías tomadas por estudiantes), que conserva sus propios términos.
 
 ---
 
