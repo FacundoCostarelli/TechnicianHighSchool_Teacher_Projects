@@ -51,9 +51,11 @@ What the 2025 groups measured is in [Lab results](../Lab_Results_2025_2026/READM
 
 Video tutorials recorded for this lab (in Spanish):
 
-- [Basic LTspice tutorial: output response to a sine input](https://youtu.be/x3BXIxUsyPs)
-- [Basic LTspice tutorial: output response to a square input](https://youtu.be/6d8fu5c9unA)
-- [Basic LTspice tutorial: frequency response](https://youtu.be/Yu4wT1yEgn0)
+- [Basic LTspice tutorial: frequency response](https://youtu.be/Yu4wT1yEgn0) · [English subtitles](Subtitles/ENG_LTspice_1_Frequency_Response.srt)
+- [Basic LTspice tutorial: output response to a sine input](https://youtu.be/x3BXIxUsyPs) · [English subtitles](Subtitles/ENG_LTspice_2_Sine_Input.srt)
+- [Basic LTspice tutorial: output response to a square input](https://youtu.be/6d8fu5c9unA) · [English subtitles](Subtitles/ENG_LTspice_3_Square_Input.srt)
+
+The audio is in Spanish.
 
 ---
 

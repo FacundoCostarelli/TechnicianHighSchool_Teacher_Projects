@@ -1,0 +1,665 @@
+1
+00:00:10,420 --> 00:00:15,189
+Hi! We continue with the analysis of the filters.
+
+2
+00:00:20,480 --> 00:00:28,249
+Now we see what happens at the output when I feed in
+a signal, in this case a sine wave.
+
+3
+00:00:29,920 --> 00:00:33,460
+We want to see how the circuit responds.
+
+4
+00:00:33,540 --> 00:00:39,925
+By output response we mean the output signal we get
+for a given input.
+
+5
+00:00:44,560 --> 00:00:52,252
+There is one for a sine wave, another for a square
+wave, another for a triangular wave.
+
+6
+00:00:54,580 --> 00:00:57,500
+So there are several output responses.
+
+7
+00:00:57,580 --> 00:01:05,657
+We are no longer looking at the transfer function,
+but at what happens with an input signal.
+
+8
+00:01:07,460 --> 00:01:12,240
+How do we do it? I have the same circuit as before,
+a band-pass filter.
+
+9
+00:01:12,320 --> 00:01:19,243
+We right-click the source and, under Functions,
+choose one instead of (none).
+
+10
+00:01:22,380 --> 00:01:27,360
+We have PULSE, SINE, EXP, SFFM, PWL: there are
+several types of signals.
+
+11
+00:01:27,440 --> 00:01:31,978
+We will use the first two. In this case, SINE.
+
+12
+00:01:35,540 --> 00:01:39,580
+In DC offset we enter 0. What does offset mean?
+
+13
+00:01:39,660 --> 00:01:44,122
+It is the DC voltage that the signal sits on.
+
+14
+00:01:44,480 --> 00:01:53,018
+With 0, the positive half cycle equals the negative
+one: they are symmetrical, with the same area.
+
+15
+00:01:54,380 --> 00:02:00,226
+If I set an offset other than zero, say 2, my signal
+is raised:
+
+16
+00:02:01,440 --> 00:02:07,517
+more area in the positive half cycle and less in the
+negative one.
+
+17
+00:02:08,440 --> 00:02:13,380
+So the offset moves up or down the signal we want to
+study.
+
+18
+00:02:13,460 --> 00:02:18,845
+I want a signal with no DC. We assume an ideal AC
+signal.
+
+19
+00:02:20,560 --> 00:02:25,329
+A non-ideal one will probably have some DC level.
+
+20
+00:02:28,530 --> 00:02:34,068
+We set an amplitude of 5 V and choose a frequency of
+1 kHz.
+
+21
+00:02:36,450 --> 00:02:42,373
+Delay, phase and number of cycles don't matter now.
+We click OK.
+
+22
+00:02:42,910 --> 00:02:50,295
+The label is there. With the M key and the mouse I
+can drag the different elements.
+
+23
+00:02:54,430 --> 00:03:01,738
+Now we go to .ac and choose Transient. Some people
+call it the transient response.
+
+24
+00:03:06,370 --> 00:03:12,139
+Systems have a transient response and a steady-state
+response.
+
+25
+00:03:13,510 --> 00:03:20,190
+That is the output response. Don't confuse it with
+the transfer function: they are different things.
+
+26
+00:03:20,270 --> 00:03:24,770
+The transfer function depends on the components of
+the circuit
+
+27
+00:03:24,850 --> 00:03:29,004
+and is related to the frequency response.
+
+28
+00:03:32,410 --> 00:03:37,872
+The output response, however, is different for each
+input.
+
+29
+00:03:41,390 --> 00:03:48,467
+Since the signal is 1 kHz, the period is one over
+the frequency: 1 millisecond.
+
+30
+00:03:53,410 --> 00:03:59,025
+The period is the time the signal takes to repeat
+its cycle.
+
+31
+00:03:59,470 --> 00:04:05,624
+It is that interval, from the start of the signal
+until it repeats.
+
+32
+00:04:15,450 --> 00:04:22,912
+I know the period is 1 ms. I have to tell the
+program how many cycles I want to see.
+
+33
+00:04:26,470 --> 00:04:31,370
+This is a visual analysis, and we want to see enough
+to identify the concepts.
+
+34
+00:04:31,450 --> 00:04:36,219
+We enter 5 ms, that is, five cycles of 1 ms each.
+
+35
+00:04:48,130 --> 00:04:54,822
+We click OK. I build it from this menu, but you can
+also type the command.
+
+36
+00:05:00,350 --> 00:05:04,735
+This way is easier. We place it around here.
+
+37
+00:05:05,390 --> 00:05:11,159
+It doesn't matter where you place the labels:
+nothing changes.
+
+38
+00:05:13,550 --> 00:05:16,510
+We click Zoom to Fit so that it looks right.
+
+39
+00:05:16,590 --> 00:05:20,550
+Something turned blue: it is the previous command.
+
+40
+00:05:20,630 --> 00:05:25,450
+Blue means it is commented out, disabled, as if
+paused.
+
+41
+00:05:25,530 --> 00:05:31,607
+The program will not read that command. When it is
+black, it does.
+
+42
+00:05:36,490 --> 00:05:40,798
+It is just the way the program is designed.
+
+43
+00:05:42,570 --> 00:05:45,970
+Now we click Play, or Run, whichever you prefer.
+
+44
+00:05:46,050 --> 00:05:52,665
+By default, the program shows me the output, in
+blue, and also a current.
+
+45
+00:06:01,530 --> 00:06:08,145
+Sometimes it plots signals by default. You don't
+have to do it like this.
+
+46
+00:06:12,490 --> 00:06:19,336
+Remember that we can have several plot panes, or
+everything in the same one.
+
+47
+00:06:28,410 --> 00:06:35,333
+For the output response, I would recommend having
+everything in the same one.
+
+48
+00:06:35,690 --> 00:06:40,613
+Why? Because when you measure with the oscilloscope
+
+49
+00:06:42,490 --> 00:06:48,644
+you will most likely have both signals together on
+the same screen.
+
+50
+00:06:51,590 --> 00:06:56,975
+The blue one is the output. I also want to see the
+input.
+
+51
+00:06:57,470 --> 00:07:02,624
+We go to Add Traces and choose the first one,
+V(n001).
+
+52
+00:07:05,080 --> 00:07:10,465
+Since I know the blue one is the output, it is very
+easy.
+
+53
+00:07:14,420 --> 00:07:20,651
+Here it shows only the blue one. If I click the
+others, they appear:
+
+54
+00:07:26,140 --> 00:07:33,294
+the green one, the blue one and the red one, which
+is the middle of the circuit.
+
+55
+00:07:36,260 --> 00:07:41,440
+Notice that cascading filters already introduces a
+change in phase.
+
+56
+00:07:41,520 --> 00:07:48,220
+We discussed it in class: the phase is the angle at
+which the signal starts.
+
+57
+00:07:48,300 --> 00:07:50,340
+We can also talk about a shift in time.
+
+58
+00:07:50,420 --> 00:07:57,112
+They all start here, but at 0.5 ms they don't all
+cross at the same point.
+
+59
+00:07:59,480 --> 00:08:06,800
+At the zero crossing, the green one is here, the
+blue one here and the red one a bit behind.
+
+60
+00:08:06,880 --> 00:08:13,726
+So they cross zero at different times, even if the
+difference is very small.
+
+61
+00:08:18,440 --> 00:08:24,978
+The blue and the green are very close, but still
+slightly apart in time.
+
+62
+00:08:27,320 --> 00:08:34,012
+We care about the input and the output, so we keep
+the green and the blue.
+
+63
+00:08:45,520 --> 00:08:50,905
+We can also choose the signal by clicking on the
+circuit.
+
+64
+00:08:56,200 --> 00:09:03,892
+Watch the color the program assigns: check which one
+is the input and which the output.
+
+65
+00:09:06,420 --> 00:09:12,260
+In the previous video, the filter had a lower cutoff
+frequency of 300 Hz
+
+66
+00:09:12,340 --> 00:09:15,494
+and an upper one of 3.4 kHz.
+
+67
+00:09:18,460 --> 00:09:25,320
+We chose them because of the telephone baseband,
+which uses that frequency range.
+
+68
+00:09:25,400 --> 00:09:31,169
+If I use a frequency of 1 kHz, picture the previous
+Bode plot:
+
+69
+00:09:34,420 --> 00:09:40,728
+my 1 kHz is almost in the middle of the plot, on
+that hill it formed.
+
+70
+00:09:45,820 --> 00:09:50,435
+Now let's think of an ideal frequency response.
+
+71
+00:09:53,370 --> 00:09:59,524
+In a band-pass filter, the two cutoff frequencies
+set the passband.
+
+72
+00:10:03,470 --> 00:10:10,932
+In a low-pass filter it is below the cutoff
+frequency and, in a high-pass, above it.
+
+73
+00:10:15,540 --> 00:10:23,309
+In an ideal passband, the transfer function is 1:
+the signal passes without attenuation.
+
+74
+00:10:31,320 --> 00:10:38,089
+The response we saw was not ideal. Partly because of
+the commercial values,
+
+75
+00:10:38,420 --> 00:10:46,112
+and also because of something that happens when
+stages are cascaded, filters or others.
+
+76
+00:10:47,420 --> 00:10:52,266
+In general, one stage is mismatched with the next.
+
+77
+00:10:56,580 --> 00:11:01,580
+Matched means that the output impedance of one stage
+
+78
+00:11:05,360 --> 00:11:09,668
+equals the input impedance of the next one.
+
+79
+00:11:10,420 --> 00:11:15,035
+That way I would get the maximum power transfer
+
+80
+00:11:16,660 --> 00:11:19,460
+and there would be no odd attenuation like the one
+we see now.
+
+81
+00:11:19,540 --> 00:11:22,925
+There are two ways to solve it.
+
+82
+00:11:26,440 --> 00:11:33,209
+One is for the next stage to have a very high
+impedance, close to infinity.
+
+83
+00:11:34,940 --> 00:11:42,094
+In our case, the first stage, C1 and R1, has an
+output impedance seen from here.
+
+84
+00:11:54,390 --> 00:12:00,082
+The next one must have an impedance at least 10
+times larger,
+
+85
+00:12:04,350 --> 00:12:10,042
+so that no current leaks and no voltage drops
+between stages.
+
+86
+00:12:16,410 --> 00:12:20,487
+The other option is to connect a buffer:
+
+87
+00:12:25,450 --> 00:12:31,142
+an operational amplifier in follower mode. We will
+do it now.
+
+88
+00:12:34,610 --> 00:12:39,610
+That makes sure one stage is isolated from the next.
+
+89
+00:12:43,290 --> 00:12:49,752
+Another option, which I will only mention, is to use
+matching networks.
+
+90
+00:12:50,550 --> 00:12:55,390
+The idea is that, at this point, the output
+impedance of one stage
+
+91
+00:12:55,470 --> 00:13:01,778
+equals the input impedance of the next one, and so
+on at every stage.
+
+92
+00:13:03,590 --> 00:13:08,359
+If we have 15 stages, I want all of them matched.
+
+93
+00:13:09,450 --> 00:13:14,912
+Also with the generator, which may have its own
+impedance.
+
+94
+00:13:16,230 --> 00:13:22,615
+And at the output, in case I add a load: a
+loudspeaker or a headphone.
+
+95
+00:13:23,590 --> 00:13:30,821
+That gives maximum transfer: the system filters but,
+ideally, does not attenuate.
+
+96
+00:13:36,310 --> 00:13:41,541
+Right, that is why the green and the blue do not
+match.
+
+97
+00:13:56,240 --> 00:14:03,600
+What happens if I connect an operational amplifier,
+which has this triangular shape?
+
+98
+00:14:03,680 --> 00:14:09,680
+It has two differential inputs. I mention it just as
+a side note.
+
+99
+00:14:13,420 --> 00:14:19,380
+VCC goes to the plus side and VEE to the minus side:
+a split supply.
+
+100
+00:14:19,460 --> 00:14:26,768
+−15 V on the negative one and +15 V on the positive
+one. That is the power supply.
+
+101
+00:14:28,700 --> 00:14:35,777
+What is inside doesn't matter. Its input resistance
+is infinite, or very large.
+
+102
+00:14:36,480 --> 00:14:41,172
+In fact, it says Rin = 500 MΩ here. Quite large.
+
+103
+00:14:45,580 --> 00:14:50,811
+In this connection, the signal goes into the plus
+input
+
+104
+00:14:55,280 --> 00:15:00,742
+and the output of the op-amp goes back to the minus
+input.
+
+105
+00:15:02,340 --> 00:15:07,500
+This is negative feedback. The idea is to make a
+follower buffer,
+
+106
+00:15:07,580 --> 00:15:13,965
+a kind of isolator between stage 1, C1 and R1, and
+stage 2, R2 and C2.
+
+107
+00:15:17,620 --> 00:15:21,120
+I also added the Vout and Vin labels, with the Net
+tool.
+
+108
+00:15:21,200 --> 00:15:27,969
+Type the name, for example Vout, place it and it is
+done. The same for Vin.
+
+109
+00:15:39,720 --> 00:15:46,720
+The aim is for the output signal to rise a little
+and get closer to the input.
+
+110
+00:15:48,420 --> 00:15:54,740
+It won't be perfect, because the components are not
+ideal, especially the capacitors.
+
+111
+00:15:54,820 --> 00:16:01,128
+For DC, a capacitor is an open switch; for high-
+frequency AC, a wire.
+
+112
+00:16:05,440 --> 00:16:12,055
+That assumes ideal capacitors, with no internal
+resistance or inductance.
+
+113
+00:16:14,260 --> 00:16:20,722
+Even so, a capacitor always has an impedance: the
+capacitive reactance.
+
+114
+00:16:23,540 --> 00:16:29,925
+All these elements have reactance, and in fact we
+are going to see it.
+
+115
+00:16:31,560 --> 00:16:35,210
+We run the simulation. There it is.
+
+116
+00:16:35,290 --> 00:16:39,610
+Later I will show you how to change the background
+color.
+
+117
+00:16:39,690 --> 00:16:44,075
+White is better, especially for your report.
+
+118
+00:16:44,230 --> 00:16:48,768
+Vout is the blue one and Vin is the green one.
+
+119
+00:16:49,570 --> 00:16:52,955
+Let's see... it is quite close.
+
+120
+00:17:17,400 --> 00:17:22,246
+The cursors ended up in slightly different places.
+
+121
+00:17:39,300 --> 00:17:44,454
+Let's separate the signals a little to make it
+easier.
+
+122
+00:18:17,280 --> 00:18:20,280
+That's it.
+
+123
+00:18:27,420 --> 00:18:31,728
+If I want them apart, I put Vout down here.
+
+124
+00:18:36,460 --> 00:18:39,460
+One is at about 5 V.
+
+125
+00:18:47,880 --> 00:18:52,418
+And the other is at 4.6, or 4.5 V if you like.
+
+126
+00:19:01,750 --> 00:19:07,519
+It went up a little: it was lower before. What does
+that mean?
+
+127
+00:19:09,590 --> 00:19:13,210
+That the elements, such as the capacitors, introduce
+an impedance.
+
+128
+00:19:13,290 --> 00:19:20,675
+There is a voltage drop, and a little of the signal
+is lost in the filter elements.
+
+129
+00:19:22,530 --> 00:19:27,068
+This is the output response with a sine input.
+
+130
+00:19:30,390 --> 00:19:36,005
+You don't need to do this last part: it is just a
+side note.
+
+131
+00:19:37,810 --> 00:19:43,656
+I do care about the background. Go to Tools, Color
+Preferences.
+
+132
+00:19:50,410 --> 00:19:53,948
+There you can change some colors.
+
+133
+00:19:55,730 --> 00:20:01,038
+Choose the graph background and set everything to
+white.
+
+134
+00:20:02,950 --> 00:20:09,412
+It changed this background, but I wanted to change
+the one of the plot.
+
+135
+00:20:19,340 --> 00:20:24,417
+It changed this one, which I did not want. Let's
+see.
+
+136
+00:20:31,460 --> 00:20:35,537
+Now: Simulate, Tools, Color Preferences.
+
+137
+00:20:40,030 --> 00:20:45,338
+In the WaveForm tab, set green, blue and red to
+maximum.
+
+138
+00:20:49,590 --> 00:20:56,513
+By default everything was at zero. Raise them and
+the background turns white.
+
+139
+00:20:59,610 --> 00:21:05,456
+There is the signal. The colors changed, but it
+doesn't matter.
+
+140
+00:21:06,510 --> 00:21:11,895
+Well, that is all for this video. Thank you for
+watching.
+
+141
+00:21:12,520 --> 00:21:19,135
+I hope you found it interesting and useful. See you
+in the next one. Bye!

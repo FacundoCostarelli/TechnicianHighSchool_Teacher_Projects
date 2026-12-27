@@ -51,9 +51,11 @@ Lo que midieron los grupos de 2025 está en [Resultados de laboratorio](../Lab_R
 
 Videos tutoriales grabados para este laboratorio:
 
-- [Tutorial básico de LTspice: respuesta de salida con entrada senoidal](https://youtu.be/x3BXIxUsyPs)
-- [Tutorial básico de LTspice: respuesta de salida con entrada cuadrada](https://youtu.be/6d8fu5c9unA)
-- [Tutorial básico de LTspice: respuesta en frecuencia](https://youtu.be/Yu4wT1yEgn0)
+- [Tutorial básico de LTspice: respuesta en frecuencia](https://youtu.be/Yu4wT1yEgn0) · [subtítulos en español](Subtitles/ESP_LTspice_1_Frequency_Response.srt)
+- [Tutorial básico de LTspice: respuesta de salida con entrada senoidal](https://youtu.be/x3BXIxUsyPs) · [subtítulos en español](Subtitles/ESP_LTspice_2_Sine_Input.srt)
+- [Tutorial básico de LTspice: respuesta de salida con entrada cuadrada](https://youtu.be/6d8fu5c9unA) · [subtítulos en español](Subtitles/ESP_LTspice_3_Square_Input.srt)
+
+El audio está en español. También hay [subtítulos en inglés](Subtitles).
 
 ---
 

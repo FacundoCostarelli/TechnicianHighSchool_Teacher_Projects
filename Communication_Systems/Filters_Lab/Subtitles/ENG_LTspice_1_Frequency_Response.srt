@@ -1,0 +1,689 @@
+1
+00:00:24,580 --> 00:00:31,657
+The first thing is to download the application from
+the Analog Devices website.
+
+2
+00:00:32,380 --> 00:00:38,380
+Search for LTspice, open the Analog Devices page and
+there it is.
+
+3
+00:00:44,500 --> 00:00:50,860
+Here are the versions for Windows and Mac. I think
+Linux is not supported.
+
+4
+00:00:50,940 --> 00:00:56,180
+In any case, it should be installed on the school
+computers.
+
+5
+00:00:56,260 --> 00:00:59,540
+It is free, you don't have to pay anything.
+
+6
+00:00:59,620 --> 00:01:06,158
+Download the installer, run it and that's it: there
+is no special setup.
+
+7
+00:01:08,440 --> 00:01:13,286
+Once that is done, open a new schematic from here.
+
+8
+00:01:14,660 --> 00:01:20,814
+In View, Show Grid, I turned on the dot grid. I
+recommend using it.
+
+9
+00:01:23,990 --> 00:01:31,298
+We place a source and a capacitor. In this example I
+will make a band-pass filter.
+
+10
+00:01:35,630 --> 00:01:40,476
+It is not the one you will make in the assignment.
+
+11
+00:01:43,000 --> 00:01:49,308
+A band-pass filter combines a low-pass filter and a
+high-pass filter.
+
+12
+00:01:54,070 --> 00:02:01,301
+The first stage, C1 and R1, is a high-pass. The one
+with R2 and C2 is a low-pass.
+
+13
+00:02:06,350 --> 00:02:11,965
+The low-pass, on the right, sets the upper cutoff
+frequency.
+
+14
+00:02:15,450 --> 00:02:20,390
+The high-pass sets the lower cutoff frequency of the
+band-pass.
+
+15
+00:02:20,470 --> 00:02:27,316
+With two filters, each with its own cutoff
+frequency, we form the band-pass.
+
+16
+00:02:32,490 --> 00:02:36,952
+First, place the components as they are here.
+
+17
+00:02:38,270 --> 00:02:44,424
+To join them, with the mouse in cross mode, we click
+on each point.
+
+18
+00:02:48,580 --> 00:02:55,965
+You don't need any special button. If you like,
+there is also Wire, with the W key.
+
+19
+00:03:01,720 --> 00:03:08,720
+The source is important. This is a generic one; we
+will see its options later.
+
+20
+00:03:09,360 --> 00:03:16,206
+I still need the ground. Here it is, and you can
+place it wherever you want.
+
+21
+00:03:16,580 --> 00:03:23,503
+If you zoom out or in too much and want it to look
+right for the screenshots,
+
+22
+00:03:23,920 --> 00:03:27,689
+use Zoom to Fit, with the space bar.
+
+23
+00:03:33,120 --> 00:03:40,274
+We join them. In this example, the band-pass has its
+cutoffs at 300 and 3400 Hz.
+
+24
+00:03:47,660 --> 00:03:53,737
+That is the telephone baseband: the frequencies used
+in telephony.
+
+25
+00:03:58,120 --> 00:04:02,582
+It is just to have an idea of where we stand.
+
+26
+00:04:05,560 --> 00:04:10,483
+To edit the components: the upper label is the name
+
+27
+00:04:13,420 --> 00:04:19,882
+and the lower one is the value. In this case I
+already know the values.
+
+28
+00:04:21,580 --> 00:04:26,888
+100 nano. Here, 5.6 k. Here, 47 k. And this one, 1
+nano.
+
+29
+00:04:34,480 --> 00:04:39,865
+You don't need to write the unit, such as farads or
+ohms.
+
+30
+00:04:39,960 --> 00:04:44,422
+You only write the multiplier, in lower case.
+
+31
+00:04:52,500 --> 00:04:59,808
+For example, nanofarads means times 10 to the −9:
+write n. Kiloohms: lower-case k.
+
+32
+00:05:06,220 --> 00:05:11,066
+So far, it is set up. Now, the frequency response.
+
+33
+00:05:13,600 --> 00:05:18,985
+We want to see the Bode plot, very common in these
+cases:
+
+34
+00:05:23,700 --> 00:05:28,520
+frequency on the horizontal axis and decibels on the
+vertical one.
+
+35
+00:05:28,600 --> 00:05:32,831
+Right-click the source and go to Advanced.
+
+36
+00:05:33,240 --> 00:05:39,240
+Under Functions we leave (none): we don't set any
+special signal,
+
+37
+00:05:40,540 --> 00:05:45,300
+because the frequency response is that of the
+transfer function,
+
+38
+00:05:45,380 --> 00:05:51,918
+which depends on the components of the circuit, not
+on the input signal.
+
+39
+00:05:54,020 --> 00:06:00,097
+We will have covered it in class by the time you
+watch this video.
+
+40
+00:06:02,490 --> 00:06:07,350
+In Small signal AC analysis, we set AC Amplitude to
+1.
+
+41
+00:06:07,430 --> 00:06:11,738
+That way the Bode plot is referred to 0 dB:
+
+42
+00:06:15,710 --> 00:06:20,325
+the plot starts at 0 dB and the values go down.
+
+43
+00:06:21,130 --> 00:06:27,592
+It is very common to take 0 dB as the maximum value
+in passive filters.
+
+44
+00:06:31,490 --> 00:06:35,875
+Passive filters do not produce voltage gain:
+
+45
+00:06:40,470 --> 00:06:46,547
+they let the signal through, attenuated or, at best,
+unattenuated.
+
+46
+00:06:48,250 --> 00:06:53,250
+We click OK. Now, in .ac, we configure the analysis.
+
+47
+00:06:58,740 --> 00:07:04,894
+We go to AC Analysis. Type of sweep: Decade. Number
+of points: 100.
+
+48
+00:07:10,840 --> 00:07:15,763
+Start frequency, 100 Hz, and stop frequency, 5 kHz.
+
+49
+00:07:21,520 --> 00:07:25,597
+This is to define the range of the plot.
+
+50
+00:07:31,460 --> 00:07:36,691
+Although we know it will be between 300 Hz and 3.4
+kHz,
+
+51
+00:07:42,400 --> 00:07:48,092
+we leave a bit more of the plot on the left and on
+the right.
+
+52
+00:07:48,500 --> 00:07:54,962
+Otherwise it all looks too tight. We click OK and
+place it around here.
+
+53
+00:07:57,360 --> 00:08:00,822
+And now we click the Run button.
+
+54
+00:08:02,140 --> 00:08:09,448
+Good, no errors. The first thing it does is open a
+window with a black background.
+
+55
+00:08:10,400 --> 00:08:14,180
+I changed it to white, but it is black by default.
+
+56
+00:08:14,260 --> 00:08:18,798
+We maximize it and, in View, turn on the grid.
+
+57
+00:08:24,640 --> 00:08:31,255
+To choose what to plot, View, Visible Traces shows
+the different options.
+
+58
+00:08:37,520 --> 00:08:42,340
+It is not so easy that way, so we do it from the
+drawing.
+
+59
+00:08:42,420 --> 00:08:50,266
+If you hover over a component, without clicking, a
+clamp with an arrow indicates current.
+
+60
+00:08:51,260 --> 00:08:58,645
+And if you place the red pencil on different nodes,
+you see the different voltages:
+
+61
+00:08:59,580 --> 00:09:04,540
+for example, before the circuit, right in the middle
+and at the end.
+
+62
+00:09:04,620 --> 00:09:11,380
+We care about the end: the transfer function is the
+output relative to the input.
+
+63
+00:09:11,460 --> 00:09:15,075
+This last point would be our Vout.
+
+64
+00:09:15,640 --> 00:09:22,486
+Vout, or any voltage you measure, is automatically
+taken relative to ground.
+
+65
+00:09:23,500 --> 00:09:30,962
+It is like a multimeter: the red probe is the pencil
+and the other one is on ground.
+
+66
+00:09:33,420 --> 00:09:38,805
+The program does it by itself; you don't need to
+tell it.
+
+67
+00:09:40,540 --> 00:09:43,200
+Current, on the other hand, is measured in each
+element.
+
+68
+00:09:43,280 --> 00:09:50,203
+In series it is the same; if there are other
+branches in parallel, it splits.
+
+69
+00:09:52,360 --> 00:09:58,591
+We click here, and once more if you like. And now we
+go to the plot.
+
+70
+00:10:25,490 --> 00:10:32,182
+There it is. This is the frequency response. The
+dotted line is the phase.
+
+71
+00:10:36,530 --> 00:10:42,684
+We can remove it: go to the right axis, where the
+phase is plotted,
+
+72
+00:10:43,630 --> 00:10:46,630
+and choose not to show it.
+
+73
+00:10:47,470 --> 00:10:52,778
+The left axis is the magnitude of the transfer
+function.
+
+74
+00:10:55,760 --> 00:11:02,760
+The largest value would be 0 dB. It doesn't reach 0
+dB, but it is quite close.
+
+75
+00:11:03,420 --> 00:11:09,420
+In an ideal, brick-wall filter, this would have been
+a rectangle.
+
+76
+00:11:11,820 --> 00:11:16,400
+It clearly isn't, because this filter is not ideal.
+
+77
+00:11:16,480 --> 00:11:22,865
+It is also second order: a low-pass and a high-pass,
+both first order.
+
+78
+00:11:30,700 --> 00:11:38,238
+As the order increases, to order 50 for instance, it
+could get close to a brick wall.
+
+79
+00:11:44,420 --> 00:11:51,651
+Now I want to show a concept that we cover in class
+and that the report asks for.
+
+80
+00:11:55,340 --> 00:11:58,878
+Where are the cutoff frequencies?
+
+81
+00:11:59,460 --> 00:12:06,229
+Remember that the cutoff frequency is where the
+transfer function is −3 dB.
+
+82
+00:12:07,860 --> 00:12:14,475
+How do I find and mark it? The x and y values change
+as I move the mouse.
+
+83
+00:12:19,460 --> 00:12:26,998
+We choose Place Cursor on Active Trace. The program
+lets you place up to two cursors.
+
+84
+00:12:34,260 --> 00:12:40,029
+Suppose I don't know the cutoff frequency and want
+to find it.
+
+85
+00:12:42,320 --> 00:12:48,166
+Hold the left button to move the cursor, and the
+values change:
+
+86
+00:12:51,800 --> 00:12:54,020
+frequency, magnitude, phase and delay.
+
+87
+00:12:54,100 --> 00:12:59,869
+Never mind Phase and Group Delay for now. What
+matters is Mag.
+
+88
+00:13:04,480 --> 00:13:10,326
+Let's look for the lower cutoff frequency. Mag must
+read −3 dB.
+
+89
+00:13:13,460 --> 00:13:17,383
+I move along... somewhere around here.
+
+90
+00:13:19,500 --> 00:13:26,192
+If the mouse moves too far, you can use the arrow
+keys to go step by step.
+
+91
+00:13:26,300 --> 00:13:30,069
+Here we are at −3.02 dB, roughly −3.
+
+92
+00:13:33,120 --> 00:13:40,120
+The lower cutoff frequency is about 288 Hz. With
+ideal values it would be 300.
+
+93
+00:13:47,520 --> 00:13:54,135
+With the commercial values I used, the cutoff
+frequency changed a little.
+
+94
+00:13:54,600 --> 00:14:02,062
+The expected one was 300, because of the telephone
+baseband, and it came out as 288.
+
+95
+00:14:05,680 --> 00:14:11,380
+In the simulation you will have to consider the use
+of commercial values
+
+96
+00:14:11,460 --> 00:14:18,075
+and compare: you expect one thing, use commercial
+values and get another.
+
+97
+00:14:18,440 --> 00:14:24,660
+Let's find the other frequency: right-click, Place
+Cursor on Active Trace,
+
+98
+00:14:24,740 --> 00:14:30,894
+and a second cursor appears. I take it to the other
+side, to −3 dB.
+
+99
+00:14:35,420 --> 00:14:40,420
+When I am close, I fine-tune it with the arrow keys.
+
+100
+00:14:48,460 --> 00:14:53,845
+The upper cutoff frequency came out as 3.32 kHz, say
+3.3.
+
+101
+00:14:57,460 --> 00:15:03,229
+It is slightly off, because the cursor is not
+perfectly placed
+
+102
+00:15:04,180 --> 00:15:10,488
+and the components are commercial ones. The expected
+one was 3.4 kHz.
+
+103
+00:15:15,620 --> 00:15:22,697
+If a design's cutoff frequency falls within a 5 or
+10% tolerance, that is fine.
+
+104
+00:15:26,300 --> 00:15:34,069
+If I expected 3.4 kHz and measured 3.3, that's not
+bad: it is within the expected error.
+
+105
+00:15:38,760 --> 00:15:46,837
+If I expected 3.4 and get 1, something is clearly
+wrong. The same goes for the lower cutoff.
+
+106
+00:15:48,660 --> 00:15:54,968
+How much tolerance is accepted? 10% or less. I would
+say 5%, or less.
+
+107
+00:16:02,500 --> 00:16:08,192
+The ideal would be 1%, but if it is very close, that
+is fine.
+
+108
+00:16:10,460 --> 00:16:15,220
+Once you have this, take a screenshot and put it in
+the report,
+
+109
+00:16:15,300 --> 00:16:21,300
+and explain the reasoning we are following, with
+your own points.
+
+110
+00:16:22,960 --> 00:16:26,729
+At this point we can close the plot.
+
+111
+00:16:27,560 --> 00:16:31,714
+If you want to save the file, click Save.
+
+112
+00:16:35,320 --> 00:16:41,243
+I save it in Downloads, as "Respuesta en Frecuencia
+Pasa Banda".
+
+113
+00:16:50,360 --> 00:16:53,520
+This saves the simulation file.
+
+114
+00:16:53,600 --> 00:16:59,138
+I think the plots too; if not, you can generate them
+again.
+
+115
+00:17:04,370 --> 00:17:10,601
+Let's test it. I close it and go to Downloads, to
+see what is there.
+
+116
+00:17:24,620 --> 00:17:30,697
+Here it is: this is the LTspice schematic, the blue
+one down here.
+
+117
+00:17:42,300 --> 00:17:47,223
+It only saves the schematic; the rest is not saved.
+
+118
+00:17:51,900 --> 00:17:56,660
+What matters here? Understanding what we are doing.
+
+119
+00:17:56,740 --> 00:18:03,048
+In the frequency response, the ratio of output to
+input, in voltages,
+
+120
+00:18:05,160 --> 00:18:11,314
+does not depend on the input, but on the components
+of the circuit.
+
+121
+00:18:15,540 --> 00:18:20,200
+I can also look at a current, for example the one
+between R2 and C2.
+
+122
+00:18:20,280 --> 00:18:23,895
+I click and now I have two traces.
+
+123
+00:18:26,500 --> 00:18:31,240
+You can have as many traces as you like in the same
+window,
+
+124
+00:18:31,320 --> 00:18:36,089
+but you can also split them into different panes.
+
+125
+00:18:42,420 --> 00:18:47,112
+With Add Plot Pane we add a pane above or below.
+
+126
+00:18:52,480 --> 00:18:58,942
+For example, I separate the current: I hold the left
+button on its name
+
+127
+00:19:03,660 --> 00:19:06,968
+and drag it to the other pane.
+
+128
+00:19:09,280 --> 00:19:14,818
+You can also change the background. It is black by
+default.
+
+129
+00:19:32,850 --> 00:19:35,850
+No, it inverted the color.
+
+130
+00:19:39,570 --> 00:19:42,730
+It usually starts with green, then uses blue, red
+and others.
+
+131
+00:19:42,810 --> 00:19:47,887
+There are more options here, such as text and
+arrows.
+
+132
+00:19:52,530 --> 00:19:57,222
+I can also delete a pane, with Delete this Pane.
+
+133
+00:20:02,070 --> 00:20:05,350
+We can also choose from Traces.
+
+134
+00:20:05,430 --> 00:20:10,510
+The program already computes the voltages and
+currents in each element.
+
+135
+00:20:10,590 --> 00:20:16,821
+Some are the same and others differ, if there are
+parallel branches.
+
+136
+00:20:22,390 --> 00:20:26,450
+For example, I want to see the current through
+resistor 1.
+
+137
+00:20:26,530 --> 00:20:31,992
+It puts it in the same plot, and I move it to
+another one.
+
+138
+00:20:35,420 --> 00:20:41,450
+The dotted line is always the phase: go to the right
+axis and remove it.
+
+139
+00:20:41,530 --> 00:20:48,830
+So, we have seen how to plot the frequency response,
+which is the transfer function,
+
+140
+00:20:48,910 --> 00:20:54,250
+what it depends on, how to use the program and the
+cursors,
+
+141
+00:20:54,330 --> 00:21:00,330
+how to choose with the mouse the points where we
+want to measure,
+
+142
+00:21:01,230 --> 00:21:07,999
+and how to set the components and everything needed
+to run the simulations.
+
+143
+00:21:08,510 --> 00:21:12,330
+Thank you for watching this video. It turned out a
+bit long.
+
+144
+00:21:12,410 --> 00:21:18,590
+The next ones will be shorter, because I will assume
+several things from this one.
+
+145
+00:21:18,670 --> 00:21:23,390
+I will simply show what is needed for each topic.
+
+146
+00:21:23,470 --> 00:21:29,778
+Thank you very much. If you have any questions, ask
+me in class. Bye!

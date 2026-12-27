@@ -1,0 +1,226 @@
+1
+00:00:11,600 --> 00:00:19,523
+¿Qué tal? En este video vemos la respuesta cuando
+inyecto a la entrada una señal cuadrada.
+
+2
+00:00:22,580 --> 00:00:29,503
+¿Cómo coloco una señal cuadrada? Acá ya puse unos
+parámetros. Vamos a verlos.
+
+3
+00:00:31,440 --> 00:00:36,978
+Donde dice Functions, en PULSE, ponemos la tensión
+inicial.
+
+4
+00:00:37,900 --> 00:00:44,746
+Quiero que arranque en −5, para abajo, y después
+suba, siguiendo ese patrón.
+
+5
+00:00:51,160 --> 00:00:58,468
+Luego digo que la tensión en alto tiene que ser 5.
+Así tengo una cuadrada de ±5 V.
+
+6
+00:01:00,440 --> 00:01:06,209
+Un delay de 0, y un tiempo de rise y de fall de 1
+nanosegundo.
+
+7
+00:01:06,400 --> 00:01:13,169
+Para pasar de un valor de tensión a otro, la
+cuadrada da un salto vertical.
+
+8
+00:01:19,600 --> 00:01:26,446
+Eso son los flancos: el ascendente pasa de un valor
+negativo a uno positivo,
+
+9
+00:01:28,200 --> 00:01:33,662
+y el descendente pasa de un valor positivo a uno
+negativo.
+
+10
+00:01:36,480 --> 00:01:44,711
+Digo que los dos flancos sean muy rápidos, de 1
+nanosegundo, porque quiero una cuadrada ideal.
+
+11
+00:01:49,520 --> 00:01:55,751
+Quiero que sea simétrica: el tiempo en alto igual al
+tiempo en bajo.
+
+12
+00:01:59,260 --> 00:02:04,414
+No quiero más tiempo en alto que en bajo, ni al
+revés.
+
+13
+00:02:05,400 --> 00:02:11,631
+El tiempo en alto es de 1 milisegundo. ¿Cómo sale el
+tiempo en bajo?
+
+14
+00:02:14,330 --> 00:02:19,561
+Sale del otro parámetro: el período, de 2
+milisegundos.
+
+15
+00:02:21,510 --> 00:02:28,510
+Le damos OK. En Transient dejo 10 ms: con un período
+de 2 ms son cinco ciclos.
+
+16
+00:02:32,650 --> 00:02:36,390
+También aplico la idea del buffer del video
+anterior.
+
+17
+00:02:36,470 --> 00:02:41,547
+Le damos a simular, elegimos las señales y las
+vemos.
+
+18
+00:02:43,230 --> 00:02:50,384
+Bueno, arranca en alto, baja hasta −5, sube hasta 5,
+baja hasta −5, y sigue así.
+
+19
+00:02:58,430 --> 00:03:03,276
+Esa es la primera, la entrada. Y ahora, la salida.
+
+20
+00:03:05,890 --> 00:03:08,890
+¡Chan! ¿Qué pasó?
+
+21
+00:03:11,670 --> 00:03:19,132
+Parte de la tarea de ustedes va a ser entender y
+sacar alguna conclusión sobre esto:
+
+22
+00:03:19,470 --> 00:03:25,855
+qué está pasando y por qué aparecen estos realces,
+estos picos azules.
+
+23
+00:03:28,470 --> 00:03:31,470
+¿Qué pasó con el filtro?
+
+24
+00:03:40,470 --> 00:03:46,701
+Háganse preguntas como: ¿de qué frecuencias se
+componen los flancos?
+
+25
+00:03:51,460 --> 00:03:55,400
+¿Qué pasa cuando filtro con un pasa bajos? ¿Y con un
+pasa altos?
+
+26
+00:03:55,480 --> 00:04:02,500
+¿Qué pasa entonces con los flancos? ¿De qué
+frecuencias están formados los techos,
+
+27
+00:04:02,580 --> 00:04:09,195
+es decir, los valores de tensión de ±5 V? ¿Con
+frecuencias altas o bajas?
+
+28
+00:04:11,820 --> 00:04:16,282
+Investíguenlo en internet y con bibliografía.
+
+29
+00:04:20,480 --> 00:04:26,711
+Ahora déjenme hacer una modificación para que veamos
+una cosita más.
+
+30
+00:04:28,540 --> 00:04:32,925
+Esto lo saco: el amplificador y las fuentes.
+
+31
+00:04:36,000 --> 00:04:42,154
+Con la tijera, o con el botón de suprimir, también
+se puede borrar.
+
+32
+00:04:45,000 --> 00:04:52,000
+Vuelvo a unir los cables, para que se vea la
+diferencia de no poner un buffer.
+
+33
+00:05:12,000 --> 00:05:17,462
+Le damos a Run de vuelta. La entrada, normal. Y la
+salida.
+
+34
+00:05:21,900 --> 00:05:27,054
+Acá mucho no cambió. Yo diría que casi no cambia
+nada.
+
+35
+00:05:32,910 --> 00:05:39,602
+Ahora supongamos que invertimos el orden de los
+filtros. A ver qué sucede.
+
+36
+00:06:10,000 --> 00:06:14,462
+Bien, ahí está. Pongo la entrada y la salida.
+
+37
+00:06:32,230 --> 00:06:38,999
+¡Chan! Invertí el orden de cuál iba primero, el pasa
+bajos o el pasa altos,
+
+38
+00:06:43,660 --> 00:06:51,275
+y me cambió la salida. Acá ya no tengo un realce: es
+otra modificación de la cuadrada.
+
+39
+00:06:54,240 --> 00:07:00,086
+No solo se atenuó, sino que ahora los techos se ven
+deformados.
+
+40
+00:07:02,500 --> 00:07:07,420
+En el otro caso, lo que estaba deformado eran
+mayormente los flancos.
+
+41
+00:07:07,500 --> 00:07:13,560
+Las preguntas son: ¿qué frecuencias forman los
+flancos y cuáles forman los techos?
+
+42
+00:07:13,640 --> 00:07:18,420
+¿Cómo afecta el filtro en cada caso? Depende de lo
+que le haya tocado a cada grupo.
+
+43
+00:07:18,500 --> 00:07:21,500
+Y saquen una conclusión.
+
+44
+00:07:23,320 --> 00:07:29,705
+Una cosita más que me quedó: en la captura están
+cargados los valores.
+
+45
+00:07:33,280 --> 00:07:40,357
+Son los que podrían usar para hacer su cuadrada. Los
+invito a probar con otros.
+
+46
+00:07:42,460 --> 00:07:46,845
+Esto sería todo. Gracias por ver este video.
+
+47
+00:07:47,540 --> 00:07:53,694
+Cualquier consulta, la seguimos charlando en clase.
+¡Saludos, chao!

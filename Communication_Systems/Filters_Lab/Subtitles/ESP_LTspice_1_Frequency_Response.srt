@@ -1,0 +1,694 @@
+1
+00:00:24,580 --> 00:00:30,811
+Lo primero es bajar la aplicación desde la página de
+Analog Devices.
+
+2
+00:00:32,380 --> 00:00:39,380
+En el buscador ponen LTspice, entran en la página de
+Analog Devices y ya sale.
+
+3
+00:00:44,500 --> 00:00:50,860
+Acá tienen la versión para Windows y para Mac. Creo
+que Linux no lo soportan.
+
+4
+00:00:50,940 --> 00:00:56,180
+De todas maneras, debería estar instalado en las
+computadoras de la escuela.
+
+5
+00:00:56,260 --> 00:00:59,540
+Es gratuito, no tienen que pagar nada.
+
+6
+00:00:59,620 --> 00:01:06,235
+Bajan el instalador, lo ejecutan y ya: no hay
+configuraciones especiales.
+
+7
+00:01:08,440 --> 00:01:13,825
+Una vez hecho esto, abren un nuevo esquemático desde
+acá.
+
+8
+00:01:14,660 --> 00:01:20,814
+En View, Show Grid, activé la grilla de puntos.
+Recomiendo tenerla.
+
+9
+00:01:23,990 --> 00:01:31,605
+Colocamos una fuente y un capacitor. En este ejemplo
+voy a hacer un filtro pasa banda.
+
+10
+00:01:35,630 --> 00:01:39,245
+No es el que van a hacer en el TP.
+
+11
+00:01:43,000 --> 00:01:49,077
+Un pasa banda combina un filtro pasa bajos y un
+filtro pasa altos.
+
+12
+00:01:54,070 --> 00:02:00,916
+La primera etapa, C1 y R1, es un pasa altos. La de
+R2 y C2 es un pasa bajos.
+
+13
+00:02:06,350 --> 00:02:13,119
+El pasa bajos, el de la derecha, establece la
+frecuencia de corte superior.
+
+14
+00:02:15,450 --> 00:02:20,390
+El pasa altos establece la frecuencia de corte
+inferior del pasa banda.
+
+15
+00:02:20,470 --> 00:02:27,393
+Con dos filtros, cada uno con su frecuencia de
+corte, formamos el pasa banda.
+
+16
+00:02:32,490 --> 00:02:37,567
+Lo primero es colocar los componentes como están
+acá.
+
+17
+00:02:38,270 --> 00:02:44,347
+Para unirlos, con el mouse en modo cruz, damos clic
+en cada punto.
+
+18
+00:02:48,580 --> 00:02:56,195
+No hay que tocar ningún botón especial. Si quieren,
+también está Wire, con la tecla W.
+
+19
+00:03:01,720 --> 00:03:08,566
+Es importante poner la fuente. Esta es genérica;
+después vemos sus opciones.
+
+20
+00:03:09,360 --> 00:03:15,437
+Me falta la tierra. Acá está el ground, y lo ubican
+donde quieran.
+
+21
+00:03:16,580 --> 00:03:23,349
+Si se alejan o se acercan mucho y quieren que quede
+bien para las capturas,
+
+22
+00:03:23,920 --> 00:03:28,228
+usen Zoom to Fit, con la barra espaciadora.
+
+23
+00:03:33,120 --> 00:03:40,120
+Unimos. En este ejemplo, el pasa banda va a tener
+sus cortes en 300 y 3400 Hz.
+
+24
+00:03:47,660 --> 00:03:54,891
+Es la banda base telefónica: las frecuencias con las
+que se trabaja en telefonía.
+
+25
+00:03:58,120 --> 00:04:02,812
+Es para tener una idea de dónde estamos parados.
+
+26
+00:04:05,560 --> 00:04:11,560
+Para modificar los componentes: la etiqueta superior
+es el nombre
+
+27
+00:04:13,420 --> 00:04:19,266
+y la inferior es el valor. En este caso ya conozco
+los valores.
+
+28
+00:04:21,580 --> 00:04:26,272
+100 nano. Acá, 5,6 k. Acá, 47 k. Y este, 1 nano.
+
+29
+00:04:34,480 --> 00:04:39,480
+No hace falta poner la unidad, como faradios u ohms.
+
+30
+00:04:39,960 --> 00:04:44,422
+Solo se pone, en minúscula, el multiplicador.
+
+31
+00:04:52,500 --> 00:05:00,115
+Por ejemplo, nanofaradios es por 10 a la −9: se
+escribe n. Kiloohm: letra k minúscula.
+
+32
+00:05:06,220 --> 00:05:12,528
+Hasta acá está configurado. Ahora vamos a la
+respuesta en frecuencia.
+
+33
+00:05:13,600 --> 00:05:19,215
+Queremos ver el diagrama de Bode, muy típico en
+estos casos:
+
+34
+00:05:23,700 --> 00:05:28,520
+la frecuencia en el eje horizontal y los decibeles
+en el vertical.
+
+35
+00:05:28,600 --> 00:05:33,062
+Clic derecho en la fuente y vamos a Advanced.
+
+36
+00:05:33,240 --> 00:05:39,086
+En Functions dejamos (none): no ponemos ninguna
+señal especial,
+
+37
+00:05:40,540 --> 00:05:45,300
+porque la respuesta en frecuencia es la de la
+transferencia,
+
+38
+00:05:45,380 --> 00:05:52,149
+que no depende de la señal de entrada sino de los
+componentes del circuito.
+
+39
+00:05:54,020 --> 00:05:58,866
+Lo habremos visto en clase cuando vean este video.
+
+40
+00:06:02,490 --> 00:06:07,350
+En Small signal AC analysis, en AC Amplitude,
+ponemos 1.
+
+41
+00:06:07,430 --> 00:06:12,507
+Así el diagrama de Bode queda con referencia en 0
+dB:
+
+42
+00:06:15,710 --> 00:06:21,050
+el gráfico arranca en 0 dB y los valores van hacia
+abajo.
+
+43
+00:06:21,130 --> 00:06:27,130
+Es muy común tomar 0 dB como valor máximo en los
+filtros pasivos.
+
+44
+00:06:31,490 --> 00:06:36,490
+Los filtros pasivos no producen ganancia de tensión:
+
+45
+00:06:40,470 --> 00:06:46,393
+dejan pasar la señal, atenuada o, en el mejor caso,
+sin atenuar.
+
+46
+00:06:48,250 --> 00:06:53,942
+Le damos OK. Ahora, donde dice .ac, configuramos el
+análisis.
+
+47
+00:06:58,740 --> 00:07:04,817
+Vamos a AC Analysis. Type of sweep: Decade. Número
+de puntos: 100.
+
+48
+00:07:10,840 --> 00:07:15,994
+Frecuencia inicial, 100 Hz, y frecuencia final, 5
+kHz.
+
+49
+00:07:21,520 --> 00:07:25,751
+Esto es para definir el rango del gráfico.
+
+50
+00:07:31,460 --> 00:07:36,537
+Aunque sabemos que va a estar entre 300 Hz y 3,4
+kHz,
+
+51
+00:07:42,400 --> 00:07:48,169
+le damos un poco más de gráfico a la izquierda y a
+la derecha.
+
+52
+00:07:48,500 --> 00:07:54,577
+Si no, queda todo muy apretado. Le damos OK y lo
+ubicamos por acá.
+
+53
+00:07:57,360 --> 00:08:00,898
+Y ahora le damos al botón de Run.
+
+54
+00:08:02,140 --> 00:08:09,371
+Bien, no tiró error. Lo primero que hace es abrir
+una ventana con el fondo negro.
+
+55
+00:08:10,400 --> 00:08:14,180
+Yo la cambié a blanco, pero por defecto es negro.
+
+56
+00:08:14,260 --> 00:08:19,183
+Le damos a maximizar y, en View, ponemos la grilla.
+
+57
+00:08:24,640 --> 00:08:31,948
+Para elegir qué graficar, en View, Visible Traces,
+tenemos las distintas opciones.
+
+58
+00:08:37,520 --> 00:08:42,340
+No es tan fácil así, de modo que lo hacemos desde el
+dibujo.
+
+59
+00:08:42,420 --> 00:08:50,958
+Si apoyan el mouse sobre un componente, sin hacer
+clic, una pinza con una flecha indica corriente.
+
+60
+00:08:51,260 --> 00:08:58,414
+Y si se paran con el lápiz rojo en distintos nodos,
+ven las distintas tensiones:
+
+61
+00:08:59,580 --> 00:09:04,540
+por ejemplo, antes del circuito, justo en el medio y
+al final.
+
+62
+00:09:04,620 --> 00:09:11,380
+Nos interesa el final: la transferencia se mide
+tomando la salida respecto de la entrada.
+
+63
+00:09:11,460 --> 00:09:15,306
+Este último punto sería nuestra Vout.
+
+64
+00:09:15,640 --> 00:09:23,332
+Vout, o cualquier punto que midan en tensión, se
+toma automáticamente respecto de masa.
+
+65
+00:09:23,500 --> 00:09:30,423
+Es como un téster: la punta roja es el lápiz y la
+otra punta está en la masa.
+
+66
+00:09:33,420 --> 00:09:38,420
+El programa lo hace solo; no hace falta indicárselo.
+
+67
+00:09:40,540 --> 00:09:43,200
+La corriente, en cambio, se mide en cada elemento.
+
+68
+00:09:43,280 --> 00:09:49,895
+Si está en serie, es la misma; si hay otras ramas en
+paralelo, se divide.
+
+69
+00:09:52,360 --> 00:09:58,745
+Le damos clic acá, y una vez más si quieren. Y ahora
+vamos al gráfico.
+
+70
+00:10:25,490 --> 00:10:32,413
+Ya está. Esta es la respuesta en frecuencia. Lo que
+está punteado es la fase.
+
+71
+00:10:36,530 --> 00:10:43,550
+La podemos quitar: vienen al eje de la derecha, que
+es donde se grafica la fase,
+
+72
+00:10:43,630 --> 00:10:46,630
+y eligen que no aparezca.
+
+73
+00:10:47,470 --> 00:10:52,470
+El eje izquierdo es la magnitud de la transferencia.
+
+74
+00:10:55,760 --> 00:11:02,452
+El valor más grande sería 0 dB. No llega a 0 dB,
+pero está bastante cerca.
+
+75
+00:11:03,420 --> 00:11:10,112
+En un filtro ideal, brick wall, esto tendría que
+haber sido un rectángulo.
+
+76
+00:11:11,820 --> 00:11:16,400
+Claramente no lo es, porque este filtro no es ideal.
+
+77
+00:11:16,480 --> 00:11:23,865
+Además es de segundo orden: un pasa bajos y un pasa
+altos, los dos de primer orden.
+
+78
+00:11:30,700 --> 00:11:38,700
+A medida que aumente el orden, con orden 50, por
+ejemplo, podría acercarse a un brick wall.
+
+79
+00:11:44,420 --> 00:11:51,574
+Ahora quiero mostrar un concepto que vemos en clase
+y que se pide en el informe.
+
+80
+00:11:55,340 --> 00:11:59,263
+¿Dónde están las frecuencias de corte?
+
+81
+00:11:59,460 --> 00:12:06,383
+Recordemos que la frecuencia de corte está donde la
+transferencia vale −3 dB.
+
+82
+00:12:07,860 --> 00:12:15,398
+¿Cómo la busco y la marco? A priori, los valores de
+x e y van cambiando con el mouse.
+
+83
+00:12:19,460 --> 00:12:26,922
+Ponemos Place Cursor on Active Trace. El programa te
+deja ubicar hasta dos cursores.
+
+84
+00:12:34,260 --> 00:12:40,491
+Supongamos que no conozco la frecuencia de corte y
+la quiero buscar.
+
+85
+00:12:42,320 --> 00:12:49,320
+Con el botón izquierdo apretado mueven el cursor, y
+van cambiando los valores:
+
+86
+00:12:51,800 --> 00:12:54,020
+frecuencia, magnitud, fase y retardo.
+
+87
+00:12:54,100 --> 00:13:00,715
+A Phase y Group Delay no les den importancia ahora.
+Lo importante es Mag.
+
+88
+00:13:04,480 --> 00:13:10,788
+Busquemos la frecuencia de corte inferior. Mag tiene
+que decir −3 dB.
+
+89
+00:13:13,460 --> 00:13:16,922
+Me muevo... más o menos por acá.
+
+90
+00:13:19,500 --> 00:13:26,115
+Si el mouse se va mucho, pueden usar las flechas
+para moverse de a pasos.
+
+91
+00:13:26,300 --> 00:13:30,685
+Acá estamos en −3,02 dB, aproximadamente −3.
+
+92
+00:13:33,120 --> 00:13:40,428
+La frecuencia de corte inferior es de unos 288 Hz.
+Con valores ideales serían 300.
+
+93
+00:13:47,520 --> 00:13:54,520
+Con los valores comerciales que utilicé, la
+frecuencia de corte cambió un poquito.
+
+94
+00:13:54,600 --> 00:14:00,292
+La esperada era 300, por la banda base telefónica, y
+dio 288.
+
+95
+00:14:05,680 --> 00:14:11,380
+En la simulación van a tener que considerar el uso
+de valores comerciales
+
+96
+00:14:11,460 --> 00:14:17,922
+y comparar: uno espera una cosa, usa valores
+comerciales y ocurre otra.
+
+97
+00:14:18,440 --> 00:14:24,660
+Buscamos la otra frecuencia: clic derecho, Place
+Cursor on Active Trace,
+
+98
+00:14:24,740 --> 00:14:31,202
+y se genera un segundo cursor. Lo llevo para el otro
+lado, hasta −3 dB.
+
+99
+00:14:35,420 --> 00:14:40,112
+Cuando estoy cerca, lo ajusto con las flechitas.
+
+100
+00:14:48,460 --> 00:14:54,152
+La frecuencia de corte superior me dio 3,32 kHz,
+digamos 3,3.
+
+101
+00:14:57,460 --> 00:15:02,998
+Está un poquito corrida, porque el cursor no quedó
+perfecto
+
+102
+00:15:04,180 --> 00:15:09,718
+y los componentes son comerciales. La esperada era
+3,4 kHz.
+
+103
+00:15:15,620 --> 00:15:23,851
+Si en un diseño la frecuencia de corte queda dentro
+de una tolerancia del 5 o 10 %, está bien.
+
+104
+00:15:26,300 --> 00:15:33,838
+Si esperaba 3,4 kHz y medí 3,3, no está mal: está
+dentro del rango de error esperado.
+
+105
+00:15:38,760 --> 00:15:46,222
+Si esperaba 3,4 y me da 1, claramente hay algo mal.
+Lo mismo para el corte inferior.
+
+106
+00:15:48,660 --> 00:15:55,429
+¿Cuánto se admite de tolerancia? Un 10 % o menos. Yo
+diría un 5 %, o menos.
+
+107
+00:16:02,500 --> 00:16:08,115
+Lo ideal sería un 1 %, pero si está muy cerquita,
+está bien.
+
+108
+00:16:10,460 --> 00:16:15,220
+Una vez que tienen esto, sacan una captura de
+pantalla y la ponen en el informe,
+
+109
+00:16:15,300 --> 00:16:21,531
+y me cuentan los razonamientos que estamos haciendo,
+con sus puntos.
+
+110
+00:16:22,960 --> 00:16:27,037
+Hasta acá, ya podemos cerrar el gráfico.
+
+111
+00:16:27,560 --> 00:16:32,252
+Si quieren guardar el archivo, le dan a guardar.
+
+112
+00:16:35,320 --> 00:16:41,628
+Yo lo guardo en Descargas, como «Respuesta en
+Frecuencia Pasa Banda».
+
+113
+00:16:50,360 --> 00:16:53,520
+Esto guarda el archivo de simulación.
+
+114
+00:16:53,600 --> 00:16:59,600
+Los gráficos creo que también; si no, se pueden
+volver a generar.
+
+115
+00:17:04,370 --> 00:17:10,370
+Vamos a hacer la prueba. Cierro y voy a Descargas, a
+ver qué hay.
+
+116
+00:17:24,620 --> 00:17:31,158
+Acá está: este es el esquemático de LTspice, el azul
+que está acá abajo.
+
+117
+00:17:42,300 --> 00:17:47,915
+Guarda solamente el esquemático; el resto no queda
+guardado.
+
+118
+00:17:51,900 --> 00:17:56,660
+¿Qué es lo que importa acá? Entender lo que estamos
+haciendo.
+
+119
+00:17:56,740 --> 00:18:04,355
+En la respuesta en frecuencia, la relación entre la
+salida y la entrada, en tensiones,
+
+120
+00:18:05,160 --> 00:18:11,006
+no depende de la entrada, sino de los componentes
+del circuito.
+
+121
+00:18:15,540 --> 00:18:20,200
+También puedo ver alguna corriente, por ejemplo la
+que pasa entre R2 y C2.
+
+122
+00:18:20,280 --> 00:18:24,126
+Hago clic y ahora tengo dos gráficas.
+
+123
+00:18:26,500 --> 00:18:31,240
+Pueden tener tantas gráficas como quieran en la
+misma ventana,
+
+124
+00:18:31,320 --> 00:18:36,397
+pero también las pueden separar en distintos
+paneles.
+
+125
+00:18:42,420 --> 00:18:48,574
+Con Add Plot Pane agregamos un panel arriba, Above,
+o abajo, Below.
+
+126
+00:18:52,480 --> 00:18:59,326
+Por ejemplo, separo la corriente: mantengo el clic
+izquierdo sobre el nombre
+
+127
+00:19:03,660 --> 00:19:06,814
+y la arrastro al otro panel.
+
+128
+00:19:09,280 --> 00:19:14,818
+También se le puede cambiar el fondo. Por defecto es
+negro.
+
+129
+00:19:32,850 --> 00:19:35,850
+No, me invirtió el color.
+
+130
+00:19:39,570 --> 00:19:42,730
+Normalmente arranca con verde, y después pone azul,
+rojo y otros.
+
+131
+00:19:42,810 --> 00:19:47,118
+Acá hay más opciones, como texto y flechas.
+
+132
+00:19:52,530 --> 00:19:57,530
+También puedo borrar un panel, con Delete this Pane.
+
+133
+00:20:02,070 --> 00:20:05,350
+En Traces también podemos elegir.
+
+134
+00:20:05,430 --> 00:20:10,510
+El programa ya calcula las tensiones y las
+corrientes en cada elemento.
+
+135
+00:20:10,590 --> 00:20:16,821
+Algunas son iguales y otras son distintas, si hay
+ramas en paralelo.
+
+136
+00:20:22,390 --> 00:20:26,450
+Por ejemplo, quiero ver la corriente de la
+resistencia 1.
+
+137
+00:20:26,530 --> 00:20:31,299
+Me la pone en el mismo gráfico, y la paso a otro.
+
+138
+00:20:35,420 --> 00:20:41,266
+Lo punteado siempre es la fase: van al eje derecho y
+la borran.
+
+139
+00:20:41,530 --> 00:20:48,830
+Entonces, ya vimos cómo graficar la respuesta en
+frecuencia, que es la transferencia,
+
+140
+00:20:48,910 --> 00:20:54,250
+de qué depende, cómo utilizar el programa y los
+cursores,
+
+141
+00:20:54,330 --> 00:20:59,715
+cómo elegir con el mouse los puntos donde queremos
+medir,
+
+142
+00:21:01,230 --> 00:21:08,230
+y cómo configurar los componentes y lo necesario
+para correr las simulaciones.
+
+143
+00:21:08,510 --> 00:21:12,330
+Les agradezco por ver este video. Se hizo un poco
+largo.
+
+144
+00:21:12,410 --> 00:21:18,590
+Los próximos van a ser más cortos, porque doy por
+sabidas varias cosas de este.
+
+145
+00:21:18,670 --> 00:21:23,390
+Voy a mostrar simplemente lo necesario para cada
+tema.
+
+146
+00:21:23,470 --> 00:21:30,162
+Muchas gracias. Cualquier consulta, me preguntan en
+clase. ¡Saludos, chao!

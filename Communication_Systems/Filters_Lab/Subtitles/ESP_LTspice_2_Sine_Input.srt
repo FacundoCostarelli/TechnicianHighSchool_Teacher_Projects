@@ -1,0 +1,670 @@
+1
+00:00:10,420 --> 00:00:15,266
+¿Qué tal? Seguimos con el análisis de los filtros.
+
+2
+00:00:20,480 --> 00:00:28,557
+Ahora vemos qué pasa a la salida cuando inyecto una
+señal de entrada, en este caso senoidal.
+
+3
+00:00:29,920 --> 00:00:33,460
+Queremos ver cómo responde el circuito.
+
+4
+00:00:33,540 --> 00:00:41,617
+Cuando hablamos de respuesta de salida, nos
+referimos a la señal de salida ante una entrada.
+
+5
+00:00:44,560 --> 00:00:52,022
+Puede haber una para una senoidal, otra para una
+cuadrada, otra para una triangular.
+
+6
+00:00:54,580 --> 00:00:57,500
+O sea que hay diversas respuestas de salida.
+
+7
+00:00:57,580 --> 00:01:05,426
+Ya no estamos viendo la transferencia, sino qué pasa
+cuando inyecto una señal de entrada.
+
+8
+00:01:07,460 --> 00:01:12,240
+¿Cómo lo hacemos? Tengo el mismo circuito de antes,
+un pasa banda.
+
+9
+00:01:12,320 --> 00:01:19,474
+Vamos a la fuente, clic derecho, y en Functions, en
+vez de (none), elegimos una.
+
+10
+00:01:22,380 --> 00:01:27,360
+Tenemos PULSE, SINE, EXP, SFFM, PWL: hay varios
+tipos de señales.
+
+11
+00:01:27,440 --> 00:01:32,286
+Vamos a usar las dos primeras. En este caso, SINE.
+
+12
+00:01:35,540 --> 00:01:39,580
+En DC offset ponemos 0. ¿Qué significa el offset?
+
+13
+00:01:39,660 --> 00:01:44,400
+Es el valor de tensión continua sobre el que se
+apoya la señal.
+
+14
+00:01:44,480 --> 00:01:52,711
+Si pongo 0, el semiciclo positivo es igual al
+negativo: son simétricos y tienen la misma área.
+
+15
+00:01:54,380 --> 00:02:01,149
+Si pongo un offset distinto de cero, por ejemplo 2,
+mi señal queda elevada:
+
+16
+00:02:01,440 --> 00:02:06,825
+más área en el semiciclo positivo y menos en el
+negativo.
+
+17
+00:02:08,440 --> 00:02:13,380
+O sea, el offset sube o baja la señal que queremos
+estudiar.
+
+18
+00:02:13,460 --> 00:02:19,691
+Yo quiero una señal sin continua. Suponemos una
+señal alterna ideal.
+
+19
+00:02:20,560 --> 00:02:26,098
+Una que no es ideal seguramente tiene un nivel de
+continua.
+
+20
+00:02:28,530 --> 00:02:34,376
+Ponemos una amplitud de 5 V y elegimos una
+frecuencia de 1 kHz.
+
+21
+00:02:36,450 --> 00:02:42,830
+El delay, la fase y el número de ciclos no importan
+ahora. Le damos OK.
+
+22
+00:02:42,910 --> 00:02:50,602
+Me quedó la etiqueta. Con la letra M y el clic puedo
+arrastrar los distintos elementos.
+
+23
+00:02:54,430 --> 00:03:02,122
+Ahora vamos a .ac y elegimos Transient. Es lo que
+algunos llaman respuesta transitoria.
+
+24
+00:03:06,370 --> 00:03:13,139
+Los sistemas tienen una respuesta transitoria y otra
+en régimen permanente.
+
+25
+00:03:13,510 --> 00:03:20,190
+Eso es la respuesta de salida. No la confundan con
+la transferencia: son dos cosas distintas.
+
+26
+00:03:20,270 --> 00:03:24,770
+La transferencia depende de los componentes del
+circuito
+
+27
+00:03:24,850 --> 00:03:29,696
+y está relacionada con la respuesta en frecuencia.
+
+28
+00:03:32,410 --> 00:03:39,641
+En cambio, cada circuito tiene una respuesta de
+salida distinta según la entrada.
+
+29
+00:03:41,390 --> 00:03:48,544
+Como la señal es de 1 kHz, el período es uno sobre
+la frecuencia: 1 milisegundo.
+
+30
+00:03:53,410 --> 00:03:59,256
+El período es el tiempo que tarda la señal en
+repetir su ciclo.
+
+31
+00:03:59,470 --> 00:04:05,239
+Es ese lapso, desde que la señal comienza hasta que
+se repite.
+
+32
+00:04:15,450 --> 00:04:23,065
+Sé que el período es de 1 ms. Tengo que decirle al
+programa cuántos ciclos quiero ver.
+
+33
+00:04:26,470 --> 00:04:31,370
+Es un análisis visual, y queremos ver lo suficiente
+para identificar los conceptos.
+
+34
+00:04:31,450 --> 00:04:36,604
+Ponemos 5 ms, es decir, cinco ciclos de 1 ms cada
+uno.
+
+35
+00:04:48,130 --> 00:04:55,515
+Le damos OK. Yo lo armo desde este menú, pero
+también se puede escribir el comando.
+
+36
+00:05:00,350 --> 00:05:04,812
+Es una opción más fácil. La ubicamos por acá.
+
+37
+00:05:05,390 --> 00:05:10,544
+No importa dónde pongan las etiquetas: no cambia
+nada.
+
+38
+00:05:13,550 --> 00:05:16,510
+Hacemos un Zoom to Fit, así se ve bien.
+
+39
+00:05:16,590 --> 00:05:20,550
+Hay algo que se puso en azul: es la instrucción
+anterior.
+
+40
+00:05:20,630 --> 00:05:25,450
+En azul significa que está comentada, anulada, como
+en pausa.
+
+41
+00:05:25,530 --> 00:05:32,299
+El programa no va a leer esa instrucción. Cuando
+está en negro, sí la toma.
+
+42
+00:05:36,490 --> 00:05:42,105
+Es una cuestión de cómo está diseñado el programa,
+nada más.
+
+43
+00:05:42,570 --> 00:05:45,970
+Ahora le damos a Play, o Run, como más les guste.
+
+44
+00:05:46,050 --> 00:05:53,204
+Por defecto, el programa me muestra la salida, en
+azul, y también una corriente.
+
+45
+00:06:01,530 --> 00:06:07,915
+A veces grafica señales por defecto. No es necesario
+que lo hagan así.
+
+46
+00:06:12,490 --> 00:06:19,567
+Acuérdense de que podemos tener varios paneles de
+gráficos, o todo en el mismo.
+
+47
+00:06:28,410 --> 00:06:34,641
+Para la respuesta de salida, yo recomendaría tener
+todo en el mismo.
+
+48
+00:06:35,690 --> 00:06:40,459
+¿Por qué? Porque cuando midan con el osciloscopio
+
+49
+00:06:42,490 --> 00:06:48,721
+seguramente van a tener las dos señales juntas en la
+misma pantalla.
+
+50
+00:06:51,590 --> 00:06:56,590
+La azul es la salida. Quiero ver también la entrada.
+
+51
+00:06:57,470 --> 00:07:03,162
+Vamos a donde dice Add Traces y elegimos la primera,
+V(n001).
+
+52
+00:07:05,080 --> 00:07:09,926
+Como sé que la azul es la de salida, es muy fácil.
+
+53
+00:07:14,420 --> 00:07:21,035
+Acá te muestra solamente la azul. Si le doy a los
+demás, van apareciendo:
+
+54
+00:07:26,140 --> 00:07:31,909
+la verde, la azul y la roja, que es la del medio del
+circuito.
+
+55
+00:07:36,260 --> 00:07:41,440
+Fíjense que al poner filtros en cascada ya metemos
+un cambio en la fase.
+
+56
+00:07:41,520 --> 00:07:48,058
+Lo charlamos en clase: la fase es el ángulo con el
+que arranca la señal.
+
+57
+00:07:48,300 --> 00:07:50,340
+También podemos hablar de desfasaje en el tiempo.
+
+58
+00:07:50,420 --> 00:07:57,189
+Si bien todas arrancan acá, a los 0,5 ms no todas
+cortan en el mismo punto.
+
+59
+00:07:59,480 --> 00:08:06,800
+Cuando pasan por cero, la verde corta acá, la azul
+acá y la roja un poquito más atrás.
+
+60
+00:08:06,880 --> 00:08:14,034
+O sea, pasan por cero en tiempos diferentes, aunque
+la diferencia sea muy chica.
+
+61
+00:08:18,440 --> 00:08:25,748
+La azul y la verde están muy juntas, pero igual un
+poquito separadas en el tiempo.
+
+62
+00:08:27,320 --> 00:08:34,012
+Nos interesan la entrada y la salida, entonces
+dejamos la verde y la azul.
+
+63
+00:08:45,520 --> 00:08:51,058
+Con un clic en el circuito también podemos elegir la
+señal.
+
+64
+00:08:56,200 --> 00:09:04,046
+Cuidado con el color que asigna el programa: fíjense
+cuál es la entrada y cuál la salida.
+
+65
+00:09:06,420 --> 00:09:12,260
+En el video anterior, el filtro tenía una frecuencia
+de corte inferior de 300 Hz
+
+66
+00:09:12,340 --> 00:09:15,340
+y una superior de 3,4 kHz.
+
+67
+00:09:18,460 --> 00:09:25,320
+Lo definimos así por la banda base telefónica, que
+maneja ese rango de frecuencias.
+
+68
+00:09:25,400 --> 00:09:32,092
+Si pongo una frecuencia de 1 kHz, imagínense el
+diagrama de Bode anterior:
+
+69
+00:09:34,420 --> 00:09:40,958
+mi 1 kHz está casi en el medio del gráfico, en esa
+colina que se armaba.
+
+70
+00:09:45,820 --> 00:09:50,820
+Ahora pensemos en una respuesta en frecuencia ideal.
+
+71
+00:09:53,370 --> 00:10:00,139
+En un pasa banda, la banda de paso la definen las
+dos frecuencias de corte.
+
+72
+00:10:03,470 --> 00:10:10,855
+En un pasa bajos está antes de la frecuencia de
+corte y, en un pasa altos, después.
+
+73
+00:10:15,540 --> 00:10:22,694
+En la banda de paso ideal, la transferencia vale 1:
+la señal pasa sin atenuarse.
+
+74
+00:10:31,320 --> 00:10:38,166
+La respuesta que vimos no era ideal. En parte, por
+usar valores comerciales,
+
+75
+00:10:38,420 --> 00:10:45,651
+y también por algo que ocurre al colocar etapas en
+cascada, sean filtros u otras.
+
+76
+00:10:47,420 --> 00:10:52,805
+En general, una etapa queda desadaptada con la
+siguiente.
+
+77
+00:10:56,580 --> 00:11:02,118
+Adaptada significa que la impedancia de salida de
+una etapa
+
+78
+00:11:05,360 --> 00:11:10,340
+es igual a la impedancia de entrada de la siguiente.
+
+79
+00:11:10,420 --> 00:11:15,805
+De esa manera tendría la máxima transferencia de
+potencia
+
+80
+00:11:16,660 --> 00:11:19,460
+y no habría atenuaciones raras como las que vemos
+ahora.
+
+81
+00:11:19,540 --> 00:11:23,002
+Hay dos métodos para resolverlo.
+
+82
+00:11:26,440 --> 00:11:33,825
+Uno es que la etapa siguiente presente una
+impedancia muy alta, cercana a infinito.
+
+83
+00:11:34,940 --> 00:11:42,940
+En nuestro caso, la etapa inicial, C1 y R1, tiene
+una impedancia de salida vista desde acá.
+
+84
+00:11:54,390 --> 00:12:01,005
+La siguiente tiene que tener una impedancia al menos
+10 veces más grande,
+
+85
+00:12:04,350 --> 00:12:10,735
+para que no haya fugas de corriente ni caídas de
+tensión entre etapas.
+
+86
+00:12:16,410 --> 00:12:20,641
+La otra alternativa es conectar un buffer:
+
+87
+00:12:25,450 --> 00:12:31,758
+un amplificador operacional en modo seguidor. Ahora
+lo vamos a hacer.
+
+88
+00:12:34,610 --> 00:12:39,841
+Con eso me aseguro de aislar una etapa de la
+siguiente.
+
+89
+00:12:43,290 --> 00:12:48,752
+Otra opción, que solo menciono, es usar redes
+adaptadoras.
+
+90
+00:12:50,550 --> 00:12:55,390
+La idea es que, en este punto, la impedancia de
+salida de una etapa
+
+91
+00:12:55,470 --> 00:13:02,162
+sea igual a la impedancia de entrada de la
+siguiente, y así en cada etapa.
+
+92
+00:13:03,590 --> 00:13:08,821
+Si tenemos 15 etapas, quiero que todas estén
+adaptadas.
+
+93
+00:13:09,450 --> 00:13:15,296
+También con el generador, que puede tener su propia
+impedancia.
+
+94
+00:13:16,230 --> 00:13:22,307
+Y a la salida, por si pongo una carga: un parlante o
+un auricular.
+
+95
+00:13:23,590 --> 00:13:30,513
+Así tengo máxima transferencia: el sistema filtra,
+pero idealmente no atenúa.
+
+96
+00:13:36,310 --> 00:13:40,848
+Bien, por eso la verde y la azul no coinciden.
+
+97
+00:13:56,240 --> 00:14:03,600
+¿Qué pasa si conecto un amplificador operacional,
+que tiene esta forma de triángulo?
+
+98
+00:14:03,680 --> 00:14:09,911
+Tiene dos entradas diferenciales. Lo cuento solo a
+modo de anécdota.
+
+99
+00:14:13,420 --> 00:14:19,380
+Se conecta VCC a la parte de más y VEE a la parte de
+menos: una fuente partida.
+
+100
+00:14:19,460 --> 00:14:25,614
+Va −15 V en la negativa y +15 V en la positiva. Es
+la alimentación.
+
+101
+00:14:28,700 --> 00:14:36,400
+No importa cómo está hecho por dentro. Su
+resistencia de entrada es infinita, o muy grande.
+
+102
+00:14:36,480 --> 00:14:41,249
+De hecho, acá dice Rin = 500 MΩ. Bastante grande.
+
+103
+00:14:45,580 --> 00:14:49,888
+En esta conexión, la señal entra por el más
+
+104
+00:14:55,280 --> 00:15:00,665
+y la salida del operacional vuelve a la entrada de
+menos.
+
+105
+00:15:02,340 --> 00:15:07,500
+Es una realimentación negativa. La idea es hacer un
+buffer seguidor,
+
+106
+00:15:07,580 --> 00:15:14,195
+una especie de aislador entre la etapa 1, C1 y R1, y
+la etapa 2, R2 y C2.
+
+107
+00:15:17,620 --> 00:15:21,120
+También agregué las etiquetas Vout y Vin, con la
+herramienta Net.
+
+108
+00:15:21,200 --> 00:15:28,508
+Escriben el nombre, por ejemplo Vout, lo ubican y ya
+lo tienen. Lo mismo para Vin.
+
+109
+00:15:39,720 --> 00:15:47,412
+La finalidad es que la señal de salida suba un poco
+y quede más cerca de la de entrada.
+
+110
+00:15:48,420 --> 00:15:54,740
+No va a ser perfecto, porque los componentes no son
+ideales, sobre todo los capacitores.
+
+111
+00:15:54,820 --> 00:16:02,589
+En continua, un capacitor es una llave abierta; en
+alterna de alta frecuencia, un cable.
+
+112
+00:16:05,440 --> 00:16:12,132
+Eso supone capacitores ideales, sin resistencias ni
+inductancias internas.
+
+113
+00:16:14,260 --> 00:16:21,029
+Igual, un capacitor siempre tiene una impedancia: la
+reactancia capacitiva.
+
+114
+00:16:23,540 --> 00:16:29,694
+Todos estos elementos tienen reactancia, y de hecho
+lo vamos a ver.
+
+115
+00:16:31,560 --> 00:16:34,791
+Le damos a simular. Ahí está.
+
+116
+00:16:35,290 --> 00:16:39,610
+Después les muestro cómo cambiar el color de fondo.
+
+117
+00:16:39,690 --> 00:16:44,150
+Es mejor que sea blanco, sobre todo para el informe.
+
+118
+00:16:44,230 --> 00:16:47,845
+Vout es la azul y Vin es la verde.
+
+119
+00:16:49,570 --> 00:16:52,570
+A ver... quedó ahí nomás.
+
+120
+00:17:17,400 --> 00:17:22,400
+Me quedaron los cursores puestos un poco diferentes.
+
+121
+00:17:39,300 --> 00:17:45,069
+Vamos a separar un poquito las señales para que sea
+más fácil.
+
+122
+00:18:17,280 --> 00:18:20,280
+Ahora sí.
+
+123
+00:18:27,420 --> 00:18:32,882
+Si las quiero tener separadas, pongo la de Vout acá
+abajo.
+
+124
+00:18:36,460 --> 00:18:39,691
+Una está en 5 V, más o menos.
+
+125
+00:18:47,880 --> 00:18:52,111
+Y la otra está en 4,6, o 4,5 V si quieren.
+
+126
+00:19:01,750 --> 00:19:06,904
+Subió un poco: antes estaba más abajo. ¿Qué
+significa?
+
+127
+00:19:09,590 --> 00:19:13,210
+Que los elementos, como los capacitores, introducen
+una impedancia.
+
+128
+00:19:13,290 --> 00:19:20,598
+Hay una caída de tensión y se pierde un poco de
+señal en los elementos del filtro.
+
+129
+00:19:22,530 --> 00:19:27,838
+Esto es la respuesta de salida con una entrada
+senoidal.
+
+130
+00:19:30,390 --> 00:19:36,467
+Esto último no hace falta que lo hagan: es solo a
+modo anecdótico.
+
+131
+00:19:37,810 --> 00:19:43,425
+Sí me interesa lo del fondo. Van a Tools, Color
+Preferences.
+
+132
+00:19:50,410 --> 00:19:54,102
+Ahí pueden cambiar algunos colores.
+
+133
+00:19:55,730 --> 00:20:00,653
+Eligen el fondo del gráfico y ponen todo en blanco.
+
+134
+00:20:02,950 --> 00:20:09,488
+Me cambió el color de este fondo, pero yo quería
+cambiar el del gráfico.
+
+135
+00:20:19,340 --> 00:20:24,648
+Me cambió el de acá, cosa que yo no quería. Vamos a
+ver.
+
+136
+00:20:31,460 --> 00:20:35,922
+Ahora sí: Simulate, Tools, Color Preferences.
+
+137
+00:20:40,030 --> 00:20:45,568
+En la pestaña WaveForm, ponen verde, azul y rojo al
+máximo.
+
+138
+00:20:49,590 --> 00:20:56,436
+Por defecto estaba todo en cero. Lo aumentan y ya
+tienen el fondo en blanco.
+
+139
+00:20:59,610 --> 00:21:05,610
+Ahí vemos la señal. Justo cambiaron los colores,
+pero no importa.
+
+140
+00:21:06,510 --> 00:21:11,510
+Bueno, eso es todo en este video. Gracias por verlo.
+
+141
+00:21:12,520 --> 00:21:19,982
+Espero que les haya interesado y les haya servido.
+Nos vemos en el siguiente. ¡Chao!

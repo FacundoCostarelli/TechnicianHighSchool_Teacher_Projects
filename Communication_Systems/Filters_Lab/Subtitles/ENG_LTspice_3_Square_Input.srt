@@ -1,0 +1,226 @@
+1
+00:00:11,600 --> 00:00:18,985
+Hi! In this video we look at the response when I
+feed a square wave into the input.
+
+2
+00:00:22,580 --> 00:00:30,503
+How do I set up a square wave? I have already
+entered some parameters. Let's look at them.
+
+3
+00:00:31,440 --> 00:00:36,594
+Under Functions, in PULSE, we set the initial
+voltage.
+
+4
+00:00:37,900 --> 00:00:43,977
+I want it to start low, at −5, then go up, following
+that pattern.
+
+5
+00:00:51,160 --> 00:00:57,314
+Then I set the high voltage to 5. That gives me a ±5
+V square wave.
+
+6
+00:01:00,440 --> 00:01:05,594
+A delay of 0, and rise and fall times of 1
+nanosecond.
+
+7
+00:01:06,400 --> 00:01:13,015
+To go from one voltage to another, the square wave
+makes a vertical jump.
+
+8
+00:01:19,600 --> 00:01:26,908
+Those are the edges: the rising edge goes from a
+negative value to a positive one,
+
+9
+00:01:28,200 --> 00:01:34,277
+and the falling edge goes from a positive value to a
+negative one.
+
+10
+00:01:36,480 --> 00:01:43,557
+I make both edges very fast, 1 nanosecond, because I
+want an ideal square wave.
+
+11
+00:01:49,520 --> 00:01:55,520
+I want it to be symmetrical: the high time equal to
+the low time.
+
+12
+00:01:59,260 --> 00:02:05,320
+I don't want it to stay high longer than low, or the
+other way round.
+
+13
+00:02:05,400 --> 00:02:11,477
+The high time is 1 millisecond. Where does the low
+time come from?
+
+14
+00:02:14,330 --> 00:02:19,407
+From the other parameter: the period, 2
+milliseconds.
+
+15
+00:02:21,510 --> 00:02:28,510
+Click OK. In Transient I leave 10 ms: with a 2 ms
+period, that is five cycles.
+
+16
+00:02:32,650 --> 00:02:36,390
+I also use the buffer idea from the previous video.
+
+17
+00:02:36,470 --> 00:02:42,008
+We run the simulation, choose the signals and look
+at them.
+
+18
+00:02:43,230 --> 00:02:49,153
+It starts high, goes down to −5, up to 5, down to
+−5, and so on.
+
+19
+00:02:58,430 --> 00:03:03,584
+That is the first one, the input. And now, the
+output.
+
+20
+00:03:05,890 --> 00:03:08,890
+Ta-da! What happened?
+
+21
+00:03:11,670 --> 00:03:17,747
+Part of your task is to understand this and draw
+some conclusions:
+
+22
+00:03:19,470 --> 00:03:25,778
+what is going on, and why these overshoots, these
+blue peaks, appear.
+
+23
+00:03:28,470 --> 00:03:31,470
+What did the filter do?
+
+24
+00:03:40,470 --> 00:03:47,085
+Ask yourselves questions such as: what frequencies
+are the edges made of?
+
+25
+00:03:51,460 --> 00:03:55,400
+What happens when I use a low-pass filter? And a
+high-pass filter?
+
+26
+00:03:55,480 --> 00:04:01,942
+What happens to the edges then? What frequencies
+make up the flat tops,
+
+27
+00:04:02,580 --> 00:04:07,811
+that is, the ±5 V levels? High frequencies or low
+ones?
+
+28
+00:04:11,820 --> 00:04:15,897
+Look it up on the internet and in books.
+
+29
+00:04:20,480 --> 00:04:26,018
+Now let me make a change so that we can see one more
+thing.
+
+30
+00:04:28,540 --> 00:04:33,463
+I am removing this: the amplifier and its supplies.
+
+31
+00:04:36,000 --> 00:04:41,846
+You can delete things with the scissors or with the
+Delete key.
+
+32
+00:04:45,000 --> 00:04:50,923
+I join the wires again, to show the difference
+without a buffer.
+
+33
+00:05:12,000 --> 00:05:17,308
+We click Run again. The input, as usual. And the
+output.
+
+34
+00:05:21,900 --> 00:05:27,054
+Not much changed here. I would say almost nothing
+did.
+
+35
+00:05:32,910 --> 00:05:39,218
+Now suppose we swap the order of the filters. Let's
+see what happens.
+
+36
+00:06:10,000 --> 00:06:14,923
+Good, there it is. I plot the input and the output.
+
+37
+00:06:32,230 --> 00:06:38,615
+Ta-da! I swapped which one comes first, the low-pass
+or the high-pass,
+
+38
+00:06:43,660 --> 00:06:51,814
+and the output changed. There is no overshoot now:
+the square wave is altered in another way.
+
+39
+00:06:54,240 --> 00:06:59,855
+It is not only attenuated: now the flat tops look
+distorted.
+
+40
+00:07:02,500 --> 00:07:07,420
+In the other case, it was mostly the edges that were
+distorted.
+
+41
+00:07:07,500 --> 00:07:13,560
+The questions are: which frequencies make up the
+edges, and which make up the flat tops?
+
+42
+00:07:13,640 --> 00:07:18,420
+How does the filter affect each case? It depends on
+what each group was given.
+
+43
+00:07:18,500 --> 00:07:21,500
+And draw a conclusion.
+
+44
+00:07:23,320 --> 00:07:29,243
+One more thing I forgot: the values are shown in the
+screenshot.
+
+45
+00:07:33,280 --> 00:07:39,895
+You could use them to make your own square wave.
+Feel free to try others.
+
+46
+00:07:42,460 --> 00:07:47,075
+That is all. Thank you for watching this video.
+
+47
+00:07:47,540 --> 00:07:53,232
+If you have any questions, we can discuss them in
+class. Bye!
