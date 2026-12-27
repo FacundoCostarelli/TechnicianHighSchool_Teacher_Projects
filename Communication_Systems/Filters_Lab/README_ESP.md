@@ -35,6 +35,7 @@ Lo que midieron los grupos de 2025 está en [Resultados de laboratorio](../Lab_R
 
 - [TP2_2023](Passive_Filters/ESP_TP2_2023.pdf) y [TP2_2026_Assignment](Passive_Filters/ESP_TP2_2026_Assignment.pdf): dos versiones de la consigna.
 - [Simulation_Report_Guidelines](Passive_Filters/ESP_Simulation_Report_Guidelines.pdf): pautas para presentar el informe de simulación.
+- [Square_Wave_Response_Slides](Passive_Filters/ESP_Square_Wave_Response_Slides.pdf): fotografías del osciloscopio de los dos filtros con entradas cuadradas por debajo y por encima de la frecuencia de corte.
 
 ---
 

@@ -1,6 +1,6 @@
 # Circuit Theory Notes
 
-**Brief Description:** Nine theory notes by Adrián Darío Rosa for the course Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA): from units and Kirchhoff to alternating current, power and resonance.
+**Brief Description:** Nine theory notes by Adrián Darío Rosa, in English and Spanish, for the course Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA): from units and Kirchhoff to alternating current, power and resonance.
 
 ---
 
@@ -18,17 +18,17 @@
 
 ## Contents
 
-| Note | Topics |
-| :--- | :--- |
-| [Quantities_And_Units](ESP_Quantities_And_Units.pdf) | SI units, charge, current, electric field, voltage and resistance |
-| [Kirchhoffs_Laws](ESP_Kirchhoffs_Laws.pdf) | Node and mesh laws, with an example |
-| [Circuit_Theorems](ESP_Circuit_Theorems.pdf) | Superposition, Thévenin, Norton and maximum power transfer |
-| [Capacitors](ESP_Capacitors.pdf) | Capacitance, dielectrics, Gauss's law, series and parallel, charge and discharge |
-| [Magnetic_Field](ESP_Magnetic_Field.pdf) | Vectors, Ampère, inductance, magnetic materials, Faraday and Lenz |
-| [Alternating_Current](ESP_Alternating_Current.pdf) | Phasors, impedance, admittance, RL, RC and RLC circuits, with problems |
-| [AC_Power](ESP_AC_Power.pdf) | Active, reactive and apparent power, power factor and its correction |
-| [Resonance](ESP_Resonance.pdf) | Series and parallel resonance, quality factor, bandwidth and tuned amplifier |
-| [Eulers_Formula](ESP_Eulers_Formula.pdf) | Derivation of Euler's formula with power series |
+| Note | Topics | Files |
+| :--- | :--- | :--- |
+| Quantities And Units | SI units, charge, current, electric field, voltage and resistance | [English](ENG_Quantities_And_Units.pdf), [Spanish](ESP_Quantities_And_Units.pdf) |
+| Kirchhoff's Laws | Node and mesh laws, with an example | [English](ENG_Kirchhoffs_Laws.pdf), [Spanish](ESP_Kirchhoffs_Laws.pdf) |
+| Circuit Theorems | Superposition, Thévenin, Norton and maximum power transfer | [English](ENG_Circuit_Theorems.pdf), [Spanish](ESP_Circuit_Theorems.pdf) |
+| Capacitors | Capacitance, dielectrics, Gauss's law, series and parallel, charge and discharge | [English](ENG_Capacitors.pdf), [Spanish](ESP_Capacitors.pdf) |
+| Magnetic Field | Vectors, Ampère, inductance, magnetic materials, Faraday and Lenz | [English](ENG_Magnetic_Field.pdf), [Spanish](ESP_Magnetic_Field.pdf) |
+| Alternating Current | Phasors, impedance, admittance, RL, RC and RLC circuits, with problems | [English](ENG_Alternating_Current.pdf), [Spanish](ESP_Alternating_Current.pdf) |
+| AC Power | Active, reactive and apparent power, power factor and its correction | [English](ENG_AC_Power.pdf), [Spanish](ESP_AC_Power.pdf) |
+| Resonance | Series and parallel resonance, quality factor, bandwidth and tuned amplifier | [English](ENG_Resonance.pdf), [Spanish](ESP_Resonance.pdf) |
+| Euler's Formula | Derivation of Euler's formula with power series | [English](ENG_Eulers_Formula.pdf), [Spanish](ESP_Eulers_Formula.pdf) |
 
 ---
 
@@ -50,8 +50,9 @@ cd "TechnicianHighSchool_Teacher_Projects/Analog_Circuit_Testing/Theory_Notes"
 ---
 
 ## Common Issues
-1. **The notes are only in Spanish:** they are the original files of the author, published without changes.
-2. **Most files do not allow copying or editing:** the author protected them. They can be read and printed.
+1. **The English files are translations:** they were made with the permission of the author. If a detail differs, the Spanish file is the reference. Obvious typing errors were corrected.
+2. **Some figures are not the ones of the original:** the figures that came from books were drawn again for this edition. A line at the foot of the page says so.
+3. **Several Spanish files do not allow copying or editing:** the author protected them. They can be read and printed.
 
 ---
 

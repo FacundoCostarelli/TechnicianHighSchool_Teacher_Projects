@@ -35,6 +35,7 @@ What the 2025 groups measured is in [Lab results](../Lab_Results_2025_2026/READM
 
 - [TP2_2023](Passive_Filters/ENG_TP2_2023.pdf) and [TP2_2026_Assignment](Passive_Filters/ENG_TP2_2026_Assignment.pdf): two versions of the assignment.
 - [Simulation_Report_Guidelines](Passive_Filters/ENG_Simulation_Report_Guidelines.pdf): how to present the simulation report.
+- [Square_Wave_Response_Slides](Passive_Filters/ENG_Square_Wave_Response_Slides.pdf): oscilloscope photographs of both filters with square-wave inputs below and above the cutoff frequency.
 
 ---
 

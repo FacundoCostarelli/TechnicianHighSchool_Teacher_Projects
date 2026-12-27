@@ -2,7 +2,7 @@
 
 **English** | [Español](README_ESP.md)
 
-Class notes, assignments, laboratory guides, exercises and solutions used as an electronics teacher at Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), in the courses Communication Systems and Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA). Every folder has its own documentation, and every document has an English version (`ENG_`) and the original in Spanish (`ESP_`), except for the theory notes, which are only in Spanish.
+Class notes, assignments, laboratory guides, exercises and solutions used as an electronics teacher at Instituto Industrial Luis A. Huergo (Buenos Aires, Argentina), in the courses Communication Systems and Analog Electronic Circuit Analysis, Measurement and Testing (AMESEA). Every folder has its own documentation, and every document has an English version (`ENG_`) and the original in Spanish (`ESP_`).
 
 ---
 
@@ -13,7 +13,7 @@ Class notes, assignments, laboratory guides, exercises and solutions used as an 
 | Project | Description | Tools |
 | :--- | :--- | :--- |
 | [Class notes 2026](Communication_Systems/Class_Notes_2026/README_ENG.md) | Theory, solved examples and exercises of the whole course, class by class | Word, PDF |
-| [Theory notes](Communication_Systems/Theory_Notes/README_ENG.md) | Signals, noise, waves, FM and transistors, by Adrián Darío Rosa (in Spanish) | PDF |
+| [Theory notes](Communication_Systems/Theory_Notes/README_ENG.md) | Signals, noise, antennas, AM, SSB, FM and transistors, by Adrián Darío Rosa | PDF |
 | [Decibels, noise and radio links](Communication_Systems/Decibels_Noise_And_Radio_Links/README_ENG.md) | Power budgets, noise figure and signal-to-noise ratio, 2022 to 2026 | Word, PDF |
 | [Fourier analysis](Communication_Systems/Fourier_Analysis/README_ENG.md) | Series, transform and power spectrum, with midterm exams | Word, PDF |
 | [Filters lab](Communication_Systems/Filters_Lab/README_ENG.md) | Passive and active filters: design, simulation and measurement | LTspice |
@@ -27,7 +27,7 @@ Class notes, assignments, laboratory guides, exercises and solutions used as an 
 
 | Project | Description | Tools |
 | :--- | :--- | :--- |
-| [Theory notes](Analog_Circuit_Testing/Theory_Notes/README_ENG.md) | Circuits, magnetism, alternating current and resonance, by Adrián Darío Rosa (in Spanish) | PDF |
+| [Theory notes](Analog_Circuit_Testing/Theory_Notes/README_ENG.md) | Circuits, magnetism, alternating current and resonance, by Adrián Darío Rosa | PDF |
 | [Measurement lab guides](Analog_Circuit_Testing/Measurement_Lab_Guides/README_ENG.md) | Multimeters, circuit theorems, AC voltmeters and oscilloscopes | Word, PDF |
 | [Circuit analysis](Analog_Circuit_Testing/Circuit_Analysis/README_ENG.md) | Resistor networks, nodes, superposition, capacitors and AC | PDF |
 | [Exams](Analog_Circuit_Testing/Exams/README_ENG.md) | Exams from 2024 and 2025, several with solutions | Word, PDF |

@@ -23,6 +23,8 @@
 | [TP_2024_Fourier_Series.pdf](ESP_TP_2024_Fourier_Series.pdf) | Series de ondas diente de sierra, cuadrada y triangular usando tabla, suma de ondas y espectro de potencia en dBm |
 | [Additional_Problems_2024.pdf](ESP_Additional_Problems_2024.pdf) | Densidad espectral de una exponencial decreciente, producto por un coseno y solapamiento de espectros |
 | [Fourier_Analysis_Of_Noisy_Signals.pdf](ESP_Fourier_Analysis_Of_Noisy_Signals.pdf) | Cómo el espectro permite recuperar una señal tapada por ruido |
+| [Fourier_Transform_Summary.pdf](ESP_Fourier_Transform_Summary.pdf) | Definición, y transformadas del pulso rectangular y de la exponencial bilateral, paso a paso |
+| [Fourier_Analysis_Of_A_Capacitor_Signal.pdf](ESP_Fourier_Analysis_Of_A_Capacitor_Signal.pdf) | Serie exponencial de Fourier de la carga y descarga de un capacitor, reconstruida con 50 armónicos |
 | Primer parcial 2022 | [Examen](Exams/ESP_Midterm_1st_Term_2022.pdf) y [recuperatorio](Exams/ESP_Midterm_1st_Term_2022_Makeup.pdf) |
 | Primer parcial 2023 | [Temas 1 y 2](Exams/ESP_Midterm_1st_Term_2023.pdf) |
 | Recuperatorio del primer parcial 2023 y 2024 | [Examen](Exams/ESP_Midterm_1st_Term_2023_2024_Makeup.pdf) y [resolución](Exams/ESP_Midterm_1st_Term_2023_2024_Makeup_Solution.pdf) |

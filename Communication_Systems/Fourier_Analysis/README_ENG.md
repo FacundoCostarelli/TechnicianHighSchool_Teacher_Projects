@@ -23,6 +23,8 @@
 | [TP_2024_Fourier_Series.pdf](ENG_TP_2024_Fourier_Series.pdf) | Series of sawtooth, square and triangular waves using a table, sum of waveforms and power spectrum in dBm |
 | [Additional_Problems_2024.pdf](ENG_Additional_Problems_2024.pdf) | Spectral density of a decaying exponential, product by a cosine and spectral overlap |
 | [Fourier_Analysis_Of_Noisy_Signals.pdf](ENG_Fourier_Analysis_Of_Noisy_Signals.pdf) | How the spectrum recovers a signal hidden by noise |
+| [Fourier_Transform_Summary.pdf](ENG_Fourier_Transform_Summary.pdf) | Definition, and transforms of the rectangular pulse and of the two-sided exponential, step by step |
+| [Fourier_Analysis_Of_A_Capacitor_Signal.pdf](ENG_Fourier_Analysis_Of_A_Capacitor_Signal.pdf) | Exponential Fourier series of the charge and discharge of a capacitor, rebuilt with 50 harmonics |
 | 1st-term midterm 2022 | [Exam](Exams/ENG_Midterm_1st_Term_2022.pdf) and [makeup](Exams/ENG_Midterm_1st_Term_2022_Makeup.pdf) |
 | 1st-term midterm 2023 | [Versions 1 and 2](Exams/ENG_Midterm_1st_Term_2023.pdf) |
 | 1st-term makeup 2023 and 2024 | [Exam](Exams/ENG_Midterm_1st_Term_2023_2024_Makeup.pdf) and [solution](Exams/ENG_Midterm_1st_Term_2023_2024_Makeup_Solution.pdf) |

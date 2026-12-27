@@ -1,6 +1,6 @@
 # Apuntes de teoría de circuitos
 
-**Descripción Breve:** Nueve apuntes de teoría de Adrián Darío Rosa para la materia Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA): desde las unidades y Kirchhoff hasta corriente alterna, potencia y resonancia.
+**Descripción Breve:** Nueve apuntes de teoría de Adrián Darío Rosa, en español e inglés, para la materia Análisis y Mediciones de Ensayos de Circuitos Electrónicos Analógicos (AMESEA): desde las unidades y Kirchhoff hasta corriente alterna, potencia y resonancia.
 
 ---
 
@@ -18,17 +18,17 @@
 
 ## Contenido
 
-| Apunte | Temas |
-| :--- | :--- |
-| [Quantities_And_Units](ESP_Quantities_And_Units.pdf) | Unidades del SI, carga, corriente, campo eléctrico, tensión y resistencia |
-| [Kirchhoffs_Laws](ESP_Kirchhoffs_Laws.pdf) | Leyes de nodos y de mallas, con un ejemplo |
-| [Circuit_Theorems](ESP_Circuit_Theorems.pdf) | Superposición, Thévenin, Norton y máxima transferencia de potencia |
-| [Capacitors](ESP_Capacitors.pdf) | Capacitancia, dieléctricos, ley de Gauss, serie y paralelo, carga y descarga |
-| [Magnetic_Field](ESP_Magnetic_Field.pdf) | Vectores, Ampère, inductancia, materiales magnéticos, Faraday y Lenz |
-| [Alternating_Current](ESP_Alternating_Current.pdf) | Fasores, impedancia, admitancia, circuitos RL, RC y RLC, con problemas |
-| [AC_Power](ESP_AC_Power.pdf) | Potencia activa, reactiva y aparente, factor de potencia y su corrección |
-| [Resonance](ESP_Resonance.pdf) | Resonancia serie y paralelo, factor de mérito, ancho de banda y amplificador sintonizado |
-| [Eulers_Formula](ESP_Eulers_Formula.pdf) | Deducción de la fórmula de Euler con series de potencias |
+| Apunte | Temas | Archivos |
+| :--- | :--- | :--- |
+| Magnitudes y unidades | Unidades del SI, carga, corriente, campo eléctrico, tensión y resistencia | [Español](ESP_Quantities_And_Units.pdf), [Inglés](ENG_Quantities_And_Units.pdf) |
+| Leyes de Kirchhoff | Leyes de nodos y de mallas, con un ejemplo | [Español](ESP_Kirchhoffs_Laws.pdf), [Inglés](ENG_Kirchhoffs_Laws.pdf) |
+| Teoremas de circuitos | Superposición, Thévenin, Norton y máxima transferencia de potencia | [Español](ESP_Circuit_Theorems.pdf), [Inglés](ENG_Circuit_Theorems.pdf) |
+| Capacitores | Capacitancia, dieléctricos, ley de Gauss, serie y paralelo, carga y descarga | [Español](ESP_Capacitors.pdf), [Inglés](ENG_Capacitors.pdf) |
+| Campo magnético | Vectores, Ampère, inductancia, materiales magnéticos, Faraday y Lenz | [Español](ESP_Magnetic_Field.pdf), [Inglés](ENG_Magnetic_Field.pdf) |
+| Corriente alterna | Fasores, impedancia, admitancia, circuitos RL, RC y RLC, con problemas | [Español](ESP_Alternating_Current.pdf), [Inglés](ENG_Alternating_Current.pdf) |
+| Potencia en alterna | Potencia activa, reactiva y aparente, factor de potencia y su corrección | [Español](ESP_AC_Power.pdf), [Inglés](ENG_AC_Power.pdf) |
+| Resonancia | Resonancia serie y paralelo, factor de mérito, ancho de banda y amplificador sintonizado | [Español](ESP_Resonance.pdf), [Inglés](ENG_Resonance.pdf) |
+| Fórmula de Euler | Deducción de la fórmula de Euler con series de potencias | [Español](ESP_Eulers_Formula.pdf), [Inglés](ENG_Eulers_Formula.pdf) |
 
 ---
 
@@ -50,8 +50,9 @@ cd "TechnicianHighSchool_Teacher_Projects/Analog_Circuit_Testing/Theory_Notes"
 ---
 
 ## Problemas Comunes
-1. **Los apuntes están solo en español:** son los archivos originales del autor, publicados sin cambios.
-2. **La mayoría de los archivos no permite copiar ni editar:** el autor los protegió. Se pueden leer e imprimir.
+1. **Los archivos en inglés son traducciones:** se hicieron con permiso del autor. Si algún detalle difiere, vale el archivo en español. Se corrigieron errores evidentes de tipeo.
+2. **Algunas figuras no son las del original:** las que provenían de libros se dibujaron de nuevo para esta edición. Una línea al pie de la página lo indica.
+3. **Varios archivos en español no permiten copiar ni editar:** el autor los protegió. Se pueden leer e imprimir.
 
 ---
 
