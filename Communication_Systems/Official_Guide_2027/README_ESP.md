@@ -24,7 +24,7 @@
 
 | Material | Contenido | Archivos |
 | :--- | :--- | :--- |
-| Guía interactiva | Teoría, 15 simulaciones, ejercicios y resoluciones en una sola página | [HTML](Theory_Guide/ESP_Interactive_Guide.html) |
+| Guía interactiva | Teoría, 15 simulaciones, ejercicios y resoluciones en una sola página | [Abrir en línea](https://facundocostarelli.github.io/TechnicianHighSchool_Teacher_Projects/Communication_Systems/Official_Guide_2027/Theory_Guide/ESP_Interactive_Guide.html), [HTML](Theory_Guide/ESP_Interactive_Guide.html) |
 | Guía de teoría | La misma teoría, para leer o imprimir | [PDF](Theory_Guide/ESP_Theory_Guide.pdf) |
 | Guía de ejercicios | 105 ejercicios por capítulo y dificultad, con respuestas numéricas | [PDF](Exercise_Guide/ESP_Exercise_Guide.pdf), [Word](Exercise_Guide/ESP_Exercise_Guide.docx) |
 | Guía de ejercicios resueltos | Los mismos 105 ejercicios, paso a paso | [PDF](Solved_Exercise_Guide/ESP_Solved_Exercise_Guide.pdf), [Word](Solved_Exercise_Guide/ESP_Solved_Exercise_Guide.docx) |
@@ -71,7 +71,7 @@ Los textos están en [Source/content](Source/content), con los dos idiomas junto
 
 **Requisitos Previos:**
 
-- Un navegador web para la guía interactiva. Funciona sin conexión a internet.
+- Un navegador web para la guía interactiva. Una vez descargada, funciona sin conexión a internet.
 - PowerPoint 2016 o posterior para las presentaciones.
 - Un lector de PDF. Microsoft Word o LibreOffice solo para editar los archivos `.docx`.
 
@@ -82,13 +82,13 @@ git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Proj
 cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Official_Guide_2027"
 ```
 
-2. Descargar `Theory_Guide/ESP_Interactive_Guide.html` y abrirlo con doble clic.
+2. Abrir la [guía interactiva en línea](https://facundocostarelli.github.io/TechnicianHighSchool_Teacher_Projects/Communication_Systems/Official_Guide_2027/Theory_Guide/ESP_Interactive_Guide.html). Para usarla sin conexión, descargar `Theory_Guide/ESP_Interactive_Guide.html` y abrirlo con doble clic.
 3. Para preparar una clase, leer el resumen del capítulo y después recorrer la presentación con las notas del orador.
 
 ---
 
 ## Problemas Comunes
-1. **GitHub muestra el código de la guía interactiva en lugar de la página:** descargar el archivo con el botón «Download raw file» y abrirlo en el navegador.
+1. **GitHub muestra el código de la guía interactiva en lugar de la página:** usar la [versión en línea](https://facundocostarelli.github.io/TechnicianHighSchool_Teacher_Projects/Communication_Systems/Official_Guide_2027/Theory_Guide/ESP_Interactive_Guide.html), o descargar el archivo con el botón «Download raw file» y abrirlo en el navegador.
 2. **Las animaciones de las presentaciones no se mueven:** solo funcionan en modo presentación (F5).
 3. **Cada documento tiene dos versiones:** `ESP_` en español y `ENG_` en inglés, con el mismo contenido y la misma numeración.
 

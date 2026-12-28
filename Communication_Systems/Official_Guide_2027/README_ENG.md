@@ -24,7 +24,7 @@
 
 | Material | Content | Files |
 | :--- | :--- | :--- |
-| Interactive guide | Theory, 15 simulations, exercises and solutions in a single page | [HTML](Theory_Guide/ENG_Interactive_Guide.html) |
+| Interactive guide | Theory, 15 simulations, exercises and solutions in a single page | [Open online](https://facundocostarelli.github.io/TechnicianHighSchool_Teacher_Projects/Communication_Systems/Official_Guide_2027/Theory_Guide/ENG_Interactive_Guide.html), [HTML](Theory_Guide/ENG_Interactive_Guide.html) |
 | Theory guide | The same theory, to read or print | [PDF](Theory_Guide/ENG_Theory_Guide.pdf) |
 | Exercise guide | 105 exercises by chapter and difficulty, with numerical answers | [PDF](Exercise_Guide/ENG_Exercise_Guide.pdf), [Word](Exercise_Guide/ENG_Exercise_Guide.docx) |
 | Solved exercise guide | The same 105 exercises, step by step | [PDF](Solved_Exercise_Guide/ENG_Solved_Exercise_Guide.pdf), [Word](Solved_Exercise_Guide/ENG_Solved_Exercise_Guide.docx) |
@@ -71,7 +71,7 @@ The texts are in [Source/content](Source/content), in both languages side by sid
 
 **Prerequisites:**
 
-- A web browser for the interactive guide. It works without an internet connection.
+- A web browser for the interactive guide. Once downloaded, it works without an internet connection.
 - PowerPoint 2016 or later for the slides.
 - A PDF reader. Microsoft Word or LibreOffice only to edit the `.docx` files.
 
@@ -82,13 +82,13 @@ git clone https://github.com/FacundoCostarelli/TechnicianHighSchool_Teacher_Proj
 cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Official_Guide_2027"
 ```
 
-2. Download `Theory_Guide/ENG_Interactive_Guide.html` and open it with a double click.
+2. Open the [interactive guide online](https://facundocostarelli.github.io/TechnicianHighSchool_Teacher_Projects/Communication_Systems/Official_Guide_2027/Theory_Guide/ENG_Interactive_Guide.html). To use it without a connection, download `Theory_Guide/ENG_Interactive_Guide.html` and open it with a double click.
 3. To prepare a class, read the summary of the chapter and then go through the slides with the speaker notes.
 
 ---
 
 ## Common Issues
-1. **GitHub shows the code of the interactive guide instead of the page:** download the file with the "Download raw file" button and open it in the browser.
+1. **GitHub shows the code of the interactive guide instead of the page:** use the [online version](https://facundocostarelli.github.io/TechnicianHighSchool_Teacher_Projects/Communication_Systems/Official_Guide_2027/Theory_Guide/ENG_Interactive_Guide.html), or download the file with the "Download raw file" button and open it in the browser.
 2. **The animations of the slides do not move:** they only play in presentation mode (F5).
 3. **Each document has two versions:** `ENG_` in English and `ESP_` in Spanish, with the same content and numbering.
 
