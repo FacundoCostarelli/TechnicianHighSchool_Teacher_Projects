@@ -1,6 +1,6 @@
 # Guía oficial de Sistemas de Comunicaciones 2027
 
-**Descripción Breve:** Curso completo para 2027 en diez capítulos: guía de teoría interactiva con animaciones, guía de ejercicios con respuestas numéricas, guía de ejercicios resueltos, y presentaciones y resúmenes para docentes. **Nivel: escuela secundaria técnica.** El contenido es universitario, explicado y adaptado para secundaria.
+**Descripción Breve:** Curso completo para 2027 en diez capítulos: guía de teoría interactiva con animaciones, guía de ejercicios con respuestas numéricas, guía de ejercicios resueltos, guía grupal, y presentaciones y resúmenes para docentes. **Nivel: escuela secundaria técnica.** El contenido es universitario, explicado y adaptado para secundaria.
 
 ![Animación de una señal AM: la envolvente sigue al mensaje](Images/ESP_AM.gif)
 
@@ -28,6 +28,7 @@
 | Guía de teoría | La misma teoría, para leer o imprimir | [PDF](Theory_Guide/ESP_Theory_Guide.pdf) |
 | Guía de ejercicios | 105 ejercicios por capítulo y dificultad, con respuestas numéricas | [PDF](Exercise_Guide/ESP_Exercise_Guide.pdf), [Word](Exercise_Guide/ESP_Exercise_Guide.docx) |
 | Guía de ejercicios resueltos | Los mismos 105 ejercicios, paso a paso | [PDF](Solved_Exercise_Guide/ESP_Solved_Exercise_Guide.pdf), [Word](Solved_Exercise_Guide/ESP_Solved_Exercise_Guide.docx) |
+| Guía grupal de ejercicios | Otros 95 ejercicios para grupos de 4 o 5, dos por alumno, con hoja de reparto y rúbrica | [PDF](Group_Exercise_Guide/ESP_Group_Exercise_Guide.pdf), [Word](Group_Exercise_Guide/ESP_Group_Exercise_Guide.docx) |
 
 ![Animación del muestreo](Images/ESP_Sampling.gif)
 
@@ -39,10 +40,10 @@
 | :--- | :--- | :--- | :--- | :--- |
 | 1. Sistemas de comunicaciones, decibeles y ruido | 4 | marzo | [PowerPoint](Teacher_Material/Chapter_01_Systems_Decibels_And_Noise/ESP_Chapter_01_Slides.pptx) | [PDF](Teacher_Material/Chapter_01_Systems_Decibels_And_Noise/ESP_Chapter_01_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_01_Systems_Decibels_And_Noise/ESP_Chapter_01_Teacher_Summary.docx) |
 | 2. Señales, espectro y filtros | 5 | marzo y abril | [PowerPoint](Teacher_Material/Chapter_02_Signals_Spectrum_And_Filters/ESP_Chapter_02_Slides.pptx) | [PDF](Teacher_Material/Chapter_02_Signals_Spectrum_And_Filters/ESP_Chapter_02_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_02_Signals_Spectrum_And_Filters/ESP_Chapter_02_Teacher_Summary.docx) |
-| 3. Modulación de amplitud (AM) | 7 | abril y mayo | [PowerPoint](Teacher_Material/Chapter_03_AM/ESP_Chapter_03_Slides.pptx) | [PDF](Teacher_Material/Chapter_03_AM/ESP_Chapter_03_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_03_AM/ESP_Chapter_03_Teacher_Summary.docx) |
+| 3. Modulación de amplitud (AM) | 7 | abril | [PowerPoint](Teacher_Material/Chapter_03_AM/ESP_Chapter_03_Slides.pptx) | [PDF](Teacher_Material/Chapter_03_AM/ESP_Chapter_03_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_03_AM/ESP_Chapter_03_Teacher_Summary.docx) |
 | 4. Doble banda sin portadora y banda lateral única | 4 | mayo | [PowerPoint](Teacher_Material/Chapter_04_DSB_SC_And_SSB/ESP_Chapter_04_Slides.pptx) | [PDF](Teacher_Material/Chapter_04_DSB_SC_And_SSB/ESP_Chapter_04_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_04_DSB_SC_And_SSB/ESP_Chapter_04_Teacher_Summary.docx) |
 | 5. Transmisores y receptores de AM | 5 | mayo y junio | [PowerPoint](Teacher_Material/Chapter_05_AM_Transmitters_And_Receivers/ESP_Chapter_05_Slides.pptx) | [PDF](Teacher_Material/Chapter_05_AM_Transmitters_And_Receivers/ESP_Chapter_05_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_05_AM_Transmitters_And_Receivers/ESP_Chapter_05_Teacher_Summary.docx) |
-| 6. Modulación de frecuencia y de fase (FM y PM) | 7 | junio y julio | [PowerPoint](Teacher_Material/Chapter_06_FM_And_PM/ESP_Chapter_06_Slides.pptx) | [PDF](Teacher_Material/Chapter_06_FM_And_PM/ESP_Chapter_06_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_06_FM_And_PM/ESP_Chapter_06_Teacher_Summary.docx) |
+| 6. Modulación de frecuencia y de fase (FM y PM) | 7 | junio | [PowerPoint](Teacher_Material/Chapter_06_FM_And_PM/ESP_Chapter_06_Slides.pptx) | [PDF](Teacher_Material/Chapter_06_FM_And_PM/ESP_Chapter_06_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_06_FM_And_PM/ESP_Chapter_06_Teacher_Summary.docx) |
 | 7. Antenas (sin evaluación) | 2 | agosto | [PowerPoint](Teacher_Material/Chapter_07_Antennas/ESP_Chapter_07_Slides.pptx) | [PDF](Teacher_Material/Chapter_07_Antennas/ESP_Chapter_07_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_07_Antennas/ESP_Chapter_07_Teacher_Summary.docx) |
 | 8. Muestreo, PCM y TDM | 7 | agosto | [PowerPoint](Teacher_Material/Chapter_08_Sampling_PCM_And_TDM/ESP_Chapter_08_Slides.pptx) | [PDF](Teacher_Material/Chapter_08_Sampling_PCM_And_TDM/ESP_Chapter_08_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_08_Sampling_PCM_And_TDM/ESP_Chapter_08_Teacher_Summary.docx) |
 | 9. Modulación digital binaria | 9 | septiembre y octubre | [PowerPoint](Teacher_Material/Chapter_09_Binary_Digital_Modulation/ESP_Chapter_09_Slides.pptx) | [PDF](Teacher_Material/Chapter_09_Binary_Digital_Modulation/ESP_Chapter_09_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_09_Binary_Digital_Modulation/ESP_Chapter_09_Teacher_Summary.docx) |
@@ -51,7 +52,8 @@
 - El primer cuatrimestre es de modulación analógica (capítulos 1 a 6) y el segundo, de antenas y modulación digital (capítulos 7 a 10).
 - Las presentaciones tienen notas del orador, animaciones y ejercicios que se resuelven paso a paso con cada clic.
 - Cada resumen trae un plan clase por clase con tiempos, errores frecuentes, un ejemplo para el pizarrón e ideas para evaluar.
-- Las fechas están en el [cronograma](Teacher_Material/ESP_Class_Schedule_2027.pdf) ([Word](Teacher_Material/ESP_Class_Schedule_2027.docx)). Es una propuesta, para ajustar al calendario escolar oficial.
+- Las fechas están en el [cronograma](Teacher_Material/ESP_Class_Schedule_2027.pdf) ([Word](Teacher_Material/ESP_Class_Schedule_2027.docx)), pensado para martes de 19 a 22 y viernes de 19:45 a 22. Es una propuesta, para ajustar al calendario escolar oficial.
+- La guía grupal tiene sus [soluciones para docentes](Teacher_Material/ESP_Group_Exercise_Guide_Solutions.pdf) ([Word](Teacher_Material/ESP_Group_Exercise_Guide_Solutions.docx)), con consejos para la defensa oral.
 
 ![Animación de FM](Images/ESP_FM.gif)
 

@@ -49,7 +49,7 @@ B Con m = 0.5 baja a 11 %. || With m = 0.5 it drops to 11 %.
 N Preguntar por qué se tolera ese desperdicio: porque el receptor cuesta un diodo. Un transmisor caro y millones de receptores baratos. || Ask why such waste is accepted: because the receiver costs one diode. One expensive transmitter and millions of cheap receivers.
 = ex Problema completo, como en el parcial || Complete problem, as in the midterm
 X 3.6
-N Es el ejercicio 1 típico del parcial de julio. Insistir en las unidades y en que cada banda es m²/4 de la portadora, no m²/2. || It is the typical exercise 1 of the July midterm. Insist on the units and on each sideband being m²/4 of the carrier, not m²/2.
+N Es el ejercicio 1 típico del primer parcial. Insistir en las unidades y en que cada banda es m²/4 de la portadora, no m²/2. || It is the typical exercise 1 of the first midterm. Insist on the units and on each sideband being m²/4 of the carrier, not m²/2.
 = cards Tres errores que se repiten || Three mistakes that keep coming back
 F am_env
 C Medir pico a pico :: Vmáx y Vmín se miden desde el cero hasta la envolvente. || Measuring peak to peak :: Vmax and Vmin are measured from zero to the envelope.

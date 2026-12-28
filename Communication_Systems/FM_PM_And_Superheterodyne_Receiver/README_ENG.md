@@ -1,6 +1,6 @@
 # FM, PM and Superheterodyne Receiver
 
-**Brief Description:** Complete 2026 unit on angle modulation: formula sheet, plots, exercise guides with step-by-step solutions, five practice models and the final assignment, which also covers the AM superheterodyne receiver. It also includes the second-term exams from 2022 to 2024.
+**Brief Description:** Complete 2026 unit on angle modulation: formula sheet, plots, exercise guides with step-by-step solutions, five practice models and the final assignment, which also covers the AM superheterodyne receiver. It also includes the second-term exams from 2022 to 2024 and the 2026 midterm, with solutions and five practice exams.
 
 ![FM signal in the time domain](Images/ENG_FM_Time_Domain.png)
 
@@ -39,7 +39,7 @@
 | [FM_PM_Exercise_Guide](Exercise_Guides/ENG_FM_PM_Exercise_Guide.pdf) | 12 exercises and questionnaire, with a [solved version](Exercise_Guides/ENG_FM_PM_Exercise_Guide_Solved.pdf) |
 | [Guide 1](Exercise_Guides/ENG_FM_PM_Guide_1_Solved.pdf) | 18 solved exercises: deviation, index and FM compared with PM |
 | [Guide 2](Exercise_Guides/ENG_FM_PM_Guide_2_Solved.pdf) | 26 solved exercises: spectrum, generation and reception |
-| [Practice_Models](Practice_Models) | Five models to prepare the assignment |
+| [Practice_Models](Practice_Models) | Five models to prepare the assignment and five solved models of the 2026 second midterm |
 | [2nd-term guide 2025](Exercise_Guides/ENG_Exercise_Guide_2nd_Term_2025.pdf) | 16 exercises on FM and PM |
 | [Version A](ENG_TP4_2026_Version_A.pdf) and [version B](ENG_TP4_2026_Version_B.pdf) | Assignment 4, October 2026, with solutions for [version A](ENG_TP4_2026_Version_A_Solution.pdf) and [version B](ENG_TP4_2026_Version_B_Solution.pdf) |
 | [Varactor FM modulator](Exercise_Guides/ENG_Varactor_FM_Modulator_Solved.pdf) | Solved exercise: bias voltage, fine adjustment and frequency deviation |

@@ -1,0 +1,86 @@
+# 8 b Cuánto pesa un podcast || How big is a podcast
+K 8.4
+Q Un podcast se graba en mono a 22.05 kHz con 16 bits. a) ¿Cuál es la tasa de bits? b) ¿Cuántos MB ocupa una hora? c) ¿Y si se comprime a 64 kbit/s? d) ¿Hasta qué frecuencia de audio sirve esa grabación? || A podcast is recorded in mono at 22.05 kHz with 16 bits. a) What is the bit rate? b) How many MB does one hour take up? c) And if it is compressed to 64 kbit/s? d) Up to which audio frequency is that recording useful?
+S Tasa. || Rate. :: 22.05 \cdot 16 = 352.8\u{kbit/s}
+S Una hora, en bytes. || One hour, in bytes. :: \frac{352800 \cdot 3600}{8} = «352800*3600/8/1e6:1»\u{MB}
+S Comprimido. || Compressed. :: \frac{64000 \cdot 3600}{8} = 28.8\u{MB}
+S Nyquist. || Nyquist. :: \frac{22.05}{2} \approx 11\u{kHz}
+A a) 352.8 kbit/s; b) «352800*3600/8/1e6:0» MB; c) 28.8 MB; d) unos 11 kHz. || a) 352.8 kbit/s; b) «352800*3600/8/1e6:0» MB; c) 28.8 MB; d) about 11 kHz.
+# 8 b ¿Quién hizo ese ruido? || Who made that noise?
+K 8.2
+Q Un equipo que muestrea a 10 kHz registra un tono de 2 kHz que nadie generó. a) ¿Qué frecuencias de entrada menores a 25 kHz pudieron producirlo? b) ¿Cómo se verifica cuál fue, cambiando la frecuencia de muestreo a 11 kHz? Calculá qué se vería si el tono real fuera de 12 kHz. c) ¿Qué filtro evita el problema y dónde se coloca? || A device sampling at 10 kHz records a 2 kHz tone that nobody generated. a) Which input frequencies below 25 kHz could have produced it? b) How can you check which one it was by changing the sampling frequency to 11 kHz? Calculate what would be seen if the real tone were 12 kHz. c) Which filter avoids the problem and where does it go?
+S Las falsas aparecen en |f − k·fs|. || False ones appear at |f − k·fs|. :: f = 10k \pm 2 \Rightarrow 2;\quad 8;\quad 12;\quad 18;\quad 22\u{kHz}
+S Al cambiar fs, un tono verdadero no se mueve; uno falso sí. || When fs changes, a true tone does not move; a false one does. :: |12 - 11| = 1\u{kHz}
+S Un pasa bajos con corte por debajo de 5 kHz, antes del muestreador. || A low-pass filter with a cut-off below 5 kHz, before the sampler.
+A a) 2, 8, 12, 18 y 22 kHz; b) pasaría de 2 a 1 kHz; c) antialias, menor a 5 kHz y antes de muestrear. || a) 2, 8, 12, 18 and 22 kHz; b) it would move from 2 to 1 kHz; c) an antialiasing filter, below 5 kHz and before sampling.
+# 8 b El termómetro digital || The digital thermometer
+K 8.3
+V d=3.3/4096; e=3.3/256
+Q Un sensor entrega 10 mV por grado y se lee con un conversor de 12 bits entre 0 y 3.3 V. a) Calculá Δ en mV y en grados. b) ¿Qué código aparece a 25 °C? c) ¿Qué temperatura corresponde al código 450? d) Con uno de 8 bits, ¿qué resolución habría? ¿Alcanza para una heladera? || A sensor gives 10 mV per degree and is read by a 12-bit converter between 0 and 3.3 V. a) Calculate Δ in mV and in degrees. b) Which code appears at 25 °C? c) What temperature corresponds to code 450? d) With an 8-bit one, what would the resolution be? Is it enough for a refrigerator?
+S Escalón. || Step. :: Δ = \frac{3.3}{4096} = «d*1000:3»\u{mV} \Rightarrow «d*100:3»\u{°C}
+S A 25 °C hay 250 mV. || At 25 °C there are 250 mV. :: \frac{250}{«d*1000:3»} = «.25/d:1» \Rightarrow 310
+S Código 450. || Code 450. :: 450 \cdot «d*1000:3» = «450*d*1000:0»\u{mV} \Rightarrow «45000*d:1»\u{°C}
+S Con 8 bits. || With 8 bits. :: \frac{3.3}{256} = «e*1000:1»\u{mV} \Rightarrow «e*100:1»\u{°C}
+S Es poco para una heladera, donde un grado ya importa. Conviene amplificar la señal o usar más bits. || It is poor for a refrigerator, where one degree already matters. It is better to amplify the signal or use more bits.
+A a) «d*1000:2» mV y «d*100:2» °C; b) 310; c) «45000*d:1» °C; d) «e*100:1» °C, insuficiente. || a) «d*1000:2» mV and «d*100:2» °C; b) 310; c) «45000*d:1» °C; d) «e*100:1» °C, not enough.
+# 8 b Descifrar una línea || Decoding a line
+K 8.5
+Q a) Una línea AMI recibe + 0 − + 0 0 −. Escribí los bits. b) Otra recibe + 0 − 0 − +: ¿en qué pulso hay un error y cómo lo descubriste? c) Dibujá 1 1 0 1 0 en Manchester (1: alto-bajo) y contá las transiciones. d) ¿Por qué AMI no sirve si hay muchos ceros seguidos y Manchester sí? || a) An AMI line receives + 0 − + 0 0 −. Write the bits. b) Another receives + 0 − 0 − +: which pulse is wrong and how did you find out? c) Draw 1 1 0 1 0 in Manchester (1: high-low) and count the transitions. d) Why does AMI fail with many zeros in a row while Manchester does not?
+S En AMI cualquier pulso es un 1 y la ausencia es un 0. || In AMI any pulse is a 1 and no pulse is a 0. :: 1\;0\;1\;1\;0\;0\;1
+S Los pulsos deben alternar de signo. Hay dos negativos seguidos: el error está en el quinto lugar, o en un pulso positivo perdido entre medio. || Pulses must alternate in sign. There are two negatives in a row: the error is in the fifth place, or in a positive pulse lost in between.
+S Manchester: 10 10 01 10 01, donde cada dígito es medio bit. || Manchester: 10 10 01 10 01, where each digit is half a bit. :: 5 \text{ [[en el centro de los bits|at mid-bit]]} + 1 \text{ [[entre bits iguales|between equal bits]]} = 6
+S Con muchos ceros AMI no tiene cambios y el receptor pierde el reloj; Manchester siempre tiene uno en el medio de cada bit. || With many zeros AMI has no changes and the receiver loses the clock; Manchester always has one in the middle of each bit.
+A a) 1 0 1 1 0 0 1; b) en el quinto lugar: dos pulsos seguidos del mismo signo; c) 6 transiciones; d) por el sincronismo. || a) 1 0 1 1 0 0 1; b) in the fifth place: two consecutive pulses with the same sign; c) 6 transitions; d) because of clock recovery.
+# 8 i Voz en alta definición || High-definition voice
+K 8.6
+V n=ceil((80-1.76)/6.02)
+Q Una aplicación de llamadas quiere audio de hasta 7 kHz con S/N de al menos 80 dB, muestreando a 16 kHz. a) ¿Se cumple Nyquist? ¿Qué margen queda? b) ¿Cuántos bits por muestra hacen falta? c) ¿Qué tasa resulta? d) Si la red solo permite 24 kbit/s, ¿cuántas veces hay que comprimir? || A calling app wants audio up to 7 kHz with S/N of at least 80 dB, sampling at 16 kHz. a) Is Nyquist met? What margin is left? b) How many bits per sample are needed? c) What rate results? d) If the network allows only 24 kbit/s, how many times must it be compressed?
+S Nyquist. || Nyquist. :: 2 \cdot 7 = 14\u{kHz} < 16\u{kHz}
+S Quedan 2 kHz para que caiga el filtro antialias. || That leaves 2 kHz for the antialiasing filter to roll off.
+S Bits. || Bits. :: n = \frac{80 - 1.76}{6.02} = «78.24/6.02:2» \Rightarrow «n:0»
+S Tasa y compresión. || Rate and compression. :: 16 \cdot «n:0» = «16*n:0»\u{kbit/s};\quad \frac{«16*n:0»}{24} = «16*n/24:1»
+A a) sí, con 2 kHz de margen; b) «n:0» bits; c) «16*n:0» kbit/s; d) «16*n/24:1» veces. || a) yes, with a 2 kHz margin; b) «n:0» bits; c) «16*n:0» kbit/s; d) «16*n/24:1» times.
+# 8 i Reconstruir las muestras || Rebuilding the samples
+K 8.7
+Q Un cuantizador de 4 bits trabaja entre −2 V y +2 V (0000 es el nivel más bajo y se reconstruye en el centro de cada escalón). Llegan 1011, 0100 y 0111. a) Calculá Δ y el error máximo. b) ¿Qué tensiones se reconstruyen? c) Las muestras originales eran 0.93, −0.80 y −0.02 V: calculá los errores. d) Si en el primer código el ruido cambia el bit más importante, ¿qué error aparece? ¿Y si cambia el menos importante? || A 4-bit quantizer works between −2 V and +2 V (0000 is the lowest level and values are rebuilt at the center of each step). 1011, 0100 and 0111 arrive. a) Calculate Δ and the maximum error. b) Which voltages are rebuilt? c) The original samples were 0.93, −0.80 and −0.02 V: calculate the errors. d) If noise flips the most significant bit of the first code, what error appears? And the least significant one?
+S Escalón. || Step. :: Δ = \frac{4}{16} = 0.25\u{V};\quad e_{\max} = 0.125\u{V}
+S Centro del nivel k. || Center of level k. :: v = -2 + (k + 0.5) \cdot 0.25
+S Los códigos son 11, 4 y 7. || The codes are 11, 4 and 7. :: 0.875;\quad -0.875;\quad -0.125\u{V}
+S Errores. || Errors. :: -0.055;\quad -0.075;\quad -0.105\u{V}
+S El primer bit vale 8 escalones; el último, uno. || The first bit is worth 8 steps; the last, one. :: 8 \cdot 0.25 = 2\u{V};\quad 0.25\u{V}
+A a) 0.25 y 0.125 V; b) 0.875, −0.875 y −0.125 V; c) −0.055, −0.075 y −0.105 V; d) 2 V contra 0.25 V. || a) 0.25 and 0.125 V; b) 0.875, −0.875 and −0.125 V; c) −0.055, −0.075 and −0.105 V; d) 2 V against 0.25 V.
+# 8 i La trama del estudio de radio || The radio studio frame
+K 8.8
+Q Un estudio manda por un cable 4 canales de música (48 kHz, 24 bits) y 8 de intercomunicador (8 kHz, 8 bits), más 16 bits de sincronismo por trama. La trama dura 125 µs. a) ¿Cuántas muestras de cada música entran por trama? b) Calculá los bits por trama. c) Calculá la tasa y la eficiencia. d) ¿Entra en un E1 de 2.048 Mbit/s? ¿Cuántos canales de música habría que sacar? || A studio sends 4 music channels (48 kHz, 24 bits) and 8 intercom channels (8 kHz, 8 bits) over one cable, plus 16 synchronization bits per frame. The frame lasts 125 µs. a) How many samples of each music channel fit per frame? b) Calculate the bits per frame. c) Calculate the rate and the efficiency. d) Does it fit in a 2.048 Mbit/s E1? How many music channels would have to be removed?
+S La trama se repite 8000 veces por segundo. || The frame repeats 8000 times per second. :: \frac{48000}{8000} = 6 \text{ [[muestras|samples]]}
+S Bits por trama. || Bits per frame. :: 4 \cdot 6 \cdot 24 + 8 \cdot 8 + 16 = 576 + 64 + 16 = 656
+S Tasa. || Rate. :: 656 \cdot 8000 = 5.248\u{Mbit/s}
+S Eficiencia. || Efficiency. :: \frac{640}{656} = «64000/656:1»\%
+S Un E1 lleva 256 bits por trama. Con un solo canal de música: || An E1 carries 256 bits per frame. With a single music channel: :: 144 + 64 + 16 = 224 \le 256
+A a) 6; b) 656; c) 5.248 Mbit/s y «64000/656:1» %; d) no: hay que sacar 3 y dejar uno. || a) 6; b) 656; c) 5.248 Mbit/s and «64000/656:1» %; d) no: 3 must be removed, leaving one.
+# 8 i La red de una fábrica || A factory network
+K 8.5
+Q Ethernet de 10 Mbit/s usa Manchester. a) ¿Cuánto dura un bit y cuánto cada medio pulso? b) ¿Qué secuencia da la mayor cantidad de cambios y qué frecuencia fundamental tiene la onda? c) ¿Y la menor? d) ¿Qué ventaja y qué costo tiene frente a NRZ, cuya fundamental máxima es Rb/2? || 10 Mbit/s Ethernet uses Manchester. a) How long is a bit and how long is each half pulse? b) Which sequence gives the most changes and what is the fundamental frequency of the wave? c) And the fewest? d) What advantage and what cost does it have compared with NRZ, whose highest fundamental is Rb/2?
+S Tiempos. || Times. :: T_b = \frac{1}{10^7} = 100\u{ns};\quad \frac{T_b}{2} = 50\u{ns}
+S Con bits iguales hay un cambio cada 50 ns: un ciclo completo por bit. || With equal bits there is a change every 50 ns: one full cycle per bit. :: f = \frac{1}{100\u{ns}} = 10\u{MHz}
+S Con 1 0 1 0… los cambios son solo los del centro: un ciclo cada dos bits. || With 1 0 1 0… the only changes are at mid-bit: one cycle every two bits. :: f = 5\u{MHz}
+S NRZ llega como máximo a 5 MHz: Manchester necesita el doble, pero nunca pierde el reloj ni tiene continua. || NRZ reaches 5 MHz at most: Manchester needs twice as much, but it never loses the clock and has no DC.
+A a) 100 y 50 ns; b) bits iguales, 10 MHz; c) alternados, 5 MHz; d) sincronismo seguro a cambio del doble de ancho de banda. || a) 100 and 50 ns; b) equal bits, 10 MHz; c) alternating, 5 MHz; d) reliable clock recovery in exchange for twice the bandwidth.
+# 8 a Diez repetidores || Ten repeaters
+K 8.10
+Q Un enlace tiene 10 tramos. En la versión analógica cada tramo da S/N = 40 dB y el ruido se acumula. En la digital cada repetidor regenera los bits con una probabilidad de error de 10⁻⁶. a) ¿Qué S/N queda al final en la analógica? b) ¿Qué probabilidad de error queda en la digital? c) ¿Cuántos bits por segundo se equivocan a 64 kbit/s? d) ¿Qué pasa en cada caso si se agregan 90 tramos más? || A link has 10 sections. In the analog version each section gives S/N = 40 dB and noise builds up. In the digital one each repeater regenerates the bits with an error probability of 10⁻⁶. a) What S/N is left at the end in the analog version? b) What error probability is left in the digital one? c) How many bits per second are wrong at 64 kbit/s? d) What happens in each case if 90 more sections are added?
+S El ruido es 10 veces mayor. || The noise is 10 times larger. :: 40 - 10\log 10 = 30\u{dB}
+S Los errores casi no se repiten, así que se suman. || Errors hardly ever coincide, so they add up. :: P_e \approx 10 \cdot 10^{-6} = 10^{-5}
+S Errores por segundo. || Errors per second. :: 64000 \cdot 10^{-5} = 0.64
+S Con 100 tramos. || With 100 sections. :: 40 - 20 = 20\u{dB};\quad P_e = 10^{-4} \Rightarrow 6.4 \text{ [[errores por segundo|errors per second]]}
+S La analógica pasa a oírse con un soplido claro; en la digital hay algunos chasquidos, que un código corrector elimina. || The analog one has an obvious hiss; the digital one has a few clicks, which an error-correcting code removes.
+A a) 30 dB; b) 10⁻⁵; c) 0.64 por segundo; d) 20 dB contra 6.4 errores por segundo, que se pueden corregir. || a) 30 dB; b) 10⁻⁵; c) 0.64 per second; d) 20 dB against 6.4 errors per second, which can be corrected.
+# 8 a La caja negra || The black box
+K 8.9
+V r=(4*1000*12+2*50*10)*1.02; dd=32e9*8/r/86400; r2=(4*1000*16+2*50*10)*1.02
+Q Un registrador guarda 4 señales de vibración muestreadas a 1 kHz con 12 bits y 2 de temperatura a 50 Hz con 10 bits, más un 2 % de sincronismo. La memoria es de 32 GB. a) ¿Hasta qué frecuencia de vibración sirve? b) Calculá la tasa total. c) ¿Cuántos días entran? d) Si las vibraciones pasan a 16 bits, ¿cuántos días quedan y cuántos dB mejora la S/N? || A recorder stores 4 vibration signals sampled at 1 kHz with 12 bits and 2 temperature signals at 50 Hz with 10 bits, plus 2 % for synchronization. The memory is 32 GB. a) Up to which vibration frequency is it useful? b) Calculate the total rate. c) How many days fit? d) If the vibrations go to 16 bits, how many days are left and by how many dB does the S/N improve?
+S Nyquist. || Nyquist. :: \frac{1000}{2} = 500\u{Hz}
+S Tasa. || Rate. :: (4 \cdot 1000 \cdot 12 + 2 \cdot 50 \cdot 10) \cdot 1.02 = «r/1000:2»\u{kbit/s}
+S Duración. || Duration. :: \frac{32 \cdot 10^9 \cdot 8}{«r/1000:2» \cdot 10^3 \cdot 86400} = «dd:1» \text{ [[días|days]]}
+S Con 16 bits. || With 16 bits. :: «r2/1000:1»\u{kbit/s} \Rightarrow «32e9*8/r2/86400:1» \text{ [[días|days]]};\quad 4 \cdot 6.02 = 24.1\u{dB}
+A a) 500 Hz; b) «r/1000:1» kbit/s; c) unos «floor(dd):0» días; d) unos «floor(32e9*8/r2/86400):0» días y 24 dB más. || a) 500 Hz; b) «r/1000:1» kbit/s; c) about «floor(dd):0» days; d) about «floor(32e9*8/r2/86400):0» days and 24 dB more.

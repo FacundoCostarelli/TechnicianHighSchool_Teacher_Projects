@@ -1,0 +1,85 @@
+# 1 b Cuatro conversiones || Four conversions
+K 1.1
+Q Convertí sin calculadora y anotá qué regla usaste en cada caso: a) 5 mW a dBm, b) 0.1 W a dBm, c) 26 dBm a watts, d) −53 dBm a watts. || Convert without a calculator and write down the rule used in each case: a) 5 mW to dBm, b) 0.1 W to dBm, c) 26 dBm to watts, d) −53 dBm to watts.
+S 5 mW es la mitad de 10 mW. || 5 mW is half of 10 mW. :: 10 - 3 = 7\u{dBm}
+S 0.1 W son 100 mW. || 0.1 W is 100 mW. :: 10\log 100 = 20\u{dBm}
+S 26 = 20 + 6: 100 mW multiplicado por 4. || 26 = 20 + 6: 100 mW multiplied by 4. :: P = 400\u{mW} = 0.4\u{W}
+S −53 = −50 − 3: la mitad de 10 nW. || −53 = −50 − 3: half of 10 nW. :: P = 5\u{nW}
+A a) 7 dBm; b) 20 dBm; c) 0.4 W; d) 5 nW. || a) 7 dBm; b) 20 dBm; c) 0.4 W; d) 5 nW.
+# 1 b El bloque desconocido || The unknown block
+K 1.5
+Q En la cadena de la figura entra 1 mW y salen 2 W, pero se borró la ganancia del amplificador. a) Calculala en dB y en veces. b) Dibujá el diagrama de niveles. c) ¿Cuál es el punto de menor potencia? || In the chain in the figure 1 mW goes in and 2 W come out, but the amplifier gain has been erased. a) Calculate it in dB and as a ratio. b) Draw the level diagram. c) Where is the lowest power?
+F chainbox(L, [('Cable\n−4 dB'), ('Amplificador\n¿G?' if L=='es' else 'Amplifier\nG?'), ('Filtro\n−3 dB' if L=='es' else 'Filter\n−3 dB')], 1.6, '1 mW', '2 W')
+S Entrada y salida en dBm. || Input and output in dBm. :: P_i = 0\u{dBm};\quad P_o = 10\log 2000 = 33\u{dBm}
+S La suma de todos los bloques tiene que dar la diferencia. || The sum of all blocks must give the difference. :: -4 + G - 3 = 33 \Rightarrow G = 40\u{dB}
+S En veces. || As a ratio. :: 10^{40/10} = 10000
+S Los niveles son 0, −4, 36 y 33 dBm: el más bajo está a la salida del cable. || The levels are 0, −4, 36 and 33 dBm: the lowest is at the cable output.
+A a) 40 dB (10000 veces); b) 0 → −4 → 36 → 33 dBm; c) después del cable. || a) 40 dB (10000 times); b) 0 → −4 → 36 → 33 dBm; c) after the cable.
+# 1 b Sumar dos transmisores || Adding two transmitters
+K 1.2
+Q En un punto se juntan las señales independientes de dos transmisores: 20 dBm y 23 dBm. Un compañero dice que el total es 43 dBm. a) ¿Cuántos watts serían 43 dBm? b) ¿Cuál es el total correcto? c) ¿Cuántos dB se ganan al sumar dos señales iguales? || The independent signals of two transmitters meet at one point: 20 dBm and 23 dBm. A classmate says the total is 43 dBm. a) How many watts would 43 dBm be? b) What is the correct total? c) How many dB are gained by adding two equal signals?
+S 43 dBm no puede ser: sería mucho más que lo que entra. || 43 dBm cannot be right: it would be far more than what goes in. :: 10^{43/10}\u{mW} = 20\u{W}
+S Las potencias se suman en mW, no en dBm. || Powers are added in mW, not in dBm. :: 100 + 200 = 300\u{mW} = «dbm(.3):1»\u{dBm}
+S Dos iguales dan el doble de potencia. || Two equal ones give twice the power. :: 10\log 2 = 3\u{dB}
+A a) 20 W; b) 300 mW = «dbm(.3):1» dBm; c) 3 dB. || a) 20 W; b) 300 mW = «dbm(.3):1» dBm; c) 3 dB.
+# 1 b Del micrófono al parlante || From the microphone to the speaker
+K 1.3
+Q Un micrófono entrega 2 mV eficaces. Sigue un preamplificador de 40 dB, un control de volumen puesto en −6 dB y un amplificador de 26 dB; todas son ganancias de tensión. a) Calculá la tensión en el parlante. b) ¿Qué potencia recibe si es de 8 Ω? c) ¿En cuánto hay que poner el volumen para tener 1 W? || A microphone delivers 2 mV RMS. Next come a 40 dB preamplifier, a volume control set at −6 dB and a 26 dB amplifier; all are voltage gains. a) Calculate the voltage at the speaker. b) What power does it receive if it is 8 Ω? c) What should the volume setting be for 1 W?
+V v=.002*1000; p=v*v/8
+S Ganancia total de tensión. || Total voltage gain. :: 40 - 6 + 26 = 60\u{dB} \Rightarrow 10^{60/20} = 1000
+S Tensión de salida. || Output voltage. :: V = 2\u{mV} \cdot 1000 = 2\u{V}
+S Potencia con tensión eficaz. || Power from the RMS voltage. :: P = \frac{2^2}{8} = 0.5\u{W}
+S Para 1 W hace falta el doble de potencia, o sea 3 dB más. || For 1 W, twice the power is needed, that is, 3 dB more. :: -6 + 3 = -3\u{dB}
+A a) 2 V; b) 0.5 W; c) −3 dB. || a) 2 V; b) 0.5 W; c) −3 dB.
+# 1 i Averiguar el NF || Finding the NF
+K 1.6
+Q Un receptor mide, sin señal, un piso de ruido equivalente a la entrada de −101 dBm con un ancho de banda de 1 MHz. a) ¿Cuál es su NF? b) ¿Cuánto bajaría el piso si el ancho de banda fuera de 200 kHz? c) ¿Cambia el NF? || With no signal, a receiver measures an input-referred noise floor of −101 dBm with a 1 MHz bandwidth. a) What is its NF? b) How much lower would the floor be with a 200 kHz bandwidth? c) Does the NF change?
+S Ruido térmico en 1 MHz. || Thermal noise in 1 MHz. :: -174 + 10\log 10^6 = -114\u{dBm}
+S Lo que se mide de más lo agrega el receptor. || Anything measured above that is added by the receiver. :: NF = -101 - (-114) = 13\u{dB}
+S El ruido baja con el ancho de banda. || Noise falls with bandwidth. :: 10\log\frac{1000}{200} = «dB(5):1»\u{dB} \Rightarrow «-101-dB(5):1»\u{dBm}
+A a) 13 dB; b) «dB(5):0» dB, hasta «-101-dB(5):0» dBm; c) no, es una propiedad del receptor. || a) 13 dB; b) «dB(5):0» dB, down to «-101-dB(5):0» dBm; c) no, it is a property of the receiver.
+# 1 i Relación señal a ruido en el campo || Signal-to-noise ratio in the countryside
+K 1.7
+V pr=dbm(20)-60; n=NT(2e5)
+Q Una estación rural transmite 20 W a un receptor que está a 12 km. El medio atenúa 5 dB/km, el ancho de banda es 200 kHz y NF = 6 dB. Calculá a) la potencia recibida, b) el ruido térmico, c) (S/N)i y (S/N)o. d) ¿Qué (S/N)o quedaría si llueve y se pierden 2 dB más por kilómetro? || A rural station transmits 20 W to a receiver 12 km away. The medium attenuates 5 dB/km, the bandwidth is 200 kHz and NF = 6 dB. Calculate a) the received power, b) the thermal noise, c) (S/N)i and (S/N)o. d) What would (S/N)o be if it rains and 2 dB more are lost per kilometer?
+S Potencia recibida. || Received power. :: P_r = 43 - 5 \cdot 12 = «pr:1»\u{dBm}
+S Ruido térmico. || Thermal noise. :: N = -174 + 10\log(2 \cdot 10^5) = «n:1»\u{dBm}
+S Relación a la entrada y a la salida. || Ratio at the input and at the output. :: (S/N)_i = «pr-n:1»\u{dB};\quad (S/N)_o = «pr-n:1» - 6 = «pr-n-6:1»\u{dB}
+S Con lluvia se pierden 2 · 12 = 24 dB más. || With rain, 2 · 12 = 24 dB more are lost. :: (S/N)_o = «pr-n-6:1» - 24 = «pr-n-30:1»\u{dB}
+A a) «pr:1» dBm; b) «n:1» dBm; c) «pr-n:1» y «pr-n-6:1» dB; d) «pr-n-30:1» dB: sigue siendo excelente. || a) «pr:1» dBm; b) «n:1» dBm; c) «pr-n:1» and «pr-n-6:1» dB; d) «pr-n-30:1» dB: still excellent.
+# 1 i Repetidores en un cable || Repeaters along a cable
+K 1.10
+Q Se inyectan 10 dBm en un cable de 20 km que atenúa 4 dB/km. La señal nunca puede bajar de −15 dBm. Hay amplificadores de 20 dB. a) Sin amplificadores, ¿a qué distancia se llega al mínimo? b) Si se coloca uno cada 5 km, ¿cuántos hacen falta y qué nivel hay a la entrada de cada uno? c) ¿Cuánto llega al final? d) Dibujá el diagrama de niveles. || 10 dBm are fed into a 20 km cable that attenuates 4 dB/km. The signal must never drop below −15 dBm. There are 20 dB amplifiers available. a) Without amplifiers, at what distance is the minimum reached? b) With one every 5 km, how many are needed and what is the level at the input of each? c) How much reaches the end? d) Draw the level diagram.
+S Distancia hasta el mínimo. || Distance to the minimum. :: d = \frac{10 - (-15)}{4} = 6.25\u{km}
+S Cada tramo de 5 km pierde 20 dB, justo lo que repone un amplificador. || Each 5 km section loses 20 dB, exactly what one amplifier restores. :: 10 - 20 = -10\u{dBm};\quad -10 + 20 = 10\u{dBm}
+S Van a los 5, 10 y 15 km. En el último tramo no hace falta otro. || They go at 5, 10 and 15 km. The last section does not need another one. :: P_{[[final|end]]} = 10 - 20 = -10\u{dBm}
+S El diagrama es un diente de sierra entre 10 y −10 dBm, con 5 dB de margen sobre el mínimo. || The diagram is a sawtooth between 10 and −10 dBm, with a 5 dB margin above the minimum.
+A a) 6.25 km; b) 3 amplificadores, con −10 dBm a la entrada; c) −10 dBm. || a) 6.25 km; b) 3 amplifiers, with −10 dBm at the input; c) −10 dBm.
+# 1 a El ruido que se acumula || Noise that builds up
+K 1.12
+Q En una red analógica cada tramo, por sí solo, deja S/N = 30 dB, y el ruido de los tramos se suma. a) ¿Qué S/N queda después de 3 tramos iguales? b) ¿Y después de 10? c) ¿Cuántos tramos como máximo se pueden usar si se exigen 17 dB? || In an analog network each section on its own leaves S/N = 30 dB, and the noise of the sections adds up. a) What S/N remains after 3 equal sections? b) And after 10? c) What is the maximum number of sections if 17 dB is required?
+S Con N tramos la señal es la misma y el ruido es N veces mayor. || With N sections the signal is the same and the noise is N times larger. :: (S/N)_N = 30 - 10\log N
+S Para 3 y para 10. || For 3 and for 10. :: 30 - 4.8 = «30-dB(3):1»\u{dB};\quad 30 - 10 = 20\u{dB}
+S Para llegar a 17 dB se pueden perder 13 dB. || To reach 17 dB, 13 dB can be lost. :: N = 10^{13/10} = «10**1.3:2» \Rightarrow 19
+S Se redondea para abajo: con 20 tramos ya no se cumple, aunque sea por muy poco. || It is rounded down: with 20 sections the requirement is no longer met, even if only just.
+A a) «30-dB(3):1» dB; b) 20 dB; c) 19 tramos. || a) «30-dB(3):1» dB; b) 20 dB; c) 19 sections.
+# 1 a El dron: ¿qué se corta primero? || The drone: what fails first?
+K 1.8
+V sv=NT(1e7)+18; sc=NT(1e5)+14
+Q Un dron manda video (B = 10 MHz, necesita (S/N)o = 12 dB) y recibe control (B = 100 kHz, necesita 8 dB). Los dos enlaces usan 100 mW y receptores con NF = 6 dB. En esa zona se pierden 80 dB más 12 dB por cada kilómetro. a) Calculá la potencia mínima que necesita cada enlace. b) Calculá el alcance de cada uno. c) ¿Qué se corta primero y por qué conviene que sea así? || A drone sends video (B = 10 MHz, needs (S/N)o = 12 dB) and receives control (B = 100 kHz, needs 8 dB). Both links use 100 mW and receivers with NF = 6 dB. In that area the loss is 80 dB plus 12 dB for each kilometer. a) Calculate the minimum power each link needs. b) Calculate the range of each. c) What fails first, and why is that a good thing?
+S Mínimo para el video. || Minimum for video. :: -174 + 70 + 6 + 12 = «sv:0»\u{dBm}
+S Mínimo para el control. || Minimum for control. :: -174 + 50 + 6 + 8 = «sc:0»\u{dBm}
+S Se transmiten 20 dBm; la pérdida máxima es la diferencia. || 20 dBm are transmitted; the maximum loss is the difference. :: L_v = 106\u{dB};\quad L_c = 130\u{dB}
+S Despejo la distancia de L = 80 + 12d. || Solve L = 80 + 12d for the distance. :: d_v = \frac{26}{12} = «26/12:1»\u{km};\quad d_c = \frac{50}{12} = «50/12:1»\u{km}
+S Primero se pierde el video. Es lo seguro: el piloto todavía puede hacer volver el dron. || The video is lost first. That is the safe order: the pilot can still bring the drone back.
+A a) −86 y −110 dBm; b) «26/12:1» y «50/12:1» km; c) el video, y el control sigue funcionando. || a) −86 and −110 dBm; b) «26/12:1» and «50/12:1» km; c) the video, while control keeps working.
+# 1 a Encontrar la falla || Finding the fault
+K 1.9
+Q La figura muestra las ganancias nominales de un receptor. Con −70 dBm a la entrada, un técnico mide, después de cada bloque: −50, −64, −70 y −20 dBm. a) Calculá los niveles que tendrían que dar. b) ¿Qué bloque está fallando y por cuántos dB? c) ¿Qué fracción de la potencia se pierde por la falla? d) Proponé dos causas posibles. || The figure shows the nominal gains of a receiver. With −70 dBm at the input, a technician measures after each block: −50, −64, −70 and −20 dBm. a) Calculate the levels that should be found. b) Which block is failing, and by how many dB? c) What fraction of the power is lost because of the fault? d) Suggest two possible causes.
+F chainbox(L, [('Ampli RF\n+20 dB' if L=='es' else 'RF amp\n+20 dB'), ('Cable\n−8 dB'), ('Mezclador\n−6 dB' if L=='es' else 'Mixer\n−6 dB'), ('Ampli FI\n+50 dB' if L=='es' else 'IF amp\n+50 dB')], 1.55, '−70 dBm', 'Po')
+S Niveles nominales. || Nominal levels. :: -70 \to -50 \to -58 \to -64 \to -14\u{dBm}
+S Ganancia medida de cada bloque: resto la salida menos la entrada. || Measured gain of each block: output minus input. :: +20;\quad -14;\quad -6;\quad +50\u{dB}
+S El cable pierde 14 dB en lugar de 8. || The cable loses 14 dB instead of 8. :: -14 - (-8) = -6\u{dB}
+S 6 dB son 4 veces: llega la cuarta parte. || 6 dB is a factor of 4: a quarter gets through. :: 10^{-6/10} = 0.25
+S Causas posibles: ficha mal crimpada u oxidada, cable doblado o con agua, o un cable más largo que el previsto. || Possible causes: a badly crimped or corroded connector, a bent or wet cable, or a cable longer than planned.
+A a) −50, −58, −64 y −14 dBm; b) el cable, con 6 dB de más; c) se pierde el 75 %. || a) −50, −58, −64 and −14 dBm; b) the cable, with 6 dB extra; c) 75 % is lost.

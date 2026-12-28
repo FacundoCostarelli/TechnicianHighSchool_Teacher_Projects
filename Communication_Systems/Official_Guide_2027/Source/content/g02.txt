@@ -1,0 +1,89 @@
+# 2 b Otra senoidal en pantalla || Another sine wave on screen
+K 2.1
+Q Una senoidal ocupa 4.4 divisiones de pico a pico con 0.5 V/div, y un ciclo ocupa 8 divisiones con 20 µs/div. a) Calculá Vp, Vef, T y f. b) Escribí v(t). c) ¿Qué escala de tiempo usarías para ver dos ciclos en 10 divisiones? || A sine wave takes up 4.4 divisions peak to peak at 0.5 V/div, and one cycle takes up 8 divisions at 20 µs/div. a) Calculate Vp, Vrms, T and f. b) Write v(t). c) Which time scale would you use to see two cycles in 10 divisions?
+S Tensión de pico y eficaz. || Peak and RMS voltage. :: V_p = \frac{4.4 \cdot 0.5}{2} = 1.1\u{V};\quad V_{[[ef|rms]]} = \frac{1.1}{\sqrt{2}} = «1.1/sqrt(2):2»\u{V}
+S Período y frecuencia. || Period and frequency. :: T = 8 \cdot 20 = 160\u{µs};\quad f = \frac{1}{T} = 6.25\u{kHz}
+S Dos ciclos son 320 µs. || Two cycles are 320 µs. :: \frac{320}{10} = 32 \Rightarrow 50\u{µs/div}
+S Con 20 µs/div solo entran 200 µs; 50 µs/div es la escala siguiente. || With 20 µs/div only 200 µs fit; 50 µs/div is the next scale.
+A a) 1.1 V, «1.1/sqrt(2):2» V, 160 µs y 6.25 kHz; b) $v(t) = 1.1\cos(2π6250t)$ V; c) 50 µs/div. || a) 1.1 V, «1.1/sqrt(2):2» V, 160 µs and 6.25 kHz; b) $v(t) = 1.1\cos(2π6250t)$ V; c) 50 µs/div.
+# 2 b Una fuente con ripple || A power supply with ripple
+K 2.3
+Q El espectro de la figura es el de una fuente mal filtrada, medido sobre 50 Ω. a) Escribí v(t). b) Calculá la potencia de cada componente y la total. c) ¿Qué porcentaje se lleva la componente de 150 Hz? || The spectrum in the figure belongs to a badly filtered power supply, measured across 50 Ω. a) Write v(t). b) Calculate the power of each component and the total. c) What percentage is taken by the 150 Hz component?
+F spec(L, [(0,2),(50,10),(150,4)], 'Hz')
+S Cada raya es un término. || Each line is one term. :: v(t) = 2 + 10\cos(2π50t) + 4\cos(2π150t)
+S La continua no lleva el 2 en el denominador. || DC does not have the 2 in the denominator. :: P_0 = \frac{2^2}{50} = 0.08\u{W}
+S Las senoidales sí. || Sine waves do. :: P_{50} = \frac{10^2}{2 \cdot 50} = 1\u{W};\quad P_{150} = \frac{4^2}{100} = 0.16\u{W}
+S Total y porcentaje. || Total and percentage. :: P = 1.24\u{W};\quad \frac{0.16}{1.24} = «16/1.24:1»\%
+A b) 0.08, 1 y 0.16 W; 1.24 W en total; c) «16/1.24:1» %. || b) 0.08, 1 and 0.16 W; 1.24 W in total; c) «16/1.24:1» %.
+# 2 b La armónica delata a la cuadrada || The harmonic gives the square wave away
+K 2.4
+Q En un analizador se ve la quinta armónica de una onda cuadrada de ±A: mide 0.8 V y está en 25 kHz. a) ¿Cuál es la frecuencia de la cuadrada? b) ¿Cuánto valen la fundamental y la tercera armónica? c) ¿Cuánto vale A? || An analyzer shows the fifth harmonic of a ±A square wave: it measures 0.8 V and sits at 25 kHz. a) What is the frequency of the square wave? b) What are the amplitudes of the fundamental and the third harmonic? c) What is A?
+S La quinta armónica está en 5f₀. || The fifth harmonic is at 5f₀. :: f_0 = \frac{25}{5} = 5\u{kHz}
+S Las amplitudes caen como 1/n. || Amplitudes fall as 1/n. :: V_1 = 5 \cdot 0.8 = 4\u{V};\quad V_3 = \frac{4}{3} = 1.33\u{V}
+S La fundamental vale 4A/π. || The fundamental is 4A/π. :: A = \frac{π \cdot 4}{4} = 3.14\u{V}
+A a) 5 kHz; b) 4 V y 1.33 V; c) 3.14 V. || a) 5 kHz; b) 4 V and 1.33 V; c) 3.14 V.
+# 2 b ¿Qué filtro es? || Which filter is it?
+K 2.6
+Q A un filtro RC se le aplican siempre 2 V. A la salida se miden 0.2 V en 100 Hz, 1.41 V en 1 kHz y 1.99 V en 10 kHz. a) ¿De qué tipo es? b) ¿Cuál es su frecuencia de corte y cómo te diste cuenta? c) Si R = 1.5 kΩ, ¿cuánto vale C? d) Dibujá el circuito. || A constant 2 V is applied to an RC filter. The output measures 0.2 V at 100 Hz, 1.41 V at 1 kHz and 1.99 V at 10 kHz. a) What type is it? b) What is its cut-off frequency and how can you tell? c) If R = 1.5 kΩ, what is C? d) Draw the circuit.
+V c=1/(2*pi*1500*1000)
+S Deja pasar las frecuencias altas y frena las bajas: es un pasa altos. || It passes high frequencies and holds back low ones: it is a high-pass filter.
+S En el corte sale el 70.7 % de la entrada. || At cut-off, 70.7 % of the input comes out. :: \frac{1.41}{2} = 0.707 \Rightarrow f_c = 1\u{kHz}
+S Despejo C. || Solve for C. :: C = \frac{1}{2π \cdot 1500 \cdot 1000} = «c*1e9:0»\u{nF}
+S El capacitor va en serie y la salida se toma sobre la resistencia. || The capacitor goes in series and the output is taken across the resistor.
+A a) pasa altos; b) 1 kHz; c) «c*1e9:0» nF (comercial: 100 nF). || a) high-pass; b) 1 kHz; c) «c*1e9:0» nF (standard value: 100 nF).
+# 2 i ¿Alcanza el canal? || Is the channel wide enough?
+K 2.9
+Q Una onda cuadrada de ±5 V y 40 kHz pasa por un canal ideal que llega hasta 130 kHz. a) ¿Qué armónicas pasan y con qué amplitud? b) ¿Qué porcentaje de la potencia llega? c) ¿Hasta qué frecuencia tendría que llegar el canal para que pase al menos el 93 %? || A ±5 V, 40 kHz square wave goes through an ideal channel that reaches 130 kHz. a) Which harmonics get through and with what amplitude? b) What percentage of the power arrives? c) How far up should the channel go so that at least 93 % gets through?
+V p=8/pi**2*100
+S Solo existen las impares: 40, 120, 200 kHz… Pasan dos. || Only odd ones exist: 40, 120, 200 kHz… Two get through. :: V_1 = \frac{4 \cdot 5}{π} = «20/pi:2»\u{V};\quad V_3 = «20/pi/3:2»\u{V}
+S La potencia de cada una, respecto del total, es 8/(π²n²). || The power of each, relative to the total, is 8/(π²n²). :: «p:1» + «p/9:1» = «p*10/9:1»\%
+S Con la quinta se suma otro poco. || The fifth adds a little more. :: «p*10/9:1» + «p/25:1» = «p*(10/9+1/25):1»\%
+S La quinta está en 5 · 40 = 200 kHz. || The fifth is at 5 · 40 = 200 kHz.
+A a) «20/pi:2» V en 40 kHz y «20/pi/3:2» V en 120 kHz; b) «p*10/9:1» %; c) hasta 200 kHz. || a) «20/pi:2» V at 40 kHz and «20/pi/3:2» V at 120 kHz; b) «p*10/9:1» %; c) up to 200 kHz.
+# 2 i Sacar el siseo || Removing the hiss
+K 2.7
+V c=1/(2*pi*2200*8000); f=1/(2*pi*2200*1e-8); a=lambda x:-10*lg(1+(x/f)**2)
+Q Un audio que llega a 8 kHz tiene un siseo en 40 kHz. Hay resistencias de 2.2 kΩ. a) Calculá C para un pasa bajos con fc = 8 kHz. b) Elegí el valor comercial más cercano y recalculá fc. c) ¿Cuánto atenúa a 40 kHz? d) ¿Cuánto pierde el audio en 8 kHz? || An audio signal that reaches 8 kHz has a hiss at 40 kHz. 2.2 kΩ resistors are available. a) Calculate C for a low-pass filter with fc = 8 kHz. b) Choose the nearest standard value and recalculate fc. c) How much does it attenuate at 40 kHz? d) How much does the audio lose at 8 kHz?
+S Capacitor teórico. || Theoretical capacitor. :: C = \frac{1}{2π \cdot 2200 \cdot 8000} = «c*1e9:1»\u{nF}
+S Con 10 nF. || With 10 nF. :: f_c = \frac{1}{2π \cdot 2200 \cdot 10^{-8}} = «f/1000:2»\u{kHz}
+S Atenuación en 40 kHz. || Attenuation at 40 kHz. :: -10\log\left(1 + \left(\frac{40}{«f/1000:2»}\right)^2\right) = «a(4e4):1»\u{dB}
+S Atenuación en 8 kHz. || Attenuation at 8 kHz. :: «a(8e3):1»\u{dB}
+A a) «c*1e9:1» nF; b) 10 nF y «f/1000:2» kHz; c) «a(4e4):1» dB; d) «a(8e3):1» dB. Con 8.2 nF se cuida más el audio y se filtra un poco menos. || a) «c*1e9:1» nF; b) 10 nF and «f/1000:2» kHz; c) «a(4e4):1» dB; d) «a(8e3):1» dB. With 8.2 nF the audio is better preserved and a little less is filtered.
+# 2 i Un pasa banda telefónico || A telephone band-pass filter
+K 2.7
+V t=lambda x:-10*lg(1+(300/x)**2)-10*lg(1+(x/3400)**2)
+Q Un pasa altos RC de 300 Hz y un pasa bajos RC de 3400 Hz se conectan en cascada con un separador en el medio, para que no se carguen. a) Calculá la atenuación total en 50 Hz, 1 kHz y 10 kHz. b) ¿Cuánto cae en 300 Hz? c) ¿Qué ancho de banda tiene el conjunto, aproximadamente? || A 300 Hz RC high-pass filter and a 3400 Hz RC low-pass filter are cascaded with a buffer in between, so they do not load each other. a) Calculate the total attenuation at 50 Hz, 1 kHz and 10 kHz. b) How much does it drop at 300 Hz? c) What is the approximate overall bandwidth?
+S En dB las atenuaciones se suman. || In dB the attenuations add up. :: A = -10\log\left(1 + \left(\frac{300}{f}\right)^2\right) - 10\log\left(1 + \left(\frac{f}{3400}\right)^2\right)
+S 50 Hz: actúa el pasa altos. || 50 Hz: the high-pass acts. :: «t(50):1»\u{dB}
+S 1 kHz: los dos dejan pasar casi todo. || 1 kHz: both let almost everything through. :: «t(1000):1»\u{dB}
+S 10 kHz: actúa el pasa bajos. || 10 kHz: the low-pass acts. :: «t(10000):1»\u{dB}
+S En 300 Hz caen los 3 dB del corte. El ancho es la diferencia entre los dos cortes. || At 300 Hz it falls by the 3 dB of the cut-off. The bandwidth is the difference between the two cut-offs. :: BW \approx 3400 - 300 = 3100\u{Hz}
+A a) «t(50):1», «t(1000):1» y «t(10000):1» dB; b) unos 3 dB; c) 3100 Hz. || a) «t(50):1», «t(1000):1» and «t(10000):1» dB; b) about 3 dB; c) 3100 Hz.
+# 2 i ¿Cuántas etapas hacen falta? || How many stages are needed?
+K 2.5
+Q Se ponen en cascada etapas RC pasa bajos iguales, separadas por amplificadores de ganancia 1. a) ¿Cuánto atenúan dos etapas en fc y en 10fc? b) ¿Cuántas hacen falta para tener al menos 60 dB en 10fc? c) ¿Qué se pierde en fc con esa cantidad? || Identical RC low-pass stages are cascaded, separated by unity-gain amplifiers. a) How much do two stages attenuate at fc and at 10fc? b) How many are needed for at least 60 dB at 10fc? c) What is lost at fc with that number?
+V a=-10*lg(101)
+S Una etapa. || One stage. :: f_c: -3\u{dB};\quad 10f_c: -10\log(1 + 100) = «a:2»\u{dB}
+S Dos etapas suman. || Two stages add up. :: f_c: -6\u{dB};\quad 10f_c: «2*a:1»\u{dB}
+S Para 60 dB. || For 60 dB. :: N = \frac{60}{20.04} = 2.99 \Rightarrow 3
+S En fc las tres juntas pierden 9 dB: el filtro es más empinado, pero también recorta antes. || At fc the three together lose 9 dB: the filter is steeper, but it also starts cutting earlier. :: 3 \cdot (-3) = -9\u{dB}
+A a) −6 dB y «2*a:0» dB; b) 3 etapas; c) 9 dB. || a) −6 dB and «2*a:0» dB; b) 3 stages; c) 9 dB.
+# 2 a Dos tonos en un diodo || Two tones in a diode
+K 2.10
+Q Un elemento no lineal responde $y = x + 0.2x^2$. Entra $x = 3\cos(2πf_ct) + 1\cos(2πf_mt)$ con fc = 10 kHz y fm = 1 kHz. a) Hacé la lista de todas las frecuencias que salen y sus amplitudes. b) Un filtro deja pasar solo de 8.5 a 11.5 kHz: dibujá lo que queda. c) ¿A qué se parece esa señal? || A non-linear element responds as $y = x + 0.2x^2$. The input is $x = 3\cos(2πf_ct) + 1\cos(2πf_mt)$ with fc = 10 kHz and fm = 1 kHz. a) List every output frequency and its amplitude. b) A filter passes only 8.5 to 11.5 kHz: draw what remains. c) What does that signal look like?
+FS spec(L, [(9,.6),(10,3),(11,.6)])
+S La parte lineal deja pasar los dos tonos: 3 V en 10 kHz y 1 V en 1 kHz. || The linear part passes both tones: 3 V at 10 kHz and 1 V at 1 kHz.
+S El cuadrado de cada tono da continua y el doble de frecuencia. || The square of each tone gives DC and twice the frequency. :: 0.2 \cdot \frac{9 + 1}{2} = 1\u{V};\quad 20\u{kHz}: 0.9\u{V};\quad 2\u{kHz}: 0.1\u{V}
+S El doble producto da la suma y la diferencia. || The cross product gives the sum and the difference. :: 0.2 \cdot 2 \cdot 3 \cdot 1 = 1.2 \Rightarrow 0.6\u{V} \text{ [[en|at]] } 9 \text{ [[y|and]] } 11\u{kHz}
+S El filtro deja 9, 10 y 11 kHz: una portadora con dos rayas iguales a los costados. || The filter leaves 9, 10 and 11 kHz: a carrier with two equal lines on either side.
+A a) 1 V en continua, 1 V en 1 kHz, 0.1 V en 2 kHz, 0.6 V en 9 kHz, 3 V en 10 kHz, 0.6 V en 11 kHz y 0.9 V en 20 kHz; c) es una señal de AM, el tema del capítulo 3. || a) 1 V at DC, 1 V at 1 kHz, 0.1 V at 2 kHz, 0.6 V at 9 kHz, 3 V at 10 kHz, 0.6 V at 11 kHz and 0.9 V at 20 kHz; c) it is an AM signal, the topic of chapter 3.
+# 2 a El tren de pulsos de un control remoto || The pulse train of a remote control
+K 2.11
+Q Un control manda pulsos de 5 V que duran 1 ms y se repiten cada 4 ms. La amplitud de la raya n es $V_n = \frac{2A}{nπ}|\sin(nπτ/T)|$. a) ¿Cada cuántos hertz hay una raya? b) Calculá la continua y las cuatro primeras rayas. c) ¿Dónde está el primer cero? d) ¿Qué potencia media entrega sobre 50 Ω? || A remote sends 5 V pulses lasting 1 ms, repeated every 4 ms. The amplitude of line n is $V_n = \frac{2A}{nπ}|\sin(nπτ/T)|$. a) How many hertz apart are the lines? b) Calculate DC and the first four lines. c) Where is the first zero? d) What average power does it deliver into 50 Ω?
+V v=lambda n:10/(n*pi)*abs(sin(n*pi/4))
+S Separación entre rayas. || Line spacing. :: f_0 = \frac{1}{T} = \frac{1}{4\u{ms}} = 250\u{Hz}
+S Continua: el promedio. || DC: the average. :: V_0 = 5 \cdot \frac{1}{4} = 1.25\u{V}
+S Las rayas en 250, 500, 750 y 1000 Hz. || The lines at 250, 500, 750 and 1000 Hz. :: «v(1):2»;\quad «v(2):2»;\quad «v(3):2»;\quad 0\u{V}
+S El primer cero está en la inversa de la duración. || The first zero is at the inverse of the duration. :: \frac{1}{τ} = 1\u{kHz}
+S Hay potencia solo la cuarta parte del tiempo. || There is power only a quarter of the time. :: P = \frac{5^2}{50} \cdot \frac{1}{4} = 125\u{mW}
+A a) 250 Hz; b) 1.25 V; «v(1):2», «v(2):2», «v(3):2» y 0 V; c) 1 kHz; d) 125 mW. || a) 250 Hz; b) 1.25 V; «v(1):2», «v(2):2», «v(3):2» and 0 V; c) 1 kHz; d) 125 mW.

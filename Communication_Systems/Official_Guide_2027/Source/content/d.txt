@@ -60,7 +60,7 @@ C 4 | Comparar sistemas || Comparing systems | 25 min tabla; 40 min ejercicios; 
 E Creer que DBL-PS ocupa la mitad || Believing DSB-SC takes up half | La que ocupa la mitad es BLU. DBL-PS ahorra potencia, no espectro. || SSB is the one that takes up half. DSB-SC saves power, not spectrum.
 E Querer detectarla con un diodo || Trying to detect it with a diode | Mostrar qué envolvente saldría: el mensaje rectificado. || Show the envelope that would come out: the rectified message.
 E Confundir error de fase con error de frecuencia || Mixing up phase and frequency errors | Usar la simulación con un control por vez. || Use the simulation with one control at a time.
-V Pregunta escrita: elegir y justificar AM, DBL-PS o BLU para un caso real. Entra en el parcial de julio. || Written question: choose and justify AM, DSB-SC or SSB for a real case. It is part of the July midterm.
+V Pregunta escrita: elegir y justificar AM, DBL-PS o BLU para un caso real. Entra en el primer parcial. || Written question: choose and justify AM, DSB-SC or SSB for a real case. It is part of the first midterm.
 X 4.3
 # 5
 M Una radio AM que se pueda abrir, hoja de datos de un receptor integrado, osciloscopio. || An AM radio that can be opened, the data sheet of an integrated receiver, an oscilloscope.
@@ -76,7 +76,7 @@ C 5 | Receptor completo || Complete receiver | 45 min problema integrador; 35 mi
 E Sumar una sola FI para la imagen || Adding only one IF for the image | Dibujar fo, fosc y fimg en una recta: el oscilador queda en el medio. || Draw fo, fosc and fimg on a line: the oscillator is in the middle.
 E Decir que el filtro de FI rechaza la imagen || Saying the IF filter rejects the image | A esa altura las dos señales ya están en 455 kHz. || By then both signals are already at 455 kHz.
 E Elegir RC demasiado grande || Choosing too large an RC | Mostrar en la simulación el corte en diagonal. || Show the diagonal clipping in the simulation.
-V Ejercicio de receptor en el parcial de julio y parte del trabajo práctico 4. Modelos en FM_PM_And_Superheterodyne_Receiver. || Receiver exercise in the July midterm and part of assignment 4. Models in FM_PM_And_Superheterodyne_Receiver.
+V Ejercicio de receptor en el primer parcial y parte del trabajo práctico 4. Modelos en FM_PM_And_Superheterodyne_Receiver. || Receiver exercise in the first midterm and part of assignment 4. Models in FM_PM_And_Superheterodyne_Receiver.
 X 5.9
 # 6
 M Radio FM, tabla de Bessel impresa, generador con modulación FM, osciloscopio con FFT o receptor SDR. || FM radio, printed Bessel table, a generator with FM modulation, an oscilloscope with FFT or an SDR receiver.
@@ -94,7 +94,7 @@ C 7 | Repaso para el parcial || Midterm review | 40 min problema en grupos; 40 m
 E Decir que β mayor que 1 sobremodula || Saying β above 1 overmodulates | Eso es de AM. En FM comercial β vale 5. || That belongs to AM. In commercial FM β is 5.
 E Creer que Δf es el ancho de banda || Believing Δf is the bandwidth | Mostrar el espectro: hay rayas más allá de Δf. Usar Carson. || Show the spectrum: there are lines beyond Δf. Use Carson.
 E Sumar la potencia de la portadora más las bandas, como en AM || Adding carrier plus sideband power as in AM | En FM la potencia total es la de la portadora sin modular. || In FM the total power is that of the unmodulated carrier.
-V Trabajo práctico 4 (FM, PM y receptor) y parcial del primer cuatrimestre con los capítulos 1 a 6. || Assignment 4 (FM, PM and receiver) and the first-term midterm on chapters 1 to 6.
+V Trabajo práctico 4 (FM, PM y receptor) y parcial del primer cuatrimestre con los capítulos 1 a 6. Para practicar están el parcial 2026 de AM, FM y PM, en dos temas, y sus cinco modelos resueltos, en FM_PM_And_Superheterodyne_Receiver. || Assignment 4 (FM, PM and receiver) and the first-term midterm on chapters 1 to 6. For practice there are the 2026 AM, FM and PM midterm, in two versions, and its five solved practice models, in FM_PM_And_Superheterodyne_Receiver.
 X 6.6
 # 7
 M Por grupo: 2 m de cable, ficha para la radio, cinta, regla. Una radio FM con entrada de antena. || Per group: 2 m of wire, a plug for the radio, tape, ruler. An FM radio with an antenna input.

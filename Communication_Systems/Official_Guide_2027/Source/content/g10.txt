@@ -1,0 +1,88 @@
+# 10 b Cuatro modulaciones, la misma tasa || Four modulations, the same rate
+K 10.1
+Q Un enlace transmite 60 Mbit/s con r = 0.2. Calculá los baudios y el ancho de banda con a) QPSK, b) 16-QAM, c) 64-QAM y d) 256-QAM. e) ¿Cuánto espectro se ahorra al pasar de QPSK a 16-QAM y de 64 a 256-QAM? ¿Qué conclusión sacás? || A link transmits 60 Mbit/s with r = 0.2. Calculate the baud rate and the bandwidth with a) QPSK, b) 16-QAM, c) 64-QAM and d) 256-QAM. e) How much spectrum is saved by going from QPSK to 16-QAM and from 64 to 256-QAM? What do you conclude?
+S Bits por símbolo. || Bits per symbol. :: ℓ = 2;\quad 4;\quad 6;\quad 8
+S Baudios. || Baud rate. :: D = \frac{60}{ℓ} = 30;\quad 15;\quad 10;\quad 7.5\u{MBd}
+S Ancho de banda. || Bandwidth. :: B = 1.2D = 36;\quad 18;\quad 12;\quad 9\u{MHz}
+S Ahorros. || Savings. :: 36 - 18 = 18\u{MHz};\quad 12 - 9 = 3\u{MHz}
+S Cada paso ahorra menos espectro y exige más señal. || Each step saves less spectrum and requires more signal.
+A a) 30 MBd y 36 MHz; b) 15 y 18; c) 10 y 12; d) 7.5 MBd y 9 MHz; e) 18 contra 3 MHz. || a) 30 MBd and 36 MHz; b) 15 and 18; c) 10 and 12; d) 7.5 MBd and 9 MHz; e) 18 against 3 MHz.
+# 10 b Moverse por la 16-QAM || Moving around 16-QAM
+K 10.2
+Q En la 16-QAM de la figura los niveles son −3, −1, 1 y 3, y los dos primeros bits dan la posición horizontal. a) Separá 1 1 0 1 0 0 1 0 1 0 1 1 en símbolos y escribí I y Q de cada uno. b) El ruido corre el primer símbolo un lugar a la derecha: ¿qué bits se reciben y cuántos están mal? c) ¿Cuántos vecinos inmediatos tiene un punto del centro, uno del borde y uno de la esquina? || In the 16-QAM in the figure the levels are −3, −1, 1 and 3, and the first two bits give the horizontal position. a) Split 1 1 0 1 0 0 1 0 1 0 1 1 into symbols and write I and Q for each. b) Noise shifts the first symbol one place to the right: which bits are received and how many are wrong? c) How many nearest neighbors do a center, an edge and a corner point have?
+F one(L, '16-QAM')
+S Tres símbolos de 4 bits: 1101, 0010 y 1011. || Three 4-bit symbols: 1101, 0010 and 1011.
+S Código de cada eje: 00 = −3, 01 = −1, 11 = 1, 10 = 3. || Code on each axis: 00 = −3, 01 = −1, 11 = 1, 10 = 3. :: (1, -1);\quad (-3, 3);\quad (3, 1)
+S Un lugar a la derecha I pasa de 1 a 3: de 11 a 10. || One place to the right, I goes from 1 to 3: from 11 to 10. :: 1101 \to 1001 \Rightarrow 1 \text{ [[bit mal|wrong bit]]}
+S Los del centro tienen 4 vecinos; los del borde, 3; las esquinas, 2. || Center points have 4 neighbors; edge points, 3; corners, 2.
+A a) (1, −1), (−3, 3) y (3, 1); b) 1001, uno solo; c) 4, 3 y 2. || a) (1, −1), (−3, 3) and (3, 1); b) 1001, only one; c) 4, 3 and 2.
+# 10 b Mandar una foto || Sending a photo
+K 10.5
+Q Se manda una foto de 3 MB por un enlace de 5 MBd. a) ¿Cuánto tarda con QPSK, 16-QAM y 256-QAM? b) Se agrega un código corrector 3/4: recalculá. c) Con 256-QAM hay mucho ruido y uno de cada cuatro paquetes se repite: ¿cuánto tarda, con el código? d) ¿Sigue siendo más rápida que 16-QAM con código y sin repeticiones? || A 3 MB photo is sent over a 5 MBd link. a) How long does it take with QPSK, 16-QAM and 256-QAM? b) A rate 3/4 error-correcting code is added: recalculate. c) With 256-QAM there is a lot of noise and one in four packets is sent again: how long does it take, with the code? d) Is it still faster than 16-QAM with the code and no repeats?
+S Bits de la foto. || Bits in the photo. :: 3 \cdot 8 = 24\u{Mbit}
+S Tasas y tiempos. || Rates and times. :: 10;\; 20;\; 40\u{Mbit/s} \Rightarrow 2.4;\; 1.2;\; 0.6\u{s}
+S Con el código la tasa útil es 3/4. || With the code the useful rate is 3/4. :: 3.2;\; 1.6;\; 0.8\u{s}
+S Un 25 % de envíos extra. || 25 % extra transmissions. :: 0.8 \cdot 1.25 = 1\u{s}
+A a) 2.4, 1.2 y 0.6 s; b) 3.2, 1.6 y 0.8 s; c) 1 s; d) sí, 1 s contra 1.6 s. || a) 2.4, 1.2 and 0.6 s; b) 3.2, 1.6 and 0.8 s; c) 1 s; d) yes, 1 s against 1.6 s.
+# 10 b Shannon al revés || Shannon in reverse
+K 10.4
+Q Hay que transmitir 100 Mbit/s. a) ¿Qué S/N mínima exige Shannon con 10, 20 y 40 MHz de ancho de banda? Expresala en veces y en dB. b) ¿Cuántos dB se ahorran al duplicar el ancho de banda en cada paso? c) Si solo hay 5 MHz y S/N = 30 dB, ¿es posible? || 100 Mbit/s must be transmitted. a) What minimum S/N does Shannon require with 10, 20 and 40 MHz of bandwidth? Express it as a ratio and in dB. b) How many dB are saved by doubling the bandwidth in each step? c) If there are only 5 MHz and S/N = 30 dB, is it possible?
+S Despejo S/N. || Solve for S/N. :: \frac{S}{N} = 2^{C/B} - 1
+S Los tres casos. || The three cases. :: 2^{10} - 1 = 1023;\quad 2^5 - 1 = 31;\quad 2^{2.5} - 1 = «2**2.5-1:2»
+S En dB. || In dB. :: «dB(1023):1»;\quad «dB(31):1»;\quad «dB(2**2.5-1):1»\u{dB}
+S Con 5 MHz y 30 dB. || With 5 MHz and 30 dB. :: C = 5\log_2(1001) = «5*log2(1001):1»\u{Mbit/s} < 100
+A a) 1023, 31 y «2**2.5-1:2» veces, o sea «dB(1023):1», «dB(31):1» y «dB(2**2.5-1):1» dB; b) «dB(1023/31):1» y «dB(31/(2**2.5-1)):1» dB; c) no, el límite es «5*log2(1001):0» Mbit/s. || a) 1023, 31 and «2**2.5-1:2» as ratios, that is, «dB(1023):1», «dB(31):1» and «dB(2**2.5-1):1» dB; b) «dB(1023/31):1» and «dB(31/(2**2.5-1)):1» dB; c) no, the limit is «5*log2(1001):0» Mbit/s.
+# 10 i Un router más nuevo || A newer router
+K 10.5
+V r=52*6*5/6/4
+Q Wi-Fi 802{.}11n usa 52 subportadoras de datos y símbolos de 4 µs. a) Calculá la tasa con 64-QAM y código 5/6. b) ¿Cuánto da si el intervalo de guarda se acorta y el símbolo dura 3.6 µs? c) ¿Y con dos antenas que mandan datos distintos a la vez? d) La aplicación mide 90 Mbit/s: ¿qué porcentaje es y adónde va el resto? || Wi-Fi 802{.}11n uses 52 data subcarriers and 4 µs symbols. a) Calculate the rate with 64-QAM and code 5/6. b) What is it if the guard interval is shortened and the symbol lasts 3.6 µs? c) And with two antennas sending different data at once? d) The app measures 90 Mbit/s: what percentage is that and where does the rest go?
+S Bits útiles por símbolo OFDM. || Useful bits per OFDM symbol. :: 52 \cdot 6 \cdot \frac{5}{6} = 260
+S Tasa. || Rate. :: \frac{260}{4\u{µs}} = 65\u{Mbit/s};\quad \frac{260}{3.6\u{µs}} = «260/3.6:1»\u{Mbit/s}
+S Dos flujos. || Two streams. :: 2 \cdot «260/3.6:1» = «520/3.6:1»\u{Mbit/s}
+S Porcentaje. || Percentage. :: \frac{90}{«520/3.6:1»} = «9000*3.6/520:0»\%
+S El resto se va en encabezados, confirmaciones, esperas para no chocar con otros equipos y repeticiones. || The rest goes into headers, acknowledgments, waiting to avoid collisions with other devices, and repeats.
+A a) 65; b) «260/3.6:1»; c) «520/3.6:1» Mbit/s; d) «9000*3.6/520:0» %. || a) 65; b) «260/3.6:1»; c) «520/3.6:1» Mbit/s; d) «9000*3.6/520:0» %.
+# 10 i Internet para una escuela rural || Internet for a rural school
+K 10.6
+Q Un radioenlace debe dar 34 Mbit/s en un canal de 7 MHz con r = 0.15. a) ¿Cuántos bits por símbolo hacen falta? b) ¿Qué QAM elegís y qué ancho de banda usa? c) ¿Qué S/N mínima exige Shannon en 7 MHz? d) Si la QAM elegida necesita 26 dB y llegan 32 dB, ¿qué margen hay para la lluvia? || A radio link must provide 34 Mbit/s in a 7 MHz channel with r = 0.15. a) How many bits per symbol are needed? b) Which QAM do you choose and what bandwidth does it use? c) What minimum S/N does Shannon require in 7 MHz? d) If the chosen QAM needs 26 dB and 32 dB arrive, what margin is there for rain?
+S Símbolos que entran en el canal. || Symbols that fit in the channel. :: D = \frac{7}{1.15} = «7/1.15:2»\u{MBd}
+S Bits por símbolo. || Bits per symbol. :: ℓ \ge \frac{34}{«7/1.15:2»} = «34*1.15/7:2» \Rightarrow 6
+S Con 64-QAM. || With 64-QAM. :: B = \frac{34}{6} \cdot 1.15 = «34*1.15/6:2»\u{MHz}
+S Shannon. || Shannon. :: 2^{34/7} - 1 = «2**(34/7)-1:1» \Rightarrow «dB(2**(34/7)-1):1»\u{dB}
+S Margen. || Margin. :: 32 - 26 = 6\u{dB}
+A a) 6; b) 64-QAM y «34*1.15/6:2» MHz; c) «dB(2**(34/7)-1):1» dB; d) 6 dB. || a) 6; b) 64-QAM and «34*1.15/6:2» MHz; c) «dB(2**(34/7)-1):1» dB; d) 6 dB.
+# 10 i Una constelación girada || A rotated constellation
+K 10.3
+Q Por un error de fase, toda la constelación aparece girada 20°. a) ¿Cuántos grados se puede desviar un punto en QPSK, 8-PSK y 16-PSK antes de confundirse con el vecino? b) ¿Cuáles siguen funcionando? c) Si además el ruido mueve los puntos ±10°, ¿cuáles quedan? d) ¿Qué bloque del receptor hay que revisar? || Because of a phase error, the whole constellation appears rotated by 20°. a) By how many degrees can a point drift in QPSK, 8-PSK and 16-PSK before being confused with its neighbor? b) Which ones still work? c) If noise also moves the points by ±10°, which ones are left? d) Which receiver block should be checked?
+S El límite es la mitad de la separación entre puntos. || The limit is half the spacing between points. :: \frac{360°}{2M} = 45°;\quad 22.5°;\quad 11.25°
+S Con 20°: QPSK y 8-PSK todavía deciden bien; 16-PSK no. || With 20°: QPSK and 8-PSK still decide correctly; 16-PSK does not.
+S Con ruido el peor caso es 30°. || With noise the worst case is 30°. :: 20° + 10° = 30° > 22.5°
+S Solo queda QPSK. Hay que revisar la recuperación de portadora, que es la que fija la fase. || Only QPSK is left. The carrier recovery must be checked, since it sets the phase.
+A a) 45°, 22.5° y 11.25°; b) QPSK y 8-PSK; c) solo QPSK; d) la recuperación de portadora. || a) 45°, 22.5° and 11.25°; b) QPSK and 8-PSK; c) only QPSK; d) carrier recovery.
+# 10 i Satélite contra cable || Satellite against cable
+K 10.8
+V d=36/1.35; a=d*2*.75; e=6/1.12; b=e*8*.9
+Q Un canal de satélite tiene 36 MHz y usa QPSK con código 3/4 y r = 0.35. Un canal de cable tiene 6 MHz y usa 256-QAM con código 0.9 y r = 0.12. a) Calculá la tasa útil de cada uno. b) Calculá la eficiencia en bit/s por hertz. c) ¿Por qué el satélite no usa 256-QAM y el cable no usa QPSK? d) ¿Cuántos canales HD de 8 Mbit/s entran en cada uno? || A satellite channel has 36 MHz and uses QPSK with code 3/4 and r = 0.35. A cable channel has 6 MHz and uses 256-QAM with code 0.9 and r = 0.12. a) Calculate the useful rate of each. b) Calculate the efficiency in bit/s per hertz. c) Why does the satellite not use 256-QAM and the cable not use QPSK? d) How many 8 Mbit/s HD channels fit in each?
+S Satélite. || Satellite. :: \frac{36}{1.35} = «d:2»\u{MBd};\quad «d:2» \cdot 2 \cdot 0.75 = «a:1»\u{Mbit/s}
+S Cable. || Cable. :: \frac{6}{1.12} = «e:2»\u{MBd};\quad «e:2» \cdot 8 \cdot 0.9 = «b:1»\u{Mbit/s}
+S Eficiencias. || Efficiencies. :: \frac{«a:1»}{36} = «a/36:2»;\quad \frac{«b:1»}{6} = «b/6:2»
+S Al satélite le sobra espectro y le falta señal: está a 36 000 km y su amplificador trabaja cerca del máximo. En el cable la señal es fuerte y limpia, y lo escaso son los hertz. || The satellite has plenty of spectrum and little signal: it is 36 000 km away and its amplifier works near its maximum. On cable the signal is strong and clean, and hertz are what is scarce.
+S Canales. || Channels. :: \frac{«a:1»}{8} = 5;\quad \frac{«b:1»}{8} = «b/8:1» \Rightarrow 4
+A a) «a:0» y «b:1» Mbit/s; b) «a/36:2» y «b/6:2»; d) 5 y 4. || a) «a:0» and «b:1» Mbit/s; b) «a/36:2» and «b/6:2»; d) 5 and 4.
+# 10 a Ecos entre edificios || Echoes between buildings
+K 10.10
+Q OFDM tolera ecos que lleguen dentro del intervalo de guarda. a) ¿Qué diferencia de camino admite Wi-Fi, con 0.8 µs? b) ¿Y 4G, con 4.7 µs? c) La TV digital usa símbolos útiles de 1.008 ms y guarda 1/16: calculá la guarda y la diferencia de camino. d) ¿Cuánto vale la separación entre subportadoras de la TV (1/Tútil)? e) ¿Qué pasaría si se usara Wi-Fi para cubrir una ciudad? || OFDM tolerates echoes that arrive within the guard interval. a) What path difference does Wi-Fi allow, with 0.8 µs? b) And 4G, with 4.7 µs? c) Digital TV uses 1.008 ms useful symbols and a 1/16 guard: calculate the guard time and the path difference. d) What is the TV subcarrier spacing (1/Tuseful)? e) What would happen if Wi-Fi were used to cover a city?
+S La luz recorre 300 m por microsegundo. || Light travels 300 m per microsecond. :: 0.8 \cdot 300 = 240\u{m};\quad 4.7 \cdot 300 = 1410\u{m}
+S Guarda de la TV. || TV guard time. :: \frac{1008}{16} = 63\u{µs} \Rightarrow 63 \cdot 0.3 = 18.9\u{km}
+S Separación. || Spacing. :: \frac{1}{1.008\u{ms}} = «1/1.008e-3:0»\u{Hz}
+S Los ecos de cientos de metros superarían la guarda: un símbolo se metería en el siguiente y habría errores aunque la señal fuera fuerte. || Echoes of hundreds of meters would exceed the guard: one symbol would run into the next and there would be errors even with a strong signal.
+A a) 240 m; b) 1.41 km; c) 63 µs y 18.9 km; d) «1/1.008e-3:0» Hz; e) los símbolos se mezclarían. || a) 240 m; b) 1.41 km; c) 63 µs and 18.9 km; d) «1/1.008e-3:0» Hz; e) the symbols would mix.
+# 10 a Bluetooth y Wi-Fi en el mismo escritorio || Bluetooth and Wi-Fi on the same desk
+K 10.9
+Q Bluetooth salta entre 79 canales de 1 MHz, 1600 veces por segundo. Una red Wi-Fi ocupa 20 de esos canales. a) ¿Cuánto dura cada salto? b) ¿Qué porcentaje de los saltos cae sobre el Wi-Fi? c) Bluetooth aprende a evitarlo: ¿cuántos canales le quedan? d) El Wi-Fi antiguo usaba DSSS con 11 chips por bit: calculá la ganancia de procesamiento. e) Explicá con tus palabras la diferencia entre saltar y ensanchar. || Bluetooth hops among 79 channels of 1 MHz, 1600 times per second. A Wi-Fi network takes up 20 of those channels. a) How long does each hop last? b) What percentage of the hops land on the Wi-Fi? c) Bluetooth learns to avoid it: how many channels are left? d) Early Wi-Fi used DSSS with 11 chips per bit: calculate the processing gain. e) Explain in your own words the difference between hopping and spreading.
+S Duración. || Duration. :: \frac{1}{1600} = 625\u{µs}
+S Choques. || Collisions. :: \frac{20}{79} = «2000/79:1»\%
+S Canales libres. || Free channels. :: 79 - 20 = 59
+S Ganancia de procesamiento. || Processing gain. :: 10\log 11 = «dB(11):1»\u{dB}
+S Saltar es usar un canal angosto por vez y cambiarlo rápido: el choque dura un instante. Ensanchar es ocupar todo el ancho siempre, con poca potencia en cada hertz. || Hopping means using one narrow channel at a time and changing it quickly: a collision lasts an instant. Spreading means using the whole width all the time, with little power in each hertz.
+A a) 625 µs; b) «2000/79:1» %; c) 59; d) «dB(11):1» dB. || a) 625 µs; b) «2000/79:1» %; c) 59; d) «dB(11):1» dB.

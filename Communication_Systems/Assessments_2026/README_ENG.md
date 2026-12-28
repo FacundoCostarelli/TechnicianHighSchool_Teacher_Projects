@@ -25,6 +25,7 @@
 | Midterm, July 14 | AM envelope, radio link and filters | [Version 1](../AM_Modulation_Theory/ENG_Midterm_1st_Term_2026_Version_1.pdf), [Version 2](../AM_Modulation_Theory/ENG_Midterm_1st_Term_2026_Version_2.pdf) | [version 1](../AM_Modulation_Theory/ENG_Midterm_1st_Term_2026_Version_1_Solution.pdf), [version 2](../AM_Modulation_Theory/ENG_Midterm_1st_Term_2026_Version_2_Solution.pdf) |
 | Assignment 3, lab | Low-level AM modulator | [Assignment](../AM_Modulator_Lab/ENG_TP3_2026_Low_Level_AM_Modulator.pdf) | [Results of the groups](../Lab_Results_2025_2026/README_ENG.md) |
 | Assignment 4, October | FM, PM and superheterodyne receiver | [Version A](../FM_PM_And_Superheterodyne_Receiver/ENG_TP4_2026_Version_A.pdf), [Version B](../FM_PM_And_Superheterodyne_Receiver/ENG_TP4_2026_Version_B.pdf) | [version A](../FM_PM_And_Superheterodyne_Receiver/ENG_TP4_2026_Version_A_Solution.pdf), [version B](../FM_PM_And_Superheterodyne_Receiver/ENG_TP4_2026_Version_B_Solution.pdf) |
+| Second midterm, November | AM transmitter and receiver, Armstrong FM, varactor and PM | [Version A](../FM_PM_And_Superheterodyne_Receiver/Exams/ENG_Midterm_2nd_Term_2026_Version_A.pdf), [Version B](../FM_PM_And_Superheterodyne_Receiver/Exams/ENG_Midterm_2nd_Term_2026_Version_B.pdf). Solved practice exams: [1](../FM_PM_And_Superheterodyne_Receiver/Practice_Models/ENG_Midterm_2nd_Term_2026_Practice_Model_1.pdf), [2](../FM_PM_And_Superheterodyne_Receiver/Practice_Models/ENG_Midterm_2nd_Term_2026_Practice_Model_2.pdf), [3](../FM_PM_And_Superheterodyne_Receiver/Practice_Models/ENG_Midterm_2nd_Term_2026_Practice_Model_3.pdf), [4](../FM_PM_And_Superheterodyne_Receiver/Practice_Models/ENG_Midterm_2nd_Term_2026_Practice_Model_4.pdf), [5](../FM_PM_And_Superheterodyne_Receiver/Practice_Models/ENG_Midterm_2nd_Term_2026_Practice_Model_5.pdf) | [version A](../FM_PM_And_Superheterodyne_Receiver/Exams/ENG_Midterm_2nd_Term_2026_Version_A_Solution.pdf), [version B](../FM_PM_And_Superheterodyne_Receiver/Exams/ENG_Midterm_2nd_Term_2026_Version_B_Solution.pdf) |
 
 Each PDF has a Word version next to it, except the exams of assignment 4.
 
@@ -48,7 +49,7 @@ cd "TechnicianHighSchool_Teacher_Projects/Communication_Systems/Assessments_2026
 ---
 
 ## Common Issues
-1. **The second midterm and the makeup exams of 2026 are not here:** no files of those exams were available.
+1. **The makeup exams of 2026 are not here:** no files of those exams were available.
 2. **No results are published:** the repository contains no student names or grades.
 3. **Each document has two versions:** files that start with `ENG_` are in English and files that start with `ESP_` are in Spanish. The Spanish version is the original; if something is not clear in the translation, check it there.
 

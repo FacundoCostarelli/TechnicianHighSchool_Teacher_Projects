@@ -1,6 +1,6 @@
 # FM, PM y receptor superheterodino
 
-**Descripción Breve:** Unidad completa de 2026 sobre modulación angular: hoja de fórmulas, gráficos, guías de ejercicios con resolución paso a paso, cinco modelos de práctica y el trabajo final, que incluye además el receptor superheterodino de AM. También están los exámenes del segundo cuatrimestre de 2022 a 2024.
+**Descripción Breve:** Unidad completa de 2026 sobre modulación angular: hoja de fórmulas, gráficos, guías de ejercicios con resolución paso a paso, cinco modelos de práctica y el trabajo final, que incluye además el receptor superheterodino de AM. También están los exámenes del segundo cuatrimestre de 2022 a 2024 y el parcial de 2026, con resolución y cinco modelos de práctica.
 
 ![Señal de FM en el tiempo](Images/ESP_FM_Time_Domain.png)
 
@@ -39,7 +39,7 @@
 | [FM_PM_Exercise_Guide](Exercise_Guides/ESP_FM_PM_Exercise_Guide.pdf) | 12 ejercicios y cuestionario, con [versión resuelta](Exercise_Guides/ESP_FM_PM_Exercise_Guide_Solved.pdf) |
 | [Guía 1](Exercise_Guides/ESP_FM_PM_Guide_1_Solved.pdf) | 18 ejercicios resueltos: desviación, índice y FM comparada con PM |
 | [Guía 2](Exercise_Guides/ESP_FM_PM_Guide_2_Solved.pdf) | 26 ejercicios resueltos: espectro, generación y recepción |
-| [Practice_Models](Practice_Models) | Cinco modelos para preparar el trabajo |
+| [Practice_Models](Practice_Models) | Cinco modelos para preparar el trabajo y cinco modelos resueltos del segundo parcial 2026 |
 | [Guía del 2.º cuatrimestre de 2025](Exercise_Guides/ESP_Exercise_Guide_2nd_Term_2025.pdf) | 16 ejercicios de FM y PM |
 | [Tema A](ESP_TP4_2026_Version_A.pdf) y [tema B](ESP_TP4_2026_Version_B.pdf) | Trabajo práctico 4, octubre de 2026, con resolución del [tema A](ESP_TP4_2026_Version_A_Solution.pdf) y del [tema B](ESP_TP4_2026_Version_B_Solution.pdf) |
 | [Modulador de FM con varactor](Exercise_Guides/ESP_Varactor_FM_Modulator_Solved.pdf) | Ejercicio resuelto: tensión de polarización, ajuste fino y desviación de frecuencia |

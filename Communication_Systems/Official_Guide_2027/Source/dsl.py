@@ -36,7 +36,7 @@ def fill(s, ns):
         a = re.fullmatch(r'(.*?)(?::(\d|e|s\d))?', m[1], re.S)
         return num(eval(a[1], ns), a[2])
     return re.sub(r'«(.*?)»', f, s)
-def exercises(path):
+def exercises(path, pre=""):
     """# chapter level Title | K source | V code | Q statement | F figure | A answer | S caption :: math"""
     out = []; ns = {}
     for raw in open(path, encoding='utf8'):
@@ -56,7 +56,7 @@ def exercises(path):
             c, _, m = b.partition(' :: '); e['s'].append((c, m or None))
         else: raise ValueError(f'{path}: {l[:80]}')
     n = {}
-    for e in out: n[e['ch']] = n.get(e['ch'], 0) + 1; e['n'] = f"{e['ch']}.{n[e['ch']]}"
+    for e in out: n[e['ch']] = n.get(e['ch'], 0) + 1; e['n'] = f"{pre}{e['ch']}.{n[e['ch']]}"
     return out
 def blocks(path):
     """Generic block reader for theory, class plans and slides: list of (key, text)."""

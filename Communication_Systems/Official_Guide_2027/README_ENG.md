@@ -1,6 +1,6 @@
 # Communication Systems Official Guide 2027
 
-**Brief Description:** Complete course for 2027 in ten chapters: interactive theory guide with animations, exercise guide with numerical answers, solved exercise guide, and slides and summaries for teachers. **Level: technical secondary school.** The content is university level, explained and adapted for secondary school.
+**Brief Description:** Complete course for 2027 in ten chapters: interactive theory guide with animations, exercise guide with numerical answers, solved exercise guide, group exercise guide, and slides and summaries for teachers. **Level: technical secondary school.** The content is university level, explained and adapted for secondary school.
 
 ![Animation of an AM signal: the envelope follows the message](Images/ENG_AM.gif)
 
@@ -28,6 +28,7 @@
 | Theory guide | The same theory, to read or print | [PDF](Theory_Guide/ENG_Theory_Guide.pdf) |
 | Exercise guide | 105 exercises by chapter and difficulty, with numerical answers | [PDF](Exercise_Guide/ENG_Exercise_Guide.pdf), [Word](Exercise_Guide/ENG_Exercise_Guide.docx) |
 | Solved exercise guide | The same 105 exercises, step by step | [PDF](Solved_Exercise_Guide/ENG_Solved_Exercise_Guide.pdf), [Word](Solved_Exercise_Guide/ENG_Solved_Exercise_Guide.docx) |
+| Group exercise guide | 95 more exercises for groups of 4 or 5, two per student, with an assignment sheet and a rubric | [PDF](Group_Exercise_Guide/ENG_Group_Exercise_Guide.pdf), [Word](Group_Exercise_Guide/ENG_Group_Exercise_Guide.docx) |
 
 ![Sampling animation](Images/ENG_Sampling.gif)
 
@@ -39,10 +40,10 @@
 | :--- | :--- | :--- | :--- | :--- |
 | 1. Communication systems, decibels and noise | 4 | March | [PowerPoint](Teacher_Material/Chapter_01_Systems_Decibels_And_Noise/ENG_Chapter_01_Slides.pptx) | [PDF](Teacher_Material/Chapter_01_Systems_Decibels_And_Noise/ENG_Chapter_01_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_01_Systems_Decibels_And_Noise/ENG_Chapter_01_Teacher_Summary.docx) |
 | 2. Signals, spectrum and filters | 5 | March and April | [PowerPoint](Teacher_Material/Chapter_02_Signals_Spectrum_And_Filters/ENG_Chapter_02_Slides.pptx) | [PDF](Teacher_Material/Chapter_02_Signals_Spectrum_And_Filters/ENG_Chapter_02_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_02_Signals_Spectrum_And_Filters/ENG_Chapter_02_Teacher_Summary.docx) |
-| 3. Amplitude modulation (AM) | 7 | April and May | [PowerPoint](Teacher_Material/Chapter_03_AM/ENG_Chapter_03_Slides.pptx) | [PDF](Teacher_Material/Chapter_03_AM/ENG_Chapter_03_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_03_AM/ENG_Chapter_03_Teacher_Summary.docx) |
+| 3. Amplitude modulation (AM) | 7 | April | [PowerPoint](Teacher_Material/Chapter_03_AM/ENG_Chapter_03_Slides.pptx) | [PDF](Teacher_Material/Chapter_03_AM/ENG_Chapter_03_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_03_AM/ENG_Chapter_03_Teacher_Summary.docx) |
 | 4. Double sideband suppressed carrier and single sideband | 4 | May | [PowerPoint](Teacher_Material/Chapter_04_DSB_SC_And_SSB/ENG_Chapter_04_Slides.pptx) | [PDF](Teacher_Material/Chapter_04_DSB_SC_And_SSB/ENG_Chapter_04_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_04_DSB_SC_And_SSB/ENG_Chapter_04_Teacher_Summary.docx) |
 | 5. AM transmitters and receivers | 5 | May and June | [PowerPoint](Teacher_Material/Chapter_05_AM_Transmitters_And_Receivers/ENG_Chapter_05_Slides.pptx) | [PDF](Teacher_Material/Chapter_05_AM_Transmitters_And_Receivers/ENG_Chapter_05_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_05_AM_Transmitters_And_Receivers/ENG_Chapter_05_Teacher_Summary.docx) |
-| 6. Frequency and phase modulation (FM and PM) | 7 | June and July | [PowerPoint](Teacher_Material/Chapter_06_FM_And_PM/ENG_Chapter_06_Slides.pptx) | [PDF](Teacher_Material/Chapter_06_FM_And_PM/ENG_Chapter_06_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_06_FM_And_PM/ENG_Chapter_06_Teacher_Summary.docx) |
+| 6. Frequency and phase modulation (FM and PM) | 7 | June | [PowerPoint](Teacher_Material/Chapter_06_FM_And_PM/ENG_Chapter_06_Slides.pptx) | [PDF](Teacher_Material/Chapter_06_FM_And_PM/ENG_Chapter_06_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_06_FM_And_PM/ENG_Chapter_06_Teacher_Summary.docx) |
 | 7. Antennas (not assessed) | 2 | August | [PowerPoint](Teacher_Material/Chapter_07_Antennas/ENG_Chapter_07_Slides.pptx) | [PDF](Teacher_Material/Chapter_07_Antennas/ENG_Chapter_07_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_07_Antennas/ENG_Chapter_07_Teacher_Summary.docx) |
 | 8. Sampling, PCM and TDM | 7 | August | [PowerPoint](Teacher_Material/Chapter_08_Sampling_PCM_And_TDM/ENG_Chapter_08_Slides.pptx) | [PDF](Teacher_Material/Chapter_08_Sampling_PCM_And_TDM/ENG_Chapter_08_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_08_Sampling_PCM_And_TDM/ENG_Chapter_08_Teacher_Summary.docx) |
 | 9. Binary digital modulation | 9 | September and October | [PowerPoint](Teacher_Material/Chapter_09_Binary_Digital_Modulation/ENG_Chapter_09_Slides.pptx) | [PDF](Teacher_Material/Chapter_09_Binary_Digital_Modulation/ENG_Chapter_09_Teacher_Summary.pdf), [Word](Teacher_Material/Chapter_09_Binary_Digital_Modulation/ENG_Chapter_09_Teacher_Summary.docx) |
@@ -51,7 +52,8 @@
 - The first term covers analog modulation (chapters 1 to 6) and the second covers antennas and digital modulation (chapters 7 to 10).
 - The slides have speaker notes, animations and exercises solved step by step with each click.
 - Each summary has a class-by-class plan with times, common mistakes, an example for the board and ideas for assessment.
-- The dates are in the [class schedule](Teacher_Material/ENG_Class_Schedule_2027.pdf) ([Word](Teacher_Material/ENG_Class_Schedule_2027.docx)). It is a proposal, to be adjusted to the official school calendar.
+- The dates are in the [class schedule](Teacher_Material/ENG_Class_Schedule_2027.pdf) ([Word](Teacher_Material/ENG_Class_Schedule_2027.docx)), planned for Tuesdays 19:00 to 22:00 and Fridays 19:45 to 22:00. It is a proposal, to be adjusted to the official school calendar.
+- The group exercise guide has its own [solutions for teachers](Teacher_Material/ENG_Group_Exercise_Guide_Solutions.pdf) ([Word](Teacher_Material/ENG_Group_Exercise_Guide_Solutions.docx)), with advice for the oral defense.
 
 ![FM animation](Images/ENG_FM.gif)
 

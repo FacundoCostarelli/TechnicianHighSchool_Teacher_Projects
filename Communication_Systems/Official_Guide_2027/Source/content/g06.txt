@@ -1,0 +1,94 @@
+# 6 b Leer otra señal FM || Reading another FM signal
+K 6.1
+Q $s(t) = 12\cos(2π \cdot 88.3 \cdot 10^6t + 6\sin 2π \cdot 10^4t)$ volts sobre 50 Ω. a) Calculá fc, fm, β y Δf. b) Calculá el ancho de banda y la potencia. c) ¿Entre qué valores se mueve la frecuencia instantánea? d) ¿Cambia la potencia si se corta el audio? || $s(t) = 12\cos(2π \cdot 88.3 \cdot 10^6t + 6\sin 2π \cdot 10^4t)$ volts across 50 Ω. a) Calculate fc, fm, β and Δf. b) Calculate the bandwidth and the power. c) Between which values does the instantaneous frequency move? d) Does the power change if the audio is cut?
+S Comparo con la fórmula general. || Compare with the general formula. :: f_c = 88.3\u{MHz};\quad f_m = 10\u{kHz};\quad β = 6
+S Desviación. || Deviation. :: Δf = βf_m = 60\u{kHz}
+S Carson y potencia. || Carson and power. :: B_T = 2(60 + 10) = 140\u{kHz};\quad P = \frac{12^2}{100} = 1.44\u{W}
+S Frecuencia instantánea. || Instantaneous frequency. :: 88.24 \text{ [[a|to]] } 88.36\u{MHz}
+S La amplitud no cambia, así que la potencia tampoco. || The amplitude does not change, so neither does the power.
+A a) 88.3 MHz, 10 kHz, 6 y 60 kHz; b) 140 kHz y 1.44 W; c) 88.24 a 88.36 MHz; d) no. || a) 88.3 MHz, 10 kHz, 6 and 60 kHz; b) 140 kHz and 1.44 W; c) 88.24 to 88.36 MHz; d) no.
+# 6 b Del ancho de banda al modulador || From the bandwidth to the modulator
+K 6.2
+Q Una FM modulada con un tono de 10 kHz y 1.5 V ocupa 80 kHz según Carson. a) Calculá Δf y β. b) ¿Cuánto vale kf? c) ¿Qué tensión haría falta para ocupar 120 kHz? || An FM signal modulated by a 10 kHz, 1.5 V tone takes up 80 kHz according to Carson. a) Calculate Δf and β. b) What is kf? c) What voltage would be needed to take up 120 kHz?
+S Despejo Δf de Carson. || Solve Carson for Δf. :: Δf = \frac{80}{2} - 10 = 30\u{kHz};\quad β = 3
+S Constante del modulador. || Modulator constant. :: k_f = \frac{30}{1.5} = 20\u{kHz/V}
+S Para 120 kHz. || For 120 kHz. :: Δf = 60 - 10 = 50\u{kHz} \Rightarrow \frac{50}{20} = 2.5\u{V}
+A a) 30 kHz y 3; b) 20 kHz/V; c) 2.5 V. || a) 30 kHz and 3; b) 20 kHz/V; c) 2.5 V.
+# 6 b PM disfrazada de FM || PM disguised as FM
+K 6.3
+Q Un modulador PM tiene kp = 1.5 rad/V y recibe un tono de 2 V y 3 kHz. a) Calculá β, Δf y BT. b) ¿Qué kf tendría un modulador FM que da los mismos valores? c) El tono pasa a 6 kHz: recalculá en los dos moduladores. d) ¿Con qué experimento distinguirías uno del otro? || A PM modulator has kp = 1.5 rad/V and receives a 2 V, 3 kHz tone. a) Calculate β, Δf and BT. b) What kf would an FM modulator need to give the same values? c) The tone changes to 6 kHz: recalculate for both modulators. d) What experiment would tell one from the other?
+S En PM el índice sale de la amplitud. || In PM the index comes from the amplitude. :: β = 1.5 \cdot 2 = 3;\quad Δf = 3 \cdot 3 = 9\u{kHz};\quad B_T = 24\u{kHz}
+S El FM equivalente. || The equivalent FM. :: k_f = \frac{9}{2} = 4.5\u{kHz/V}
+S Con 6 kHz en PM queda fijo β. || At 6 kHz, PM keeps β fixed. :: β = 3;\quad Δf = 18\u{kHz};\quad B_T = 48\u{kHz}
+S Con 6 kHz en FM queda fijo Δf. || At 6 kHz, FM keeps Δf fixed. :: Δf = 9\u{kHz};\quad β = 1.5;\quad B_T = 30\u{kHz}
+S Alcanza con cambiar la frecuencia del tono sin tocar su amplitud y mirar cuál de los dos valores se mantiene. || It is enough to change the tone frequency without touching its amplitude and see which of the two values stays the same.
+A a) 3, 9 kHz y 24 kHz; b) 4.5 kHz/V; c) PM: 3, 18 y 48 kHz; FM: 1.5, 9 y 30 kHz. || a) 3, 9 kHz and 24 kHz; b) 4.5 kHz/V; c) PM: 3, 18 and 48 kHz; FM: 1.5, 9 and 30 kHz.
+# 6 b Un mensaje triangular || A triangular message
+K 6.5
+Q Un mensaje triangular va de −2 V a +2 V con período de 1 ms, y modula en FM una portadora de 100.3 MHz con kf = 25 kHz/V. a) Dibujá el mensaje y, debajo, la frecuencia instantánea en función del tiempo. b) ¿Cuánto valen la máxima, la mínima y Δf? c) ¿Qué frecuencia sale cuando el mensaje vale −1 V? d) Si se sumara 1 V de continua al mensaje, ¿qué cambiaría? || A triangular message goes from −2 V to +2 V with a 1 ms period, and frequency-modulates a 100.3 MHz carrier with kf = 25 kHz/V. a) Draw the message and, below it, the instantaneous frequency against time. b) What are the maximum, the minimum and Δf? c) What frequency comes out when the message is −1 V? d) If 1 V DC were added to the message, what would change?
+S La frecuencia copia la forma del mensaje: también es triangular. || The frequency copies the shape of the message: it is triangular too. :: f(t) = f_c + k_fm(t)
+S Extremos. || Limits. :: 100.3 \pm 0.05 \Rightarrow 100.35 \text{ [[y|and]] } 100.25\u{MHz};\quad Δf = 50\u{kHz}
+S Con −1 V. || With −1 V. :: 100.3 - 0.025 = 100.275\u{MHz}
+S La continua corre todo el dibujo 25 kHz hacia arriba: la emisora queda desintonizada, con la misma desviación. || The DC shifts the whole drawing up by 25 kHz: the station goes off tune, with the same deviation.
+A b) 100.35 MHz, 100.25 MHz y 50 kHz; c) 100.275 MHz; d) el centro pasa a 100.325 MHz. || b) 100.35 MHz, 100.25 MHz and 50 kHz; c) 100.275 MHz; d) the center moves to 100.325 MHz.
+# 6 i Canales para una flota de taxis || Channels for a taxi fleet
+K 6.4
+Q Una empresa usa handies con audio de hasta 3 kHz. a) Con Δf = 5 kHz, ¿entra la señal en un canal de 12.5 kHz? ¿Y en uno de 25 kHz? b) ¿Cuál es el mayor Δf que entra en 12.5 kHz? c) Los equipos nuevos usan Δf = 2.5 kHz: comprobá que entran. d) En 1 MHz, ¿cuántos canales hay de cada tipo? ¿Qué se pierde al achicar Δf? || A company uses handheld radios with audio up to 3 kHz. a) With Δf = 5 kHz, does the signal fit in a 12.5 kHz channel? And in a 25 kHz one? b) What is the largest Δf that fits in 12.5 kHz? c) New units use Δf = 2.5 kHz: check that they fit. d) In 1 MHz, how many channels of each type are there? What is lost by reducing Δf?
+S Con 5 kHz. || With 5 kHz. :: B_T = 2(5 + 3) = 16\u{kHz}
+S 16 kHz entra en 25, pero no en 12.5. || 16 kHz fits in 25, but not in 12.5.
+S Mayor desviación para 12.5 kHz. || Largest deviation for 12.5 kHz. :: Δf = \frac{12.5}{2} - 3 = 3.25\u{kHz}
+S Con 2.5 kHz. || With 2.5 kHz. :: B_T = 2(2.5 + 3) = 11\u{kHz}
+S Canales. || Channels. :: \frac{1000}{25} = 40;\quad \frac{1000}{12.5} = 80
+S β baja de 1.67 a 0.83 y con él la mejora frente al ruido. || β drops from 1.67 to 0.83 and with it the noise improvement.
+A a) solo en 25 kHz; b) 3.25 kHz; c) sí, 11 kHz; d) 40 y 80 canales, a cambio de más ruido. || a) only in 25 kHz; b) 3.25 kHz; c) yes, 11 kHz; d) 40 and 80 channels, at the price of more noise.
+# 6 i Bessel con β = 2 || Bessel with β = 2
+K 6.6
+V a=.22**2; b=a+2*.58**2; c=b+2*.35**2; d=c+2*.13**2
+Q Una FM de 20 V sobre 50 Ω tiene β = 2 y fm = 15 kHz. Datos: J₀ = 0.22, J₁ = 0.58, J₂ = 0.35, J₃ = 0.13. a) Dibujá el espectro. b) ¿Qué porcentaje de la potencia queda si se conservan hasta las rayas ±1, ±2 y ±3? c) Carson dice 2(β + 1)fm: ¿hasta qué raya llega y qué porcentaje deja pasar? d) ¿Cuántos watts son? || A 20 V FM signal across 50 Ω has β = 2 and fm = 15 kHz. Data: J₀ = 0.22, J₁ = 0.58, J₂ = 0.35, J₃ = 0.13. a) Draw the spectrum. b) What percentage of the power remains if lines up to ±1, ±2 and ±3 are kept? c) Carson says 2(β + 1)fm: up to which line does it reach and what percentage does it pass? d) How many watts is that?
+FS spec(L, [(-45,2.6),(-30,7),(-15,11.6),(0,4.4),(15,11.6),(30,7),(45,2.6)], 'kHz − fc')
+S Cada raya mide 20·Jₙ. || Each line measures 20·Jₙ. :: 4.4;\quad 11.6;\quad 7;\quad 2.6\u{V}
+S Hasta ±1. || Up to ±1. :: 0.22^2 + 2 \cdot 0.58^2 = «a:3» + «b-a:3» = «100*b:1»\%
+S Hasta ±2. || Up to ±2. :: «100*b:1» + 2 \cdot 0.35^2 \cdot 100 = «100*c:1»\%
+S Hasta ±3. || Up to ±3. :: «100*c:1» + 2 \cdot 0.13^2 \cdot 100 \approx 100\%
+S Carson llega justo a ±3. || Carson reaches exactly ±3. :: B_T = 2 \cdot 3 \cdot 15 = 90\u{kHz}
+S Potencia total. || Total power. :: P = \frac{20^2}{100} = 4\u{W}
+A b) «100*b:1» %, «100*c:1» % y casi 100 %; c) hasta ±3, prácticamente todo; d) 4 W. || b) «100*b:1» %, «100*c:1» % and almost 100 %; c) up to ±3, practically everything; d) 4 W.
+# 6 i Armstrong en dos etapas || Armstrong in two stages
+K 6.8
+Q Un modulador de banda angosta entrega fc = 100 kHz y Δf = 10 Hz con audio desde 50 Hz. Sigue un multiplicador ×60, un mezclador que resta y un multiplicador ×125. La emisora sale en 99.5 MHz. a) Comprobá que la señal inicial es de banda angosta. b) Calculá Δf final. c) ¿Qué frecuencia hay antes del ×125? d) ¿Qué oscilador usa el mezclador? e) ¿Qué portadora saldría sin mezclador? || A narrowband modulator delivers fc = 100 kHz and Δf = 10 Hz with audio from 50 Hz. Next come a ×60 multiplier, a mixer that subtracts, and a ×125 multiplier. The station goes out at 99.5 MHz. a) Check that the initial signal is narrowband. b) Calculate the final Δf. c) What frequency is there before the ×125? d) Which oscillator does the mixer use? e) What carrier would come out without a mixer?
+S Índice inicial en el peor caso. || Initial index in the worst case. :: β = \frac{10}{50} = 0.2
+S Los multiplicadores multiplican la desviación; el mezclador no la toca. || Multipliers multiply the deviation; the mixer does not affect it. :: Δf = 10 \cdot 60 \cdot 125 = 75\u{kHz}
+S Antes del ×125. || Before the ×125. :: \frac{99.5}{125} = 0.796\u{MHz} = 796\u{kHz}
+S Después del ×60 hay 6 MHz. || After the ×60 there are 6 MHz. :: f_{OL} = 6 - 0.796 = 5.204\u{MHz}
+S Sin mezclador. || Without a mixer. :: 0.1 \cdot 7500 = 750\u{MHz}
+A a) β = 0.2; b) 75 kHz; c) 796 kHz; d) 5.204 MHz; e) 750 MHz. || a) β = 0.2; b) 75 kHz; c) 796 kHz; d) 5.204 MHz; e) 750 MHz.
+# 6 i Interferencia desde el aeropuerto || Interference from the airport
+K 6.9
+V r=113.7/92.3-92.3/113.7
+Q Una radio FM (FI = 10.7 MHz, inyección superior) sintoniza 92.3 MHz. a) Calculá el oscilador y la imagen. b) La banda de navegación aérea va de 108 a 118 MHz: ¿puede haber interferencia? c) El filtro de RF tiene Q = 40 y rechaza $20\log\sqrt{1 + Q^2ρ^2}$, con $ρ = \frac{f_{img}}{f_o} - \frac{f_o}{f_{img}}$: ¿cuántos dB? d) ¿Para qué emisoras de FM la imagen cae en esa banda? || An FM radio (IF = 10.7 MHz, high-side injection) tunes 92.3 MHz. a) Calculate the oscillator and the image. b) The air navigation band goes from 108 to 118 MHz: can there be interference? c) The RF filter has Q = 40 and rejects $20\log\sqrt{1 + Q^2ρ^2}$, with $ρ = \frac{f_{img}}{f_o} - \frac{f_o}{f_{img}}$: how many dB? d) For which FM stations does the image fall in that band?
+S Oscilador e imagen. || Oscillator and image. :: 92.3 + 10.7 = 103\u{MHz};\quad 92.3 + 21.4 = 113.7\u{MHz}
+S 113.7 MHz está dentro de la banda aérea: sí, si el transmisor está cerca. || 113.7 MHz is inside the air band: yes, if the transmitter is nearby.
+S Rechazo. || Rejection. :: ρ = «r:3»;\quad Qρ = «40*r:1» \Rightarrow «dBv(sqrt(1+(40*r)**2)):1»\u{dB}
+S Resto 21.4 a los límites. || Subtract 21.4 from the limits. :: 108 - 21.4 = 86.6;\quad 118 - 21.4 = 96.6\u{MHz}
+A a) 103 y 113.7 MHz; b) sí; c) «dBv(sqrt(1+(40*r)**2)):1» dB; d) las de 88 a 96.6 MHz. || a) 103 and 113.7 MHz; b) yes; c) «dBv(sqrt(1+(40*r)**2)):1» dB; d) those from 88 to 96.6 MHz.
+# 6 a Un VCO con varactor || A VCO with a varactor
+K 6.10
+V f=lambda c:1/(2*pi*sqrt(8e-7*c*1e-12))/1e6; u=(f(29.9)-f(30))*1e3; w=(f(30)-f(30.1))*1e3
+Q El tanque de un oscilador tiene L = 0.8 µH, un capacitor fijo de 12 pF y un varactor que en reposo vale 18 pF, en paralelo. El audio lo hace variar ±0.1 pF. a) Calculá la frecuencia en reposo. b) Calculá la máxima, la mínima y Δf. c) Después hay un triplicador: ¿qué portadora y qué Δf salen? d) ¿Sirve para la banda de FM comercial? || An oscillator tank has L = 0.8 µH, a fixed 12 pF capacitor and a varactor that is 18 pF at rest, in parallel. The audio makes it vary by ±0.1 pF. a) Calculate the frequency at rest. b) Calculate the maximum, the minimum and Δf. c) A tripler follows: what carrier and what Δf come out? d) Is it suitable for the commercial FM band?
+S Capacidad total en reposo. || Total capacitance at rest. :: C = 12 + 18 = 30\u{pF}
+S Frecuencia del tanque. || Tank frequency. :: f_0 = \frac{1}{2π\sqrt{0.8 \cdot 10^{-6} \cdot 30 \cdot 10^{-12}}} = «f(30):3»\u{MHz}
+S Con 29.9 y 30.1 pF. || With 29.9 and 30.1 pF. :: «f(29.9):3»;\quad «f(30.1):3»\u{MHz}
+S Desviación. || Deviation. :: Δf \approx «(u+w)/2:0»\u{kHz}
+S El triplicador multiplica las dos cosas por 3. || The tripler multiplies both by 3. :: «3*f(30):2»\u{MHz};\quad «3*(u+w)/2:0»\u{kHz}
+S Cae en la banda, pero Δf supera los 75 kHz: hay que bajar el audio a la mitad. || It falls in the band, but Δf exceeds 75 kHz: the audio must be cut to about half.
+A a) «f(30):2» MHz; b) «f(29.9):3» y «f(30.1):3» MHz, Δf ≈ «(u+w)/2:0» kHz; c) «3*f(30):1» MHz y «3*(u+w)/2:0» kHz; d) sí, bajando el nivel de audio. || a) «f(30):2» MHz; b) «f(29.9):3» and «f(30.1):3» MHz, Δf ≈ «(u+w)/2:0» kHz; c) «3*f(30):1» MHz and «3*(u+w)/2:0» kHz; d) yes, by lowering the audio level.
+# 6 a La radio comunitaria || The community radio
+K 6.11
+Q Una radio comunitaria, con audio de 15 kHz, piensa bajar Δf de 75 a 40 kHz para ocupar menos espectro. La mejora de (S/N) respecto de la banda base es 1.5β². a) Calculá β y BT en los dos casos. b) Calculá la mejora en dB en los dos casos. c) ¿Cuántos dB se pierden y cuánto espectro se gana? d) ¿Cuántas veces más potencia haría falta para compensar? ¿Qué le recomendarías? || A community radio with 15 kHz audio is considering lowering Δf from 75 to 40 kHz to take up less spectrum. The (S/N) improvement over baseband is 1.5β². a) Calculate β and BT in both cases. b) Calculate the improvement in dB in both cases. c) How many dB are lost and how much spectrum is gained? d) How many times more power would be needed to make up for it? What would you recommend?
+V m=dB(37.5); b=40/15; n=dB(1.5*b*b)
+S Índice y ancho de banda. || Index and bandwidth. :: β = 5;\quad 180\u{kHz};\quad β = «b:2»;\quad 110\u{kHz}
+S Mejora con 75 kHz. || Improvement with 75 kHz. :: 10\log(1.5 \cdot 25) = «m:1»\u{dB}
+S Mejora con 40 kHz. || Improvement with 40 kHz. :: 10\log(1.5 \cdot «b*b:2») = «n:1»\u{dB}
+S Diferencia. || Difference. :: «m-n:1»\u{dB} \Rightarrow 10^{«(m-n)/10:2»} = «x(m-n):1» \text{ [[veces|times]]}
+S Si hay canales libres conviene seguir con 75 kHz; además los receptores comerciales están ajustados para esa desviación y la radio sonaría más bajo. || If there are free channels it is better to stay at 75 kHz; commercial receivers are also set up for that deviation and the station would sound quieter.
+A a) 5 y 180 kHz; «b:2» y 110 kHz; b) «m:1» y «n:1» dB; c) se pierden «m-n:1» dB y se liberan 70 kHz; d) «x(m-n):1» veces. || a) 5 and 180 kHz; «b:2» and 110 kHz; b) «m:1» and «n:1» dB; c) «m-n:1» dB are lost and 70 kHz are freed; d) «x(m-n):1» times.

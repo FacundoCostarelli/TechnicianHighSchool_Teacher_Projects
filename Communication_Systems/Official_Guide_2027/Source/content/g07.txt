@@ -1,0 +1,39 @@
+# 7 b Antenas a la vista || Antennas in sight
+K 7.1
+Q Elegí tres antenas que veas en la calle o en tu casa. Para cada una anotá el servicio, la frecuencia aproximada, la longitud de onda y a qué fracción de λ se parece su tamaño. || Choose three antennas you can see in the street or at home. For each, write down the service, the approximate frequency, the wavelength and which fraction of λ its size resembles.
+S Longitud de onda. || Wavelength. :: λ[\u{m}] = \frac{300}{f[\u{MHz}]}
+S Ejemplo: router Wi-Fi de 2.45 GHz. || Example: a 2.45 GHz Wi-Fi router. :: λ = \frac{300}{2450} = 12.2\u{cm};\quad \frac{λ}{2} \approx 6\u{cm}
+S Ejemplo: antena de FM de un auto, 100 MHz. || Example: a car FM antenna, 100 MHz. :: λ = 3\u{m};\quad \frac{λ}{4} = 75\u{cm}
+S Ejemplo: Yagi de TV digital en 600 MHz. || Example: a digital TV Yagi at 600 MHz. :: λ = 50\u{cm};\quad \frac{λ}{2} = 25\u{cm}
+A Respuesta abierta. Se valora que la cuenta coincida con la antena elegida. || Open answer. What counts is that the calculation matches the chosen antenna.
+# 7 b Un dipolo para la radio del aula || A dipole for the classroom radio
+K 7.2
+Q Se quiere escuchar mejor una FM de 102.3 MHz. a) ¿Cuánto mide un dipolo real de media onda (142.5/f)? b) ¿Y cada brazo? c) Si se usa el mismo dipolo en 88 MHz, ¿quedó largo o corto? d) ¿Qué posición le darías si la emisora transmite en vertical? || You want better reception of an FM station at 102.3 MHz. a) How long is a real half-wave dipole (142.5/f)? b) And each arm? c) If the same dipole is used at 88 MHz, is it too long or too short? d) How would you orient it if the station transmits vertically?
+S Largo total. || Total length. :: L = \frac{142.5}{102.3} = «142.5/102.3:2»\u{m}
+S Cada brazo. || Each arm. :: \frac{«142.5/102.3:2»}{2} = «142.5/204.6*100:0»\u{cm}
+S En 88 MHz haría falta uno más largo. || At 88 MHz a longer one would be needed. :: \frac{142.5}{88} = «142.5/88:2»\u{m}
+S Vertical, igual que la emisora: así coinciden las polarizaciones. || Vertical, like the station: that way the polarizations match.
+A a) «142.5/102.3:2» m; b) «142.5/204.6*100:0» cm; c) corto; d) vertical. || a) «142.5/102.3:2» m; b) «142.5/204.6*100:0» cm; c) too short; d) vertical.
+# 7 b Wi-Fi hasta el patio || Wi-Fi out to the yard
+K 7.4
+V l=32.4+20*lg(2450)+20*lg(.1); p=20+2+2-l
+Q Un router de 2450 MHz transmite 20 dBm con una antena de 2 dBi. El celular, a 100 m y con otra antena de 2 dBi, necesita −70 dBm. a) Calculá la pérdida en espacio libre. b) ¿Cuánto llega? c) Si dos paredes atenúan 12 dB cada una, ¿sigue andando? || A 2450 MHz router transmits 20 dBm with a 2 dBi antenna. The phone, 100 m away with another 2 dBi antenna, needs −70 dBm. a) Calculate the free-space loss. b) How much arrives? c) If two walls attenuate 12 dB each, does it still work?
+S Pérdida con d = 0.1 km. || Loss with d = 0.1 km. :: L = 32.4 + 20\log 2450 + 20\log 0.1 = «l:1»\u{dB}
+S Potencia recibida. || Received power. :: P_r = 20 + 2 + 2 - «l:1» = «p:1»\u{dBm}
+S Con las paredes. || With the walls. :: «p:1» - 24 = «p-24:1»\u{dBm} < -70
+A a) «l:1» dB; b) «p:1» dBm; c) no: faltan unos «-70-p+24:0» dB. || a) «l:1» dB; b) «p:1» dBm; c) no: it is short by about «-70-p+24:0» dB.
+# 7 i ¿Más potencia o mejor antena? || More power or a better antenna?
+K 7.5
+Q Un enlace necesita 6 dB más. a) ¿Por cuánto habría que multiplicar la potencia del transmisor? b) ¿Qué se consigue cambiando las dos antenas de 9 dBi por otras de 12 dBi? c) ¿A qué fracción de la distancia habría que acercarse para lograr lo mismo? d) ¿Qué opción elegirías y por qué? || A link needs 6 dB more. a) By how much would the transmitter power have to be multiplied? b) What is gained by replacing both 9 dBi antennas with 12 dBi ones? c) To what fraction of the distance would you have to move for the same result? d) Which option would you choose and why?
+S 6 dB en potencia. || 6 dB of power. :: 10^{6/10} \approx 4
+S Cada antena suma 3 dB. || Each antenna adds 3 dB. :: 3 + 3 = 6\u{dB}
+S En espacio libre la mitad de la distancia da 6 dB. || In free space, half the distance gives 6 dB. :: 20\log 2 = 6\u{dB}
+S Conviene cambiar las antenas: mejora en los dos sentidos, no gasta más energía y molesta menos a otros. A cambio hay que apuntarlas mejor. || Changing the antennas is better: it improves both directions, uses no extra energy and disturbs others less. In exchange they must be aimed more carefully.
+A a) 4 veces; b) los 6 dB; c) a la mitad; d) las antenas. || a) 4 times; b) the 6 dB; c) to half; d) the antennas.
+# 7 i Contar una historia || Telling a story
+K 7.6
+Q Elegí un caso real (el Titanic y la radio, una sonda espacial, un radiotelescopio, el rescate de una expedición o los radioaficionados en una emergencia) y contalo en un minuto. Tenés que decir qué frecuencia se usó, cuánto medía media onda y por qué la antena fue importante. || Choose a real case (the Titanic and radio, a space probe, a radio telescope, the rescue of an expedition, or amateur radio in an emergency) and tell it in one minute. You must say which frequency was used, how long half a wave was, and why the antenna mattered.
+S Un buen relato tiene un problema, una antena y un resultado. || A good story has a problem, an antenna and an outcome.
+S Ejemplo: sonda en 8.4 GHz. || Example: a probe at 8.4 GHz. :: \frac{λ}{2} = \frac{150}{8400} = 1.8\u{cm}
+S Con ondas tan cortas, una parabólica de pocos metros concentra muchísimo la señal, y en la Tierra se la recibe con platos de decenas de metros. || With such short waves, a dish a few meters across concentrates the signal enormously, and on Earth it is received with dishes tens of meters wide.
+A Respuesta abierta. || Open answer.

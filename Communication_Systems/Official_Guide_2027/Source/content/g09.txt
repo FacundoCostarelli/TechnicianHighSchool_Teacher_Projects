@@ -1,0 +1,91 @@
+# 9 b Codificar otra trama DPSK || Encoding another DPSK frame
+K 9.4
+Q Codificá 0 1 1 1 0 1 0 0 en DPSK con referencia 1 (1 cambia, 0 mantiene). a) Escribí la secuencia y la fase de cada símbolo (1 = 0°, 0 = 180°). b) Verificá tu resultado decodificándolo. c) ¿Qué bits se arruinan si el tercer símbolo transmitido llega mal? || Encode 0 1 1 1 0 1 0 0 in DPSK with reference 1 (1 changes, 0 keeps). a) Write the sequence and the phase of each symbol (1 = 0°, 0 = 180°). b) Check your result by decoding it. c) Which bits are damaged if the third transmitted symbol arrives wrong?
+S Empiezo con la referencia 1 y cambio cada vez que el dato es 1. || Start with reference 1 and change whenever the data bit is 1. :: 1 \to 1;0;1;0;0;1;1;1
+S Fases. || Phases. :: 0°;\; 180°;\; 0°;\; 180°;\; 180°;\; 0°;\; 0°;\; 0°
+S Decodifico comparando vecinos: igual es 0, distinto es 1. || Decode by comparing neighbors: equal is 0, different is 1. :: 0\;1\;1\;1\;0\;1\;0\;0
+S El tercer símbolo se usa en dos comparaciones: con el segundo y con el cuarto. Se arruinan los bits 3 y 4. || The third symbol is used in two comparisons: with the second and with the fourth. Bits 3 and 4 are damaged.
+A a) 1 0 1 0 0 1 1 1; 0°, 180°, 0°, 180°, 180°, 0°, 0°, 0°; c) el tercero y el cuarto. || a) 1 0 1 0 0 1 1 1; 0°, 180°, 0°, 180°, 180°, 0°, 0°, 0°; c) the third and the fourth.
+# 9 b La pila de un sensor || A sensor's battery
+K 9.2
+V t=96/2400; q=144*.02*30/3600
+Q Un sensor OOK manda una trama de 96 bits, con la mitad en 1, a 2.4 kbit/s cada 10 minutos. Transmitiendo un 1 consume 30 mA, y el resto del tiempo 5 µA. La pila es de 220 mAh. a) ¿Cuánto dura la trama y cuánto tiempo está prendida la portadora? b) ¿Cuántos mAh por día gasta en transmitir? ¿Y en esperar? c) ¿Cuántos años dura la pila? d) ¿Qué conviene mejorar primero? || An OOK sensor sends a 96-bit frame, half of them 1s, at 2.4 kbit/s every 10 minutes. It draws 30 mA while sending a 1 and 5 µA the rest of the time. The battery is 220 mAh. a) How long is the frame and for how long is the carrier on? b) How many mAh per day go into transmitting? And into waiting? c) How many years does the battery last? d) What should be improved first?
+S Duración. || Duration. :: \frac{96}{2400} = 40\u{ms} \Rightarrow 20\u{ms} \text{ [[con portadora|with carrier]]}
+S Hay 144 tramas por día. || There are 144 frames per day. :: \frac{144 \cdot 0.02 \cdot 30}{3600} = «q:3»\u{mAh}
+S Espera. || Waiting. :: 0.005 \cdot 24 = 0.12\u{mAh}
+S Duración de la pila. || Battery life. :: \frac{220}{«q+.12:3»} = «220/(q+.12):0» \text{ [[días|days]]} \approx «220/(q+.12)/365:1» \text{ [[años|years]]}
+S Casi todo se va en esperar: conviene bajar el consumo en reposo. || Almost everything goes into waiting: the standby current should be lowered.
+A a) 40 y 20 ms; b) «q:3» y 0.12 mAh; c) unos «220/(q+.12)/365:0» años; d) el consumo en reposo. || a) 40 and 20 ms; b) «q:3» and 0.12 mAh; c) about «220/(q+.12)/365:0» years; d) the standby current.
+# 9 b ¿Qué modulación es? || Which modulation is it?
+K 9.1
+Q Identificá la modulación y justificá: a) en la pantalla hay ráfagas de portadora separadas por silencios; b) la amplitud es constante y en algunos cambios de bit la onda se da vuelta de golpe; c) la amplitud es constante y se ven tramos con ciclos más apretados; d) igual que c), pero la fase nunca salta y la diferencia entre tonos es la mitad de la tasa; e) hay saltos de 180° cada vez que el dato es 1 y ninguno cuando es 0. || Identify the modulation and justify: a) the screen shows carrier bursts separated by silence; b) the amplitude is constant and at some bit changes the wave suddenly flips; c) the amplitude is constant and some stretches have tighter cycles; d) like c), but the phase never jumps and the tone difference is half the bit rate; e) there is a 180° jump whenever the data bit is 1 and none when it is 0.
+S a) Prendido y apagado: OOK. || a) On and off: OOK.
+S b) Saltos de 180° cuando cambia el bit: BPSK. || b) 180° jumps when the bit changes: BPSK.
+S c) Dos frecuencias: FSK. || c) Two frequencies: FSK.
+S d) Fase continua y mínima separación: MSK. || d) Continuous phase and minimum spacing: MSK. :: h = \frac{2ΔF}{R_b} = 0.5
+S e) La información está en el cambio, no en la fase: DPSK. || e) The information is in the change, not in the phase: DPSK.
+A a) OOK; b) BPSK; c) FSK; d) MSK; e) DPSK. || a) OOK; b) BPSK; c) FSK; d) MSK; e) DPSK.
+# 9 b ¿Cuánto entra en el canal? || How much fits in the channel?
+K 9.3
+Q Hay un canal de 25 kHz. Calculá la mayor tasa de bits con a) BPSK entre nulos, b) BPSK con coseno realzado r = 0.25, c) FSK con 2ΔF = Rb entre nulos, d) MSK entre nulos. e) Ordenalas de más a menos eficiente en bit/s por hertz. || There is a 25 kHz channel. Calculate the highest bit rate with a) null-to-null BPSK, b) raised-cosine BPSK with r = 0.25, c) null-to-null FSK with 2ΔF = Rb, d) null-to-null MSK. e) Sort them from most to least efficient in bit/s per hertz.
+S BPSK entre nulos ocupa 2Rb. || Null-to-null BPSK takes up 2Rb. :: R_b = \frac{25}{2} = 12.5\u{kbit/s}
+S Con coseno realzado ocupa (1 + r)Rb. || With raised cosine it takes up (1 + r)Rb. :: R_b = \frac{25}{1.25} = 20\u{kbit/s}
+S FSK ocupa 2ΔF + 2Rb = 3Rb. || FSK takes up 2ΔF + 2Rb = 3Rb. :: R_b = \frac{25}{3} = 8.33\u{kbit/s}
+S MSK ocupa 1.5Rb. || MSK takes up 1.5Rb. :: R_b = \frac{25}{1.5} = 16.7\u{kbit/s}
+S Eficiencias. || Efficiencies. :: 0.8;\quad 0.67;\quad 0.5;\quad 0.33
+A a) 12.5; b) 20; c) 8.33; d) 16.7 kbit/s; e) BPSK con coseno realzado, MSK, BPSK entre nulos y FSK. || a) 12.5; b) 20; c) 8.33; d) 16.7 kbit/s; e) raised-cosine BPSK, MSK, null-to-null BPSK and FSK.
+# 9 i Espiar una llave de auto || Looking at a car key
+K 9.6
+Q En un receptor SDR se ven dos picos en 433.90 y 433.94 MHz. La llave manda 10 kbit/s. a) ¿Qué modulación es? b) Calculá fc, ΔF y h. c) Calculá el ancho de banda entre nulos. d) ¿A qué separación habría que llevar los tonos para que fuera MSK y cuánto espectro se ahorraría? || An SDR receiver shows two peaks at 433.90 and 433.94 MHz. The key sends 10 kbit/s. a) Which modulation is it? b) Calculate fc, ΔF and h. c) Calculate the null-to-null bandwidth. d) What tone spacing would make it MSK, and how much spectrum would be saved?
+S Dos tonos: FSK. || Two tones: FSK. :: f_c = 433.92\u{MHz};\quad 2ΔF = 40\u{kHz} \Rightarrow ΔF = 20\u{kHz}
+S Índice. || Index. :: h = \frac{40}{10} = 4
+S Ancho de banda. || Bandwidth. :: B = 2ΔF + 2R_b = 40 + 20 = 60\u{kHz}
+S Para MSK, h = 0.5. || For MSK, h = 0.5. :: 2ΔF = 5\u{kHz};\quad B = 1.5 \cdot 10 = 15\u{kHz}
+A a) FSK; b) 433.92 MHz, 20 kHz y 4; c) 60 kHz; d) 5 kHz: bastarían 15 kHz, la cuarta parte. || a) FSK; b) 433.92 MHz, 20 kHz and 4; c) 60 kHz; d) 5 kHz: 15 kHz would be enough, a quarter.
+# 9 i Sensibilidad de un medidor de agua || Sensitivity of a water meter
+K 9.8
+V s=NT(5e4)+7+12.5
+Q Un medidor manda FSK a 50 kbit/s. El receptor tiene NF = 7 dB y necesita Eb/N₀ = 12.5 dB. a) Calculá la potencia mínima recibida. b) Si transmite 14 dBm, ¿qué pérdida máxima admite el camino? c) ¿Cuántos dB se ganan bajando a 5 kbit/s? d) En espacio libre, ¿cuántas veces más lejos llegaría? || A meter sends FSK at 50 kbit/s. The receiver has NF = 7 dB and needs Eb/N₀ = 12.5 dB. a) Calculate the minimum received power. b) If it transmits 14 dBm, what is the maximum path loss? c) How many dB are gained by going down to 5 kbit/s? d) In free space, how many times farther would it reach?
+S Sensibilidad. || Sensitivity. :: -174 + 10\log 50000 + 7 + 12.5 = «s:1»\u{dBm}
+S Pérdida máxima. || Maximum loss. :: 14 - («s:1») = «14-s:1»\u{dB}
+S Diez veces más lento. || Ten times slower. :: 10\log 10 = 10\u{dB}
+S En espacio libre la pérdida crece 20 dB por década de distancia. || In free space, loss grows 20 dB per decade of distance. :: 10^{10/20} = 3.16
+A a) «s:1» dBm; b) «14-s:1» dB; c) 10 dB; d) 3.2 veces. || a) «s:1» dBm; b) «14-s:1» dB; c) 10 dB; d) 3.2 times.
+# 9 i Decidir con ruido || Deciding with noise
+K 9.9
+Q Un receptor BPSK toma 4 muestras por bit (+1 V para el 1 y −1 V para el 0, más ruido). Llegan: bit A: 0.8, −0.3, 1.1, 0.6; bit B: −1.2, 0.4, −0.7, −0.9; bit C: 0.2, −0.6, 0.9, 0.1. a) Decidí cada bit usando solo la segunda muestra. b) Decidilo con el promedio. c) ¿Cuál es el bit menos seguro? d) Al promediar N muestras el ruido baja N veces en potencia: ¿cuántos dB se ganan con 4? || A BPSK receiver takes 4 samples per bit (+1 V for 1 and −1 V for 0, plus noise). These arrive: bit A: 0.8, −0.3, 1.1, 0.6; bit B: −1.2, 0.4, −0.7, −0.9; bit C: 0.2, −0.6, 0.9, 0.1. a) Decide each bit using only the second sample. b) Decide it with the average. c) Which bit is the least certain? d) Averaging N samples lowers the noise power N times: how many dB are gained with 4?
+S Con la segunda muestra. || With the second sample. :: -0.3;\; 0.4;\; -0.6 \Rightarrow 0\;1\;0
+S Con el promedio. || With the average. :: 0.55;\; -0.6;\; 0.15 \Rightarrow 1\;0\;1
+S El C: su promedio está muy cerca del umbral, que es 0 V. || C: its average is very close to the threshold, which is 0 V.
+S Ganancia. || Gain. :: 10\log 4 = 6\u{dB}
+A a) 0 1 0; b) 1 0 1, los tres distintos; c) el C; d) 6 dB. || a) 0 1 0; b) 1 0 1, all three different; c) C; d) 6 dB.
+# 9 i El árbol de fases de MSK || The MSK phase tree
+K 9.7
+Q Una señal MSK de 19.2 kbit/s transmite 1 1 0 1 0 0 0 empezando en fase 0° (cada 1 suma 90° y cada 0 resta 90°). a) Dibujá la fase en función del tiempo y escribí su valor al final de cada bit. b) Calculá ΔF y las dos frecuencias para fc = 435 MHz. c) ¿Cuántos ciclos de diferencia hay entre los dos tonos en un bit? d) ¿Por qué esto conviene para un amplificador no lineal? || A 19.2 kbit/s MSK signal transmits 1 1 0 1 0 0 0 starting at phase 0° (each 1 adds 90° and each 0 subtracts 90°). a) Draw the phase against time and write its value at the end of each bit. b) Calculate ΔF and the two frequencies for fc = 435 MHz. c) How many cycles apart are the two tones over one bit? d) Why is this good for a non-linear amplifier?
+S Voy sumando y restando. || Keep adding and subtracting. :: 90°;\; 180°;\; 90°;\; 180°;\; 90°;\; 0°;\; -90°
+S Desviación. || Deviation. :: ΔF = \frac{R_b}{4} = 4.8\u{kHz}
+S Frecuencias. || Frequencies. :: 435.0048 \text{ [[y|and]] } 434.9952\u{MHz}
+S En un bit los tonos se separan medio ciclo. || Over one bit the tones drift apart by half a cycle. :: 9.6\u{kHz} \cdot \frac{1}{19.2\u{kHz}} = 0.5
+S La amplitud es constante y no hay saltos de fase, así que recortar la señal no ensucia el espectro. || The amplitude is constant and there are no phase jumps, so clipping the signal does not spread the spectrum.
+A a) 90, 180, 90, 180, 90, 0 y −90°; b) 4.8 kHz; 435.0048 y 434.9952 MHz; c) medio ciclo; d) por la amplitud constante. || a) 90, 180, 90, 180, 90, 0 and −90°; b) 4.8 kHz; 435.0048 and 434.9952 MHz; c) half a cycle; d) because of the constant amplitude.
+# 9 a ¿Vale la pena la fase coherente? || Is coherent phase worth it?
+K 9.10
+V p=.5*exp(-x(8)); q=1.9e-4
+Q Con Eb/N₀ = 8 dB, BPSK coherente tiene Pe = 1.9 · 10⁻⁴. a) Calculá Pe para DPSK con ½·e^(−Eb/N₀). b) ¿Cuántos bits malos hay, en promedio, en un archivo de 1 Mbit con cada una? c) ¿Qué probabilidad hay de que una trama de 1000 bits llegue sin errores, (1 − Pe)¹⁰⁰⁰? d) ¿En qué caso elegirías igual DPSK? || With Eb/N₀ = 8 dB, coherent BPSK has Pe = 1.9 · 10⁻⁴. a) Calculate Pe for DPSK with ½·e^(−Eb/N₀). b) On average, how many wrong bits are there in a 1 Mbit file with each one? c) What is the probability that a 1000-bit frame arrives error-free, (1 − Pe)¹⁰⁰⁰? d) When would you still choose DPSK?
+S Paso los 8 dB a veces. || Convert 8 dB to a ratio. :: 10^{0.8} = «x(8):2»
+S Error de DPSK. || DPSK error. :: P_e = \frac{1}{2}e^{-«x(8):2»} = «p:e»
+S En 10⁶ bits. || In 10⁶ bits. :: BPSK: 190;\quad DPSK: «p*1e6:0»
+S Tramas sin errores. || Error-free frames. :: BPSK: «100*(1-q)**1000:0»\%;\quad DPSK: «100*(1-p)**1000:0»\%
+S Cuando recuperar la portadora es caro o difícil: equipos baratos, ráfagas cortas o canales en que la fase cambia lentamente. || When recovering the carrier is expensive or difficult: cheap equipment, short bursts or channels whose phase changes slowly.
+A a) $«p:e»$; b) 190 y unos «p*1e6:0»; c) «100*(1-q)**1000:0» % y «100*(1-p)**1000:0» %. || a) $«p:e»$; b) 190 and about «p*1e6:0»; c) «100*(1-q)**1000:0» % and «100*(1-p)**1000:0» %.
+# 9 a La alarma del barrio || The neighborhood alarm
+K 9.11
+V s=NT(5000)+8+13; l=32.4+20*lg(433)+20*lg(.5); m=10-l-40-s
+Q Hay que comunicar sensores con una central a 500 m en 433 MHz, a 5 kbit/s. Se transmiten 10 dBm con antenas de 0 dBi, NF = 8 dB, se necesita Eb/N₀ = 13 dB y las paredes agregan 40 dB. a) Calculá la sensibilidad. b) Calculá la pérdida total (espacio libre: 32.4 + 20 log f + 20 log d). c) ¿Qué margen queda? d) Se piden 10 dB de margen: proponé una solución sin tocar la potencia y calculala. e) Elegí la modulación y justificá. || Sensors must reach a hub 500 m away at 433 MHz, at 5 kbit/s. They transmit 10 dBm with 0 dBi antennas, NF = 8 dB, Eb/N₀ = 13 dB is needed and walls add 40 dB. a) Calculate the sensitivity. b) Calculate the total loss (free space: 32.4 + 20 log f + 20 log d). c) What margin is left? d) A 10 dB margin is required: propose a solution without touching the power, and calculate it. e) Choose the modulation and justify.
+S Sensibilidad. || Sensitivity. :: -174 + 37 + 8 + 13 = «s:1»\u{dBm}
+S Pérdida. || Loss. :: 32.4 + 52.7 - 6.0 + 40 = «l+40:1»\u{dB}
+S Margen. || Margin. :: 10 - «l+40:1» - («s:1») = «m:1»\u{dB}
+S Faltan «10-m:1» dB: se puede bajar la tasa en esa proporción. || «10-m:1» dB are missing: the rate can be lowered by that factor. :: \frac{5}{10^{«(10-m)/10:2»}} = «5/x(10-m):1»\u{kbit/s}
+S También sirve una antena de más de 3 dBi en la central. || An antenna with over 3 dBi at the hub also works.
+S FSK: es barata, resiste variaciones de amplitud y no necesita recuperar la portadora. OOK gasta menos, pero la afecta más la interferencia. || FSK: it is cheap, withstands amplitude changes and needs no carrier recovery. OOK uses less power, but interference affects it more.
+A a) «s:0» dBm; b) «l+40:1» dB; c) «m:1» dB; d) bajar a unos «5/x(10-m):1» kbit/s; e) FSK. || a) «s:0» dBm; b) «l+40:1» dB; c) «m:1» dB; d) lower it to about «5/x(10-m):1» kbit/s; e) FSK.

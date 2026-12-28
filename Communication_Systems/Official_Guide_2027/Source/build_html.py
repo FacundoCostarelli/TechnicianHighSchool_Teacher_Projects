@@ -69,7 +69,7 @@ def page(L):
 {home}{"".join(sec)}<footer class="pn"><a id="prev"></a><a id="next"></a></footer>
 <script>{open("assets/page.js", encoding="utf8").read()}</script><script>{open("assets/sims.js", encoding="utf8").read()}</script></body></html>'''
 SHORT = [('Sistemas y dB', 'Systems and dB'), ('Señales', 'Signals'), ('AM', 'AM'), ('DBL y BLU', 'DSB and SSB'), ('Receptor', 'Receiver'), ('FM y PM', 'FM and PM'), ('Antenas', 'Antennas'), ('PCM y TDM', 'PCM and TDM'), ('OOK a MSK', 'OOK to MSK'), ('QPSK a 5G', 'QPSK to 5G')]
-WHEN = [('marzo', 'March'), ('marzo y abril', 'March and April'), ('abril y mayo', 'April and May'), ('mayo', 'May'), ('mayo y junio', 'May and June'), ('junio y julio', 'June and July'), ('primera semana de agosto', 'first week of August'), ('agosto', 'August'), ('septiembre y principios de octubre', 'September and early October'), ('octubre y noviembre', 'October and November')]
+WHEN = [('marzo', 'March'), ('marzo y abril', 'March and April'), ('abril', 'April'), ('mayo', 'May'), ('mayo y junio', 'May and June'), ('junio', 'June'), ('primera semana de agosto', 'first week of August'), ('agosto', 'August'), ('septiembre y principios de octubre', 'September and early October'), ('octubre y noviembre', 'October and November')]
 if __name__ == '__main__':
     os.makedirs('out', exist_ok=True)
     for L in ('es', 'en'):

@@ -1,0 +1,92 @@
+# 5 b Tres emisoras más || Three more stations
+K 5.1
+Q Una radio AM tiene FI = 455 kHz e inyección superior. Para 640, 1120 y 1400 kHz calculá a) el oscilador, b) la imagen y c) decí cuál de las imágenes cae dentro de la banda (535 a 1705 kHz). d) ¿A partir de qué emisora la imagen queda siempre afuera? || An AM radio has IF = 455 kHz and high-side injection. For 640, 1120 and 1400 kHz calculate a) the oscillator, b) the image and c) state which image falls inside the band (535 to 1705 kHz). d) Above which station does the image always fall outside?
+S Oscilador: sumo 455. || Oscillator: add 455. :: 1095;\quad 1575;\quad 1855\u{kHz}
+S Imagen: sumo 910. || Image: add 910. :: 1550;\quad 2030;\quad 2310\u{kHz}
+S Solo 1550 kHz está dentro de la banda. || Only 1550 kHz is inside the band.
+S Límite. || Limit. :: f_o + 910 > 1705 \Rightarrow f_o > 795\u{kHz}
+A a) 1095, 1575 y 1855 kHz; b) 1550, 2030 y 2310 kHz; c) la de 640 kHz; d) desde 795 kHz. || a) 1095, 1575 and 1855 kHz; b) 1550, 2030 and 2310 kHz; c) that of 640 kHz; d) from 795 kHz.
+# 5 b Adivinar la emisora || Guessing the station
+K 5.2
+Q Con un osciloscopio se mide que el oscilador local de una radio AM (FI = 455 kHz) está en 1365 kHz. a) ¿Qué emisora está sintonizada si la inyección es superior? b) ¿Y si fuera inferior? ¿Es posible? c) ¿Cuál es la imagen en el primer caso? d) ¿Qué relación hay entre las respuestas b) y c)? || An oscilloscope shows that the local oscillator of an AM radio (IF = 455 kHz) is at 1365 kHz. a) Which station is tuned if injection is high-side? b) And if it were low-side? Is that possible? c) What is the image in the first case? d) How are answers b) and c) related?
+S Inyección superior. || High-side injection. :: f_o = 1365 - 455 = 910\u{kHz}
+S Inyección inferior. || Low-side injection. :: f_o = 1365 + 455 = 1820\u{kHz}
+S 1820 kHz está fuera de la banda de AM, así que no puede ser. || 1820 kHz is outside the AM band, so it is not possible.
+S Imagen del primer caso. || Image in the first case. :: 910 + 910 = 1820\u{kHz}
+S Son la misma: las dos frecuencias a 455 kHz del oscilador siempre son la emisora y su imagen. || They are the same: the two frequencies 455 kHz away from the oscillator are always the station and its image.
+A a) 910 kHz; b) 1820 kHz, imposible; c) 1820 kHz; d) son la misma frecuencia. || a) 910 kHz; b) 1820 kHz, impossible; c) 1820 kHz; d) they are the same frequency.
+# 5 b La ganancia de FI || The IF gain
+K 5.4
+Q Un receptor debe entregar 1 W al parlante cuando llegan −80 dBm. Sus etapas son: RF +22 dB, mezclador −6 dB, detector −2 dB y audio +36 dB. a) ¿Qué ganancia de FI falta? b) Dibujá el diagrama de niveles. c) Si llega una emisora de −40 dBm, ¿cuánto tiene que bajar la ganancia el AGC para no pasar de 1 W? || A receiver must deliver 1 W to the speaker when −80 dBm arrive. Its stages are: RF +22 dB, mixer −6 dB, detector −2 dB and audio +36 dB. a) What IF gain is missing? b) Draw the level diagram. c) If a −40 dBm station arrives, by how much must the AGC lower the gain so as not to exceed 1 W?
+S Ganancia total necesaria. || Total gain needed. :: 30 - (-80) = 110\u{dB}
+S Resto lo que ya hay. || Subtract what is already there. :: G_{[[FI|IF]]} = 110 - (22 - 6 - 2 + 36) = 60\u{dB}
+S Niveles. || Levels. :: -80 \to -58 \to -64 \to -4 \to -6 \to 30\u{dBm}
+S La señal es 40 dB más fuerte: el AGC saca esos 40 dB. || The signal is 40 dB stronger: the AGC removes those 40 dB. :: -40 - (-80) = 40\u{dB}
+A a) 60 dB; b) −80, −58, −64, −4, −6 y 30 dBm; c) 40 dB. || a) 60 dB; b) −80, −58, −64, −4, −6 and 30 dBm; c) 40 dB.
+# 5 b El consultorio de radios || The radio clinic
+K 5.3
+Q Decí qué bloque revisarías primero en cada radio y por qué: a) todas las emisoras aparecen 30 kHz corridas en el dial; b) se escuchan juntas dos emisoras separadas 10 kHz; c) se escucha de fondo una emisora que está 910 kHz más arriba; d) el volumen salta al pasar de una emisora a otra; e) al tocar la entrada del ampli de audio se oye un zumbido, pero no entra ninguna emisora. || State which block you would check first in each radio and why: a) every station appears 30 kHz off on the dial; b) two stations 10 kHz apart are heard together; c) a station 910 kHz higher is heard in the background; d) the volume jumps when moving from one station to another; e) touching the audio amplifier input produces a hum, but no station comes in.
+S a) El oscilador local: es el que decide qué frecuencia cae en la FI. || a) The local oscillator: it decides which frequency lands on the IF.
+S b) El filtro de FI, encargado de separar canales vecinos. || b) The IF filter, in charge of separating neighboring channels.
+S c) El filtro de RF: 910 kHz es dos veces la FI, o sea la imagen. || c) The RF filter: 910 kHz is twice the IF, that is, the image.
+S d) El AGC, que debe igualar los niveles. || d) The AGC, which should even out the levels.
+S e) El audio funciona: la falla está antes, entre la antena y el detector. Conviene empezar por el oscilador. || e) The audio section works: the fault is earlier, between the antenna and the detector. It is best to start with the oscillator.
+A a) oscilador; b) filtro de FI; c) filtro de RF; d) AGC; e) alguna etapa anterior al audio. || a) oscillator; b) IF filter; c) RF filter; d) AGC; e) some stage before the audio.
+# 5 i Tres capacitores para un detector || Three capacitors for a detector
+K 5.6
+V l=sqrt(1-.36)/.6/(2*pi*5000)
+Q Un detector de envolvente usa R = 10 kΩ, con FI de 455 kHz, audio de hasta 5 kHz y m = 0.6. Hay capacitores de 1 nF, 10 nF y 100 nF. a) Calculá RC para cada uno. b) ¿Entre qué valores tiene que estar? c) ¿Cuál elegís? d) ¿Qué se oiría con los otros dos? || An envelope detector uses R = 10 kΩ, with a 455 kHz IF, audio up to 5 kHz and m = 0.6. There are 1 nF, 10 nF and 100 nF capacitors. a) Calculate RC for each. b) Between which values must it be? c) Which do you choose? d) What would be heard with the other two?
+S Constantes de tiempo. || Time constants. :: 10;\quad 100;\quad 1000\u{µs}
+S Límite inferior: el período de la portadora de FI. || Lower limit: the period of the IF carrier. :: T = \frac{1}{455\u{kHz}} = 2.2\u{µs}
+S Límite superior: la envolvente más rápida. || Upper limit: the fastest envelope. :: RC \le \frac{\sqrt{1 - m^2}}{2πf_m m} = \frac{0.8}{2π \cdot 5000 \cdot 0.6} = «l*1e6:1»\u{µs}
+S Solo 1 nF queda en el rango. || Only 1 nF is within range.
+S Con 10 y 100 nF la salida no puede seguir las bajadas de la envolvente: el audio agudo sale recortado en diagonal, y peor cuanto mayor el capacitor. || With 10 and 100 nF the output cannot follow the falling envelope: high-pitched audio suffers diagonal clipping, worse the larger the capacitor.
+A a) 10, 100 y 1000 µs; b) entre 2.2 y «l*1e6:1» µs; c) 1 nF; d) audio distorsionado. || a) 10, 100 and 1000 µs; b) between 2.2 and «l*1e6:1» µs; c) 1 nF; d) distorted audio.
+# 5 i Receptor completo de 1050 kHz || Complete 1050 kHz receiver
+K 5.9
+V pc=(2e-4)**2/50; pd=dbm(pc); pb=pd+dB(.08); po=pb+100
+Q Una emisora de 1050 kHz llega a la antena de 50 Ω con 200 µV eficaces de portadora y m = 0.4. El receptor tiene RF +20 dB, mezclador −7 dB, FI +50 dB, detector −3 dB y audio +40 dB, y el detector trabaja sobre las bandas laterales. Calculá a) el oscilador y la imagen, b) la potencia de portadora en dBm, c) la de las dos bandas laterales, d) la que llega al parlante. || A 1050 kHz station reaches the 50 Ω antenna with a 200 µV RMS carrier and m = 0.4. The receiver has RF +20 dB, mixer −7 dB, IF +50 dB, detector −3 dB and audio +40 dB, and the detector works on the sidebands. Calculate a) the oscillator and the image, b) the carrier power in dBm, c) that of both sidebands, d) the power that reaches the speaker.
+S Frecuencias. || Frequencies. :: 1050 + 455 = 1505\u{kHz};\quad 1050 + 910 = 1960\u{kHz}
+S Portadora. || Carrier. :: P_c = \frac{(200\u{µV})^2}{50} = 0.8\u{nW} = «pd:1»\u{dBm}
+S Bandas laterales: m²/2 = 0.08. || Sidebands: m²/2 = 0.08. :: «pd:1» + 10\log 0.08 = «pb:1»\u{dBm}
+S Ganancia total. || Total gain. :: 20 - 7 + 50 - 3 + 40 = 100\u{dB}
+S Salida. || Output. :: «pb:1» + 100 = «po:1»\u{dBm} = «w(po):2»\u{W}
+A a) 1505 y 1960 kHz; b) «pd:1» dBm; c) «pb:1» dBm; d) «po:1» dBm («w(po):2» W). || a) 1505 and 1960 kHz; b) «pd:1» dBm; c) «pb:1» dBm; d) «po:1» dBm («w(po):2» W).
+# 5 i Doble conversión para onda corta || Double conversion for short wave
+K 5.7
+Q Un receptor de onda corta sintoniza 9500 kHz. a) Con FI = 455 kHz, ¿dónde está la imagen y a qué porcentaje de la emisora? b) Con una primera FI de 10.7 MHz, calculá el oscilador (superior) y la imagen. c) La segunda FI es de 455 kHz: calculá el segundo oscilador (superior). d) ¿Para qué sirve cada una de las dos FI? || A short-wave receiver tunes 9500 kHz. a) With IF = 455 kHz, where is the image and how far from the station, as a percentage? b) With a first IF of 10.7 MHz, calculate the oscillator (high-side) and the image. c) The second IF is 455 kHz: calculate the second oscillator (high-side). d) What is each IF for?
+S Con una sola conversión. || With a single conversion. :: 9500 + 910 = 10410\u{kHz};\quad \frac{910}{9500} = «91/9.5:1»\%
+S Primera FI de 10.7 MHz. || First IF of 10.7 MHz. :: 9.5 + 10.7 = 20.2\u{MHz};\quad 9.5 + 21.4 = 30.9\u{MHz}
+S Segundo oscilador. || Second oscillator. :: 10700 + 455 = 11155\u{kHz}
+S La FI alta aleja la imagen, y la baja permite un filtro angosto para separar canales vecinos. || The high IF pushes the image away, and the low one allows a narrow filter to separate neighboring channels.
+A a) 10410 kHz, a solo «91/9.5:1» %; b) 20.2 y 30.9 MHz; c) 11155 kHz; d) la primera, para la imagen; la segunda, para la selectividad. || a) 10410 kHz, only «91/9.5:1» % away; b) 20.2 and 30.9 MHz; c) 11155 kHz; d) the first for the image; the second for selectivity.
+# 5 i Diseñar un receptor para aviones || Designing an aircraft receiver
+K 5.8
+Q La banda aérea usa AM entre 118 y 137 MHz. Se propone FI = 10.7 MHz con inyección superior. a) Calculá el rango del oscilador y el de las imágenes. b) ¿Puede caer una imagen dentro de la banda? c) ¿Cuál es la menor FI que lo garantiza? d) ¿Cuántos canales entran con separación de 25 kHz? ¿Y con 8.33 kHz? || The airband uses AM between 118 and 137 MHz. An IF of 10.7 MHz with high-side injection is proposed. a) Calculate the oscillator range and the image range. b) Can an image fall inside the band? c) What is the lowest IF that guarantees it does not? d) How many channels fit with 25 kHz spacing? And with 8.33 kHz?
+S Oscilador e imágenes. || Oscillator and images. :: 128.7 \text{ [[a|to]] } 147.7;\quad 139.4 \text{ [[a|to]] } 158.4\u{MHz}
+S La imagen más baja, 139.4 MHz, ya está fuera de la banda. || The lowest image, 139.4 MHz, is already outside the band.
+S La imagen está a 2FI, que debe superar el ancho de la banda. || The image is 2IF away, which must exceed the width of the band. :: 2f_{[[FI|IF]]} > 137 - 118 = 19 \Rightarrow f_{[[FI|IF]]} > 9.5\u{MHz}
+S Canales. || Channels. :: \frac{19000}{25} = 760;\quad \frac{19000}{8.33} \approx 2280
+A a) 128.7 a 147.7 y 139.4 a 158.4 MHz; b) no; c) 9.5 MHz; d) 760 y unos 2280. || a) 128.7 to 147.7 and 139.4 to 158.4 MHz; b) no; c) 9.5 MHz; d) 760 and about 2280.
+# 5 a El Q que hace falta || The Q that is needed
+K 5.10
+V x=2510/1600-1600/2510; q=sqrt(1e4-1)/x
+Q Se quiere rechazar la imagen 40 dB cuando la radio está en 1600 kHz (FI = 455 kHz). El circuito de RF rechaza $20\log\sqrt{1 + Q^2ρ^2}$, con $ρ = \frac{f_{img}}{f_o} - \frac{f_o}{f_{img}}$. a) Calculá ρ y el Q necesario. b) ¿Qué ancho de banda tiene ese circuito? ¿Deja pasar un canal de 10 kHz? c) ¿Qué rechazo daría el mismo Q en 600 kHz? d) ¿Y su ancho de banda ahí? ¿Qué problema aparece? || The image must be rejected by 40 dB when the radio is at 1600 kHz (IF = 455 kHz). The RF circuit rejects $20\log\sqrt{1 + Q^2ρ^2}$, with $ρ = \frac{f_{img}}{f_o} - \frac{f_o}{f_{img}}$. a) Calculate ρ and the Q needed. b) What bandwidth does that circuit have? Does it pass a 10 kHz channel? c) What rejection would the same Q give at 600 kHz? d) And its bandwidth there? What problem appears?
+V y=1510/600-600/1510
+S Factor ρ en 1600 kHz (imagen en 2510 kHz). || Factor ρ at 1600 kHz (image at 2510 kHz). :: ρ = \frac{2510}{1600} - \frac{1600}{2510} = «x:3»
+S 40 dB son 100 veces. || 40 dB is a factor of 100. :: Qρ \approx 100 \Rightarrow Q = \frac{100}{«x:3»} = «q:0»
+S Ancho de banda. || Bandwidth. :: \frac{1600}{«q:0»} = «1600/q:1»\u{kHz} > 10\u{kHz}
+S En 600 kHz (imagen en 1510 kHz). || At 600 kHz (image at 1510 kHz). :: ρ = «y:2» \Rightarrow «dBv(q*y):1»\u{dB}
+S Pero el ancho baja a la mitad del canal y recorta los agudos. || But the bandwidth falls to about half the channel and cuts the high notes. :: \frac{600}{«q:0»} = «600/q:1»\u{kHz}
+A a) «x:3» y Q = «q:0»; b) «1600/q:1» kHz, alcanza; c) «dBv(q*y):1» dB; d) «600/q:1» kHz: es demasiado angosto y se pierden agudos. || a) «x:3» and Q = «q:0»; b) «1600/q:1» kHz, which is enough; c) «dBv(q*y):1» dB; d) «600/q:1» kHz: it is too narrow and high notes are lost.
+# 5 a Alto o bajo nivel, con números || High or low level, with numbers
+K 5.5
+V h=12.5+6.25/.65; b=15/.35
+Q Se necesita una emisora con Pc = 10 kW y m = 1. Opción A, alto nivel: etapa final clase C con rendimiento 80 % y modulador de audio con rendimiento 65 %, que aporta toda la potencia de las bandas. Opción B, bajo nivel: etapa final lineal con rendimiento 35 %. a) Calculá la potencia total de salida. b) Calculá el consumo de cada opción. c) ¿Cuántos kWh por día se ahorran con la mejor? d) ¿Cuándo convendría igual la otra? || A station with Pc = 10 kW and m = 1 is needed. Option A, high level: a class C final stage with 80 % efficiency and an audio modulator with 65 % efficiency, which supplies all the sideband power. Option B, low level: a linear final stage with 35 % efficiency. a) Calculate the total output power. b) Calculate the consumption of each option. c) How many kWh per day does the better one save? d) When would the other one still be the right choice?
+S Salida: 10 kW de portadora y 5 kW de bandas. || Output: 10 kW of carrier and 5 kW of sidebands. :: P_t = 10 \cdot 1.5 = 15\u{kW}
+S A: la continua paga la portadora. || A: the DC supply pays for the carrier. :: \frac{10}{0.8} = 12.5\u{kW}
+S A: el modulador debe entregar las bandas divididas por 0.8. || A: the modulator must supply the sidebands divided by 0.8. :: \frac{5}{0.8} = 6.25\u{kW} \Rightarrow \frac{6.25}{0.65} = «6.25/.65:1»\u{kW}
+S Consumos. || Consumptions. :: A: 12.5 + «6.25/.65:1» = «h:1»\u{kW};\quad B: \frac{15}{0.35} = «b:1»\u{kW}
+S Ahorro diario. || Daily saving. :: («b:1» - «h:1») \cdot 24 = «(b-h)*24:0»\u{kWh}
+S La B conviene con potencias chicas o cuando la señal no es AM común, por ejemplo BLU: un amplificador lineal sirve para cualquier modulación. || B is better at low power or when the signal is not ordinary AM, for example SSB: a linear amplifier works with any modulation.
+A a) 15 kW; b) «h:1» y «b:1» kW; c) unos «(b-h)*24:0» kWh por día. || a) 15 kW; b) «h:1» and «b:1» kW; c) about «(b-h)*24:0» kWh per day.

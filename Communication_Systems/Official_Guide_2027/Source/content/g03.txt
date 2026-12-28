@@ -1,0 +1,88 @@
+# 3 b Otra pantalla de osciloscopio || Another oscilloscope screen
+K 3.6
+V m=.5; pc=2.56; pb=m*m/4*pc; pt=pc+2*pb
+Q La señal AM de la figura está sobre 50 Ω; la portadora es de 800 kHz y el tono, de 2 kHz. a) Calculá Ac, m y las tres frecuencias. b) Calculá la potencia de la portadora, la de cada banda, la total y el rendimiento. || The AM signal in the figure is across 50 Ω; the carrier is 800 kHz and the tone 2 kHz. a) Calculate Ac, m and the three frequencies. b) Calculate the carrier power, the power of each sideband, the total and the efficiency.
+F am_env(L, 24, 8)
+S Portadora e índice. || Carrier and index. :: A_c = \frac{24 + 8}{2} = 16\u{V};\quad m = \frac{24 - 8}{24 + 8} = 0.5
+S Frecuencias. || Frequencies. :: 798;\quad 800;\quad 802\u{kHz}
+S Potencias. || Powers. :: P_c = \frac{16^2}{2 \cdot 50} = 2.56\u{W};\quad P_{BL} = \frac{0.5^2}{4} \cdot 2.56 = 0.16\u{W}
+S Total y rendimiento. || Total and efficiency. :: P_t = 2.88\u{W};\quad η = \frac{0.32}{2.88} = «100*2*pb/pt:1»\%
+A a) 16 V; 0.5; 798, 800 y 802 kHz; b) 2.56 W, 0.16 W por banda, 2.88 W y «100*2*pb/pt:1» %. || a) 16 V; 0.5; 798, 800 and 802 kHz; b) 2.56 W, 0.16 W per sideband, 2.88 W and «100*2*pb/pt:1» %.
+# 3 b Subir el volumen || Turning up the volume
+K 3.5
+Q Una señal tiene Ac = 10 V y m = 0.4. a) Calculá Vmáx y Vmín y dibujá la envolvente. b) Se sube el audio un 50 %: calculá los nuevos valores. c) ¿Cuántas veces se puede aumentar el audio original antes de sobremodular? Expresalo también en dB. || A signal has Ac = 10 V and m = 0.4. a) Calculate Vmax and Vmin and draw the envelope. b) The audio is raised by 50 %: calculate the new values. c) By what factor can the original audio be raised before overmodulating? Express it in dB as well.
+S Extremos de la envolvente. || Limits of the envelope. :: V_{\max} = 10(1 + 0.4) = 14\u{V};\quad V_{\min} = 6\u{V}
+S El índice es proporcional al audio. || The index is proportional to the audio. :: m = 0.4 \cdot 1.5 = 0.6 \Rightarrow 16 \text{ [[y|and]] } 4\u{V}
+S Hasta m = 1. || Up to m = 1. :: \frac{1}{0.4} = 2.5;\quad 20\log 2.5 = «dBv(2.5):1»\u{dB}
+A a) 14 y 6 V; b) 16 y 4 V; c) 2.5 veces («dBv(2.5):1» dB). || a) 14 and 6 V; b) 16 and 4 V; c) 2.5 times («dBv(2.5):1» dB).
+# 3 b El analizador mide en dBm || The analyzer reads in dBm
+K 3.7
+Q Un analizador muestra la portadora en 40 dBm y cada banda lateral en 30 dBm. a) Pasá todo a watts y calculá la potencia total. b) ¿Cuánto vale m? c) ¿Cuántos dB por debajo de la portadora quedarían las bandas con m = 1? || An analyzer shows the carrier at 40 dBm and each sideband at 30 dBm. a) Convert everything to watts and calculate the total power. b) What is m? c) How many dB below the carrier would the sidebands be with m = 1?
+S En watts. || In watts. :: P_c = 10\u{W};\quad P_{BL} = 1\u{W};\quad P_t = 12\u{W}
+S Cada banda lleva m²/4 de la portadora. || Each sideband carries m²/4 of the carrier. :: \frac{m^2}{4} = \frac{1}{10} \Rightarrow m = \sqrt{0.4} = «sqrt(.4):2»
+S Con m = 1. || With m = 1. :: 10\log\frac{1}{4} = -6\u{dB}
+A a) 12 W; b) «sqrt(.4):2»; c) 6 dB. || a) 12 W; b) «sqrt(.4):2»; c) 6 dB.
+# 3 b Vecinas que se pisan || Neighbors that overlap
+K 3.10
+Q Dos emisoras cercanas transmiten en 790 y 800 kHz, las dos con audio de hasta 6 kHz. a) ¿Qué frecuencias ocupa cada una? b) ¿Cuántos kilohertz se superponen? c) ¿Cuál es el audio máximo para que no se pisen? d) ¿Por qué el Estado no asigna canales vecinos en la misma ciudad? || Two nearby stations transmit at 790 and 800 kHz, both with audio up to 6 kHz. a) Which frequencies does each one take up? b) How many kilohertz overlap? c) What is the highest audio frequency that avoids overlap? d) Why does the State not assign neighboring channels in the same city?
+S Cada una ocupa fc ± 6 kHz. || Each takes up fc ± 6 kHz. :: 784 \text{ [[a|to]] } 796;\quad 794 \text{ [[a|to]] } 806\u{kHz}
+S Superposición. || Overlap. :: 796 - 794 = 2\u{kHz}
+S La separación se reparte entre las dos. || The spacing is shared between the two. :: f_m = \frac{10}{2} = 5\u{kHz}
+S Porque los filtros de los receptores no son ideales y la emisora vecina, si es fuerte, se escucharía de fondo. || Because receiver filters are not ideal and a strong neighboring station would be heard in the background.
+A a) 784 a 796 y 794 a 806 kHz; b) 2 kHz; c) 5 kHz. || a) 784 to 796 and 794 to 806 kHz; b) 2 kHz; c) 5 kHz.
+# 3 i Corregir una sobremodulación || Fixing an overmodulation
+K 3.5
+Q Una portadora de 20 V se modula con un tono de 30 V. a) Calculá m y el valor más bajo que tendría 1 + m·cos. ¿Qué le pasa a la envolvente? b) ¿Cuántos dB hay que bajar el audio para llegar a m = 1? c) ¿Y para trabajar con m = 0.85, que deja margen? || A 20 V carrier is modulated by a 30 V tone. a) Calculate m and the lowest value of 1 + m·cos. What happens to the envelope? b) By how many dB must the audio be lowered to reach m = 1? c) And to work at m = 0.85, which leaves some margin?
+S Índice. || Index. :: m = \frac{30}{20} = 1.5
+S El mínimo es negativo: la envolvente rebota en cero y deja de copiar el mensaje. || The minimum is negative: the envelope bounces off zero and stops copying the message. :: 1 - 1.5 = -0.5
+S Hasta m = 1. || Down to m = 1. :: 20\log\frac{1}{1.5} = «dBv(1/1.5):1»\u{dB}
+S Hasta m = 0.85. || Down to m = 0.85. :: 20\log\frac{0.85}{1.5} = «dBv(.85/1.5):1»\u{dB}
+A a) 1.5 y −0.5: hay sobremodulación; b) «-dBv(1/1.5):1» dB; c) «-dBv(.85/1.5):1» dB. || a) 1.5 and −0.5: it is overmodulated; b) «-dBv(1/1.5):1» dB; c) «-dBv(.85/1.5):1» dB.
+# 3 i El transmisor tiene un tope || The transmitter has a ceiling
+K 3.4
+V p=4000/2.56
+Q Un amplificador admite como máximo 4 kW en el pico de la envolvente, donde $P_{\max} = P_c(1 + m)^2$. a) ¿Qué portadora puede dar con m = 1? b) ¿Y con m = 0.6? c) Compará la potencia de las dos bandas laterales en los dos casos. ¿Qué conviene para que se escuche mejor? || An amplifier can handle at most 4 kW at the peak of the envelope, where $P_{\max} = P_c(1 + m)^2$. a) What carrier can it deliver with m = 1? b) And with m = 0.6? c) Compare the power of both sidebands in the two cases. Which is better for good reception?
+S Con m = 1 el pico es 4 veces la portadora. || With m = 1 the peak is 4 times the carrier. :: P_c = \frac{4000}{2^2} = 1000\u{W}
+S Con m = 0.6. || With m = 0.6. :: P_c = \frac{4000}{1.6^2} = «p:0»\u{W}
+S Bandas laterales: m²/2 de la portadora. || Sidebands: m²/2 of the carrier. :: 0.5 \cdot 1000 = 500\u{W};\quad 0.18 \cdot «p:0» = «p*.18:0»\u{W}
+S El audio está en las bandas, así que conviene menos portadora y más modulación. || The audio is in the sidebands, so less carrier and more modulation is better.
+A a) 1 kW; b) «p/1000:2» kW; c) 500 W contra «p*.18:0» W: conviene m = 1. || a) 1 kW; b) «p/1000:2» kW; c) 500 W against «p*.18:0» W: m = 1 is better.
+# 3 i Cinco rayas || Five lines
+K 3.9
+V mt=sqrt(.2)
+Q El espectro de la figura está medido sobre 50 Ω. a) ¿Cuántos tonos modulan y de qué frecuencia? b) Calculá el índice de cada uno y el total. c) Calculá el ancho de banda y la potencia total. d) Escribí la señal. || The spectrum in the figure was measured across 50 Ω. a) How many tones are modulating and at what frequencies? b) Calculate the index of each one and the total. c) Calculate the bandwidth and the total power. d) Write the signal.
+F spec(L, [(946,2),(948,4),(950,20),(952,4),(954,2)])
+S Hay dos pares de rayas, a 2 y 4 kHz de la portadora. || There are two pairs of lines, 2 and 4 kHz away from the carrier.
+S Cada raya vale mAc/2. || Each line is mAc/2. :: m_1 = \frac{2 \cdot 4}{20} = 0.4;\quad m_2 = \frac{2 \cdot 2}{20} = 0.2
+S Índice total. || Total index. :: m_t = \sqrt{0.4^2 + 0.2^2} = «mt:2»
+S Ancho de banda y potencia. || Bandwidth and power. :: BW = 2 \cdot 4 = 8\u{kHz};\quad P_t = \frac{20^2}{100}\left(1 + \frac{0.2}{2}\right) = 4.4\u{W}
+S La señal. || The signal. :: s(t) = 20[1 + 0.4\cos(2π2000t) + 0.2\cos(2π4000t)]\cos(2π \cdot 950 \cdot 10^3 t)
+A a) dos: 2 y 4 kHz; b) 0.4, 0.2 y «mt:2»; c) 8 kHz y 4.4 W. || a) two: 2 and 4 kHz; b) 0.4, 0.2 and «mt:2»; c) 8 kHz and 4.4 W.
+# 3 i El amperímetro sube un 12 % || The ammeter rises by 12 %
+K 3.8
+V m=sqrt(2*(1.12**2-1))
+Q Al modular con un tono, la corriente de antena de una emisora de 5 kW sube un 12 %. a) ¿Cuánto vale m? b) ¿Qué porcentaje sube la potencia? c) ¿Cuántos watts hay en cada banda? d) El operador lee una suba del 30 %: ¿es posible sin sobremodular? || When modulating with a tone, the antenna current of a 5 kW station rises by 12 %. a) What is m? b) By what percentage does the power rise? c) How many watts are there in each sideband? d) The operator reads a 30 % rise: is it possible without overmodulating?
+S La potencia va con el cuadrado de la corriente. || Power goes with the square of the current. :: \left(\frac{I_t}{I_c}\right)^2 = 1.12^2 = «1.12**2:3» = 1 + \frac{m^2}{2}
+S Despejo m. || Solve for m. :: m = \sqrt{2 \cdot «1.12**2-1:3»} = «m:2»
+S El aumento de potencia se reparte entre las dos bandas. || The power increase is shared by the two sidebands. :: P_{BL} = \frac{5000 \cdot «1.12**2-1:3»}{2} = «2500*(1.12**2-1):0»\u{W}
+S Con m = 1 la corriente sube como máximo √1.5. || With m = 1 the current rises at most by √1.5. :: \sqrt{1.5} = «sqrt(1.5):3» \Rightarrow 22.5\%
+A a) «m:2»; b) «100*(1.12**2-1):1» %; c) «2500*(1.12**2-1):0» W; d) no, el máximo es 22.5 %. || a) «m:2»; b) «100*(1.12**2-1):1» %; c) «2500*(1.12**2-1):0» W; d) no, the maximum is 22.5 %.
+# 3 a Diseñar un modulador con un diodo || Designing a diode modulator
+K 3.11
+Q Un elemento con $y = 2x + 0.5x^2$ recibe $x = 4\cos(2πf_ct) + 1\cos(2πf_mt)$ con fc = 1 MHz y fm = 5 kHz. a) ¿Qué amplitud tienen la portadora y las bandas laterales a la salida? b) ¿Cuánto vale m? c) Elegí la frecuencia central, el ancho de banda y el Q del filtro. d) ¿Qué otras frecuencias elimina ese filtro? || An element with $y = 2x + 0.5x^2$ receives $x = 4\cos(2πf_ct) + 1\cos(2πf_mt)$ with fc = 1 MHz and fm = 5 kHz. a) What amplitude do the carrier and the sidebands have at the output? b) What is m? c) Choose the center frequency, bandwidth and Q of the filter. d) Which other frequencies does that filter remove?
+S La portadora sale del término lineal. || The carrier comes from the linear term. :: 2 \cdot 4 = 8\u{V}
+S Las bandas salen del doble producto. || The sidebands come from the cross product. :: 0.5 \cdot 2 \cdot 4 \cdot 1 = 4 \Rightarrow 2\u{V} \text{ [[cada una|each]]}
+S Índice. || Index. :: m = \frac{2 \cdot 2}{8} = 0.5
+S El filtro tiene que dejar pasar de 995 a 1005 kHz. || The filter must pass 995 to 1005 kHz. :: BW = 10\u{kHz};\quad Q = \frac{1000}{10} = 100
+S Elimina la continua, 5 kHz, 10 kHz y 2 MHz, que están muy lejos. || It removes DC, 5 kHz, 10 kHz and 2 MHz, which are very far away.
+A a) 8 V y 2 V; b) 0.5; c) 1 MHz, 10 kHz (o un poco más) y Q ≤ 100; d) continua, 5 kHz, 10 kHz y 2 MHz. || a) 8 V and 2 V; b) 0.5; c) 1 MHz, 10 kHz (or slightly more) and Q ≤ 100; d) DC, 5 kHz, 10 kHz and 2 MHz.
+# 3 a La factura de luz de la emisora || The station's power bill
+K 3.4
+V a=.6*11.25+.4*10; b=.6*11.25+.4*5
+Q Una emisora con Pc = 10 kW transmite música con m = 0.5 el 60 % del tiempo; el resto son pausas sin audio. El transmisor tiene un rendimiento del 70 %. a) ¿Cuál es la potencia media que sale? b) ¿Cuánto consume de la red? c) Un sistema baja la portadora 3 dB en las pausas: ¿cuántos kWh se ahorran por día? d) ¿Qué notaría el oyente? || A station with Pc = 10 kW transmits music with m = 0.5 for 60 % of the time; the rest is pauses without audio. The transmitter is 70 % efficient. a) What is the average output power? b) How much does it draw from the grid? c) A system lowers the carrier by 3 dB during pauses: how many kWh are saved per day? d) What would the listener notice?
+S Con música. || With music. :: P_t = 10\left(1 + \frac{0.5^2}{2}\right) = 11.25\u{kW}
+S Promedio y consumo. || Average and consumption. :: 0.6 \cdot 11.25 + 0.4 \cdot 10 = «a:2»\u{kW};\quad \frac{«a:2»}{0.7} = «a/.7:1»\u{kW}
+S Con la portadora a la mitad en las pausas. || With half the carrier during pauses. :: 0.6 \cdot 11.25 + 0.4 \cdot 5 = «b:2»\u{kW};\quad \frac{«b:2»}{0.7} = «b/.7:1»\u{kW}
+S Ahorro diario. || Daily saving. :: \frac{«a:2» - «b:2»}{0.7} \cdot 24 = «2/.7*24:0»\u{kWh}
+S Casi nada: en la pausa no hay audio y el control automático de ganancia del receptor compensa los 3 dB. Con señal débil se oiría un poco más de ruido. || Hardly anything: there is no audio in a pause and the receiver's automatic gain control makes up for the 3 dB. With a weak signal, slightly more noise would be heard.
+A a) «a:2» kW; b) «a/.7:1» kW; c) unos «2/.7*24:0» kWh por día. || a) «a:2» kW; b) «a/.7:1» kW; c) about «2/.7*24:0» kWh per day.

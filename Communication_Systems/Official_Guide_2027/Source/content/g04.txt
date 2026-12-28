@@ -1,0 +1,82 @@
+# 4 b Tres espectros para el mismo mensaje || Three spectra for the same message
+K 4.1
+Q Un mensaje va de 200 a 4500 Hz y la portadora es de 7100 kHz. Dibujá e indicá qué frecuencias ocupa en a) AM completa, b) DBL-PS y c) BLU inferior. d) ¿Cuántas conversaciones de cada tipo entran en 45 kHz? || A message goes from 200 to 4500 Hz and the carrier is 7100 kHz. Draw and state which frequencies it takes up in a) full AM, b) DSB-SC and c) lower-sideband SSB. d) How many conversations of each type fit in 45 kHz?
+S AM y DBL-PS ocupan lo mismo; la AM tiene además la raya de la portadora. || AM and DSB-SC take up the same; AM also has the carrier line. :: 7095.5 \text{ [[a|to]] } 7104.5\u{kHz} \Rightarrow 9\u{kHz}
+S La banda inferior va de fc − 4.5 a fc − 0.2. || The lower sideband goes from fc − 4.5 to fc − 0.2. :: 7095.5 \text{ [[a|to]] } 7099.8\u{kHz} \Rightarrow 4.3\u{kHz}
+S Cantidad en 45 kHz. || Number in 45 kHz. :: \frac{45}{9} = 5;\quad \frac{45}{4.3} = «45/4.3:1» \Rightarrow 10
+A a) y b) 7095.5 a 7104.5 kHz (9 kHz); c) 7095.5 a 7099.8 kHz (4.3 kHz); d) 5, 5 y 10. || a) and b) 7095.5 to 7104.5 kHz (9 kHz); c) 7095.5 to 7099.8 kHz (4.3 kHz); d) 5, 5 and 10.
+# 4 b Falta la raya del medio || The middle line is missing
+K 4.2
+Q El espectro de la figura está medido sobre 50 Ω. a) ¿Qué modulación es? b) Hallá fc y fm. c) Escribí la señal. d) Calculá la potencia. e) ¿Cuántas veces por milisegundo se hace cero la envolvente? || The spectrum in the figure was measured across 50 Ω. a) Which modulation is it? b) Find fc and fm. c) Write the signal. d) Calculate the power. e) How many times per millisecond does the envelope reach zero?
+F spec(L, [(495,8),(505,8)])
+S Dos rayas iguales sin portadora en el medio: DBL-PS con un tono. || Two equal lines with no carrier in the middle: DSB-SC with one tone. :: f_c = \frac{495 + 505}{2} = 500\u{kHz};\quad f_m = 5\u{kHz}
+S Cada raya es la mitad de la amplitud total. || Each line is half of the total amplitude. :: s(t) = 16\cos(2π5000t)\cos(2π \cdot 500 \cdot 10^3 t)
+S Potencia de las dos rayas. || Power of the two lines. :: P = 2 \cdot \frac{8^2}{2 \cdot 50} = 1.28\u{W}
+S El mensaje pasa por cero dos veces por ciclo. || The message crosses zero twice per cycle. :: 5 \cdot 2 = 10 \text{ [[ceros por ms|zeros per ms]]}
+A a) DBL-PS; b) 500 y 5 kHz; d) 1.28 W; e) 10 veces. || a) DSB-SC; b) 500 and 5 kHz; d) 1.28 W; e) 10 times.
+# 4 b Medir el error de fase || Measuring the phase error
+K 4.5
+V t=deg(atan(.6/.8))
+Q El audio de un detector sincrónico de DBL-PS mide 2 V con la fase bien ajustada y 1.6 V después de unas horas. a) ¿Cuántos grados se corrió el oscilador? b) ¿Cuántos dB bajó el audio? c) ¿Con qué error el audio cae a la mitad? || The audio of a DSB-SC synchronous detector measures 2 V with the phase properly set and 1.6 V a few hours later. a) By how many degrees has the oscillator drifted? b) By how many dB has the audio dropped? c) What error halves the audio?
+S El audio es proporcional a cos θ. || The audio is proportional to cos θ. :: \cos θ = \frac{1.6}{2} = 0.8 \Rightarrow θ = «t:1»°
+S En dB. || In dB. :: 20\log 0.8 = «dBv(.8):1»\u{dB}
+S A la mitad. || To half. :: \cos θ = 0.5 \Rightarrow θ = 60°
+A a) «t:1»°; b) «-dBv(.8):1» dB; c) 60°. || a) «t:1»°; b) «-dBv(.8):1» dB; c) 60°.
+# 4 b ¿Diodo o detector sincrónico? || Diode or synchronous detector?
+K 4.4
+Q Decí si cada señal se puede recuperar bien con un detector de envolvente, con uno sincrónico, o con los dos, y justificá: a) AM completa con m = 0.8; b) AM completa con m = 1.3; c) DBL-PS; d) BLU de voz; e) BLU a la que se le agrega en el receptor una portadora muy grande. || State whether each signal can be properly recovered with an envelope detector, with a synchronous one, or with both, and justify: a) full AM with m = 0.8; b) full AM with m = 1.3; c) DSB-SC; d) voice SSB; e) SSB with a very large carrier added at the receiver.
+S a) La envolvente copia el mensaje: sirven los dos. || a) The envelope copies the message: both work.
+S b) La envolvente está recortada, pero multiplicar por la portadora sigue dando el mensaje: solo el sincrónico. || b) The envelope is clipped, but multiplying by the carrier still gives the message: only the synchronous one.
+S c) La envolvente es el mensaje rectificado: solo el sincrónico. || c) The envelope is the rectified message: only the synchronous one.
+S d) La envolvente no se parece a la voz: solo el sincrónico. || d) The envelope does not resemble the voice: only the synchronous one.
+S e) Con una portadora grande la suma se parece a una AM de índice chico: sirven los dos. || e) With a large carrier the sum resembles AM with a small index: both work.
+A a) los dos; b), c) y d) solo el sincrónico; e) los dos, con poca distorsión. || a) both; b), c) and d) only the synchronous one; e) both, with little distortion.
+# 4 i El mismo pico, distinta potencia útil || Same peak, different useful power
+K 4.7
+Q Un amplificador admite 40 V de pico sobre 50 Ω. Se lo usa con un tono hasta ese límite en a) AM con m = 1, b) DBL-PS y c) BLU. Calculá en cada caso la potencia que lleva una banda lateral y comparala con la de BLU en dB. || An amplifier can handle a 40 V peak across 50 Ω. It is driven with one tone up to that limit in a) AM with m = 1, b) DSB-SC and c) SSB. In each case calculate the power carried by one sideband and compare it with SSB in dB.
+S AM: el pico es 2Ac, así que Ac = 20 V y cada banda mide 10 V. || AM: the peak is 2Ac, so Ac = 20 V and each sideband is 10 V. :: P = \frac{10^2}{100} = 1\u{W}
+S DBL-PS: las dos rayas suman 40 V, o sea 20 V cada una. || DSB-SC: the two lines add up to 40 V, that is, 20 V each. :: P = \frac{20^2}{100} = 4\u{W}
+S BLU: una sola raya de 40 V. || SSB: a single 40 V line. :: P = \frac{40^2}{100} = 16\u{W}
+S Comparación. || Comparison. :: 10\log\frac{1}{16} = -12\u{dB};\quad 10\log\frac{4}{16} = -6\u{dB}
+A 1 W, 4 W y 16 W: la AM queda 12 dB abajo y la DBL-PS, 6 dB. || 1 W, 4 W and 16 W: AM is 12 dB below and DSB-SC 6 dB below.
+# 4 i Doce llamadas en un cable || Twelve calls on one cable
+K 4.8
+Q Un sistema telefónico manda 12 llamadas de 300 a 3400 Hz en BLU superior, con portadoras de 60, 64, 68… kHz. a) ¿Qué frecuencias ocupa la tercera? b) ¿Qué separación queda entre la tercera y la cuarta? c) ¿Qué ancho de banda ocupan las doce, contando 4 kHz por canal? d) ¿Cuánto ocuparían en DBL-PS con 8 kHz por canal? || A telephone system sends 12 calls of 300 to 3400 Hz in upper-sideband SSB, with carriers at 60, 64, 68… kHz. a) Which frequencies does the third one take up? b) What gap is left between the third and the fourth? c) What bandwidth do all twelve take up, at 4 kHz per channel? d) How much would they take up in DSB-SC at 8 kHz per channel?
+S La tercera usa la portadora de 68 kHz. || The third uses the 68 kHz carrier. :: 68.3 \text{ [[a|to]] } 71.4\u{kHz}
+S La cuarta empieza en 72.3 kHz. || The fourth starts at 72.3 kHz. :: 72.3 - 71.4 = 0.9\u{kHz}
+S Doce canales. || Twelve channels. :: 12 \cdot 4 = 48\u{kHz};\quad 12 \cdot 8 = 96\u{kHz}
+A a) 68.3 a 71.4 kHz; b) 900 Hz; c) 48 kHz; d) 96 kHz. || a) 68.3 to 71.4 kHz; b) 900 Hz; c) 48 kHz; d) 96 kHz.
+# 4 i Un oscilador que se corre || An oscillator that drifts
+K 4.6
+Q El oscilador de un receptor queda corrido 2 Hz. a) En DBL-PS, ¿qué se escucha con un tono de 440 Hz y cuántas veces por segundo desaparece? b) En BLU superior, con el oscilador 2 Hz por debajo, ¿qué tono se escucha? c) ¿Y en BLU si el corrimiento fuera de 50 Hz? d) ¿En cuál de los dos sistemas molesta más un error de 2 Hz? || A receiver's oscillator is off by 2 Hz. a) In DSB-SC, what is heard with a 440 Hz tone and how many times per second does it vanish? b) In upper-sideband SSB, with the oscillator 2 Hz low, which tone is heard? c) And in SSB if the offset were 50 Hz? d) In which of the two systems is a 2 Hz error more annoying?
+S En DBL-PS el volumen queda multiplicado por cos(2π2t). || In DSB-SC the volume is multiplied by cos(2π2t). :: v(t) = \frac{1}{2}m(t)\cos(2π \cdot 2t)
+S Un coseno pasa por cero dos veces por ciclo. || A cosine crosses zero twice per cycle. :: 2 \cdot 2 = 4 \text{ [[veces por segundo|times per second]]}
+S En BLU todos los tonos se corren lo mismo. || In SSB all tones shift by the same amount. :: 442\u{Hz};\quad 490\u{Hz}
+S 2 Hz en BLU casi no se notan; en DBL-PS el sonido entra y sale. || 2 Hz in SSB is barely noticeable; in DSB-SC the sound comes and goes.
+A a) 440 Hz que desaparece 4 veces por segundo; b) 442 Hz; c) 490 Hz, casi dos semitonos más agudo; d) en DBL-PS. || a) 440 Hz that vanishes 4 times per second; b) 442 Hz; c) 490 Hz, almost two semitones higher; d) in DSB-SC.
+# 4 i BLU en dos pasos || SSB in two steps
+K 4.8
+Q Una voz de 300 a 3400 Hz se pasa a BLU superior con una portadora de 100 kHz. Después se mezcla con 7000 kHz. a) ¿Qué frecuencias ocupa después del primer filtro? b) ¿Qué dos bandas salen del mezclador? c) ¿Cuántos kilohertz hay entre ellas? d) Compará la dificultad del segundo filtro con la de filtrar directamente en 7100 kHz. || A 300 to 3400 Hz voice is converted to upper-sideband SSB with a 100 kHz carrier. It is then mixed with 7000 kHz. a) Which frequencies does it take up after the first filter? b) Which two bands leave the mixer? c) How many kilohertz are there between them? d) Compare the difficulty of the second filter with filtering directly at 7100 kHz.
+S Banda superior de 100 kHz. || Upper sideband of 100 kHz. :: 100.3 \text{ [[a|to]] } 103.4\u{kHz}
+S Suma y diferencia. || Sum and difference. :: 7100.3 \text{ [[a|to]] } 7103.4;\quad 6896.6 \text{ [[a|to]] } 6899.7\u{kHz}
+S Separación. || Gap. :: 7100.3 - 6899.7 = 200.6\u{kHz} \Rightarrow \frac{200.6}{7100} = 2.8\%
+S En directo habría solo 600 Hz entre bandas. || Directly, there would be only 600 Hz between sidebands. :: \frac{0.6}{7100} = 0.0085\%
+A a) 100.3 a 103.4 kHz; b) 7100.3 a 7103.4 y 6896.6 a 6899.7 kHz; c) 200.6 kHz; d) hay más de 300 veces más lugar para que el filtro caiga. || a) 100.3 to 103.4 kHz; b) 7100.3 to 7103.4 and 6896.6 to 6899.7 kHz; c) 200.6 kHz; d) there is over 300 times more room for the filter to roll off.
+# 4 a Dos mensajes en la misma frecuencia || Two messages on the same frequency
+K 4.10
+Q Se transmite $s(t) = m_1(t)\cos(2πf_ct) + m_2(t)\sin(2πf_ct)$. a) Demostrá que multiplicando por $\cos(2πf_ct)$ y filtrando sale solo m₁. b) Si el oscilador tiene un error de fase θ sale $\frac{1}{2}[m_1\cos θ - m_2\sin θ]$: ¿cuántos dB por debajo queda m₂ con θ = 10°? c) ¿Qué error máximo se admite para que quede 30 dB abajo? || The signal $s(t) = m_1(t)\cos(2πf_ct) + m_2(t)\sin(2πf_ct)$ is transmitted. a) Prove that multiplying by $\cos(2πf_ct)$ and filtering gives only m₁. b) If the oscillator has a phase error θ the output is $\frac{1}{2}[m_1\cos θ - m_2\sin θ]$: how many dB below is m₂ with θ = 10°? c) What is the largest error that keeps it 30 dB below?
+V r=tan(rad(10)); tm=deg(atan(10**-1.5))
+S cos² da un medio más una componente en 2fc. || cos² gives one half plus a component at 2fc. :: m_1\cos^2(2πf_ct) = \frac{m_1}{2} + \frac{m_1}{2}\cos(4πf_ct)
+S sen · cos solo da una componente en 2fc: el filtro la borra. || sin · cos gives only a component at 2fc: the filter removes it. :: m_2\sin(2πf_ct)\cos(2πf_ct) = \frac{m_2}{2}\sin(4πf_ct)
+S Con error de fase, la mezcla es tan θ. || With a phase error, the crosstalk is tan θ. :: 20\log(\tan 10°) = «dBv(r):1»\u{dB}
+S Para 30 dB. || For 30 dB. :: \tan θ = 10^{-30/20} = 0.0316 \Rightarrow θ = «tm:1»°
+A b) «-dBv(r):1» dB; c) «tm:1»°. Por eso los receptores necesitan recuperar muy bien la fase. Esta idea vuelve en el capítulo 10 con el nombre IQ. || b) «-dBv(r):1» dB; c) «tm:1»°. This is why receivers must recover the phase very accurately. The idea returns in chapter 10 under the name IQ.
+# 4 a La batería del velero || The sailboat's battery
+K 4.7
+Q Un velero tiene una batería de 12 V y 50 Ah. Puede usar un equipo de AM con Pc = 100 W y m = 1 o uno de BLU que da 25 W en su única banda. Los dos transmisores tienen un rendimiento del 60 %. a) ¿Cuánta potencia lleva una banda lateral de la AM? b) ¿Cuánto consume cada uno? c) ¿Cuántas horas de transmisión da la batería? d) ¿Qué ventaja y qué desventaja tiene la BLU? || A sailboat has a 12 V, 50 Ah battery. It can use an AM set with Pc = 100 W and m = 1 or an SSB set that delivers 25 W in its single sideband. Both transmitters are 60 % efficient. a) How much power does one AM sideband carry? b) How much does each set consume? c) How many hours of transmission does the battery give? d) What advantage and what disadvantage does SSB have?
+S Cada banda de la AM lleva un cuarto de la portadora: lo mismo que la BLU. || Each AM sideband carries a quarter of the carrier: the same as the SSB. :: \frac{100}{4} = 25\u{W}
+S Consumo. || Consumption. :: \frac{150}{0.6} = 250\u{W};\quad \frac{25}{0.6} = «25/.6:1»\u{W}
+S Energía de la batería. || Battery energy. :: 12 \cdot 50 = 600\u{Wh}
+S Duración. || Duration. :: \frac{600}{250} = 2.4\u{h};\quad \frac{600}{«25/.6:1»} = «600*.6/25:1»\u{h}
+S La BLU rinde 6 veces más y ocupa la mitad; a cambio necesita un oscilador muy estable en el receptor. || SSB lasts 6 times longer and takes up half the bandwidth; in exchange the receiver needs a very stable oscillator.
+A a) 25 W; b) 250 y «25/.6:1» W; c) 2.4 y «600*.6/25:1» h. || a) 25 W; b) 250 and «25/.6:1» W; c) 2.4 and «600*.6/25:1» h.

@@ -12,7 +12,7 @@ Apuntes de clase, trabajos prácticos, guías de laboratorio, ejercicios y resol
 
 | Proyecto | Descripción | Herramientas |
 | :--- | :--- | :--- |
-| [Guía oficial 2027](Communication_Systems/Official_Guide_2027/README_ESP.md) | Curso completo en diez capítulos: teoría interactiva con animaciones, 105 ejercicios con respuestas y resoluciones, presentaciones y resúmenes docentes | HTML, PowerPoint, Word, PDF |
+| [Guía oficial 2027](Communication_Systems/Official_Guide_2027/README_ESP.md) | Curso completo en diez capítulos: teoría interactiva con animaciones, 105 ejercicios con respuestas y resoluciones, otros 95 para trabajo grupal, presentaciones y resúmenes docentes | HTML, PowerPoint, Word, PDF |
 | [Evaluaciones 2026](Communication_Systems/Assessments_2026/README_ESP.md) | Índice de los exámenes y trabajos prácticos de 2026, con resoluciones | Word, PDF |
 | [Apuntes de clase 2026](Communication_Systems/Class_Notes_2026/README_ESP.md) | Teoría, ejemplos resueltos y ejercicios de todo el curso, clase por clase | Word, PDF |
 | [Apuntes de teoría](Communication_Systems/Theory_Notes/README_ESP.md) | Señales, ruido, antenas, AM, BLU, FM y transistores, de Adrián Darío Rosa | PDF |

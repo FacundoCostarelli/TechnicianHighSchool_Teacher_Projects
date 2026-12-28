@@ -12,7 +12,7 @@ Class notes, assignments, laboratory guides, exercises and solutions used as an 
 
 | Project | Description | Tools |
 | :--- | :--- | :--- |
-| [Official guide 2027](Communication_Systems/Official_Guide_2027/README_ENG.md) | Full course in ten chapters: interactive theory with animations, 105 exercises with answers and solutions, slides and teacher summaries | HTML, PowerPoint, Word, PDF |
+| [Official guide 2027](Communication_Systems/Official_Guide_2027/README_ENG.md) | Full course in ten chapters: interactive theory with animations, 105 exercises with answers and solutions, 95 more for group work, slides and teacher summaries | HTML, PowerPoint, Word, PDF |
 | [Assessments 2026](Communication_Systems/Assessments_2026/README_ENG.md) | Index of the 2026 exams and assignments, with solutions | Word, PDF |
 | [Class notes 2026](Communication_Systems/Class_Notes_2026/README_ENG.md) | Theory, solved examples and exercises of the whole course, class by class | Word, PDF |
 | [Theory notes](Communication_Systems/Theory_Notes/README_ENG.md) | Signals, noise, antennas, AM, SSB, FM and transistors, by Adrián Darío Rosa | PDF |
