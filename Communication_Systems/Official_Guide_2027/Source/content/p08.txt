@@ -1,0 +1,71 @@
+% Clase 1: muestrear || Class 1: sampling
+= cover Convertir una voz en unos y ceros || Turning a voice into ones and zeros
+N Capítulo de 7 clases. Arranca la segunda mitad del año. || A 7-class chapter. The second half of the year starts.
+= ask Para arrancar || To start with
+Q En las películas, las ruedas de los autos a veces parecen girar al revés. ¿Qué está pasando? || In movies, car wheels sometimes seem to spin backwards. What is going on?
+B Un efecto de la lente || A lens effect
+B La cámara saca pocas fotos por segundo || The camera takes too few pictures per second
+B Las ruedas giran al revés || The wheels do spin backwards
+N Respuesta: B. Es solapamiento: el mismo problema aparece al muestrear una señal. Buscar un video corto de una hélice filmada con el celular. || Answer: B. It is aliasing: the same problem appears when sampling a signal. Find a short video of a propeller filmed with a phone.
+= fig Muestrear es sacar fotos a intervalos fijos || Sampling is taking pictures at fixed intervals
+F sampling
+M f_s \ge 2f_{[[máx|max]]}
+B Con menos de dos muestras por ciclo se inventa otra señal. || With fewer than two samples per cycle another signal is invented.
+B El filtro antialias va **antes** de muestrear. || The anti-aliasing filter goes **before** sampling.
+N Nyquist y Shannon. En la práctica se usa 2,2 veces o más. || Nyquist and Shannon. In practice 2.2 times or more is used.
+= gif Si bajo fs aparece una frecuencia falsa || If fs is lowered a false frequency appears
+A samp
+B La señal es siempre de 3 kHz. || The signal is always 3 kHz.
+B Por encima de 6 kHz se reconstruye bien. || Above 6 kHz it is rebuilt correctly.
+B Por debajo, el receptor ve otra más lenta. || Below that, the receiver sees a slower one.
+N Pedir que calculen la frecuencia falsa con fs = 4 kHz: |3 − 4| = 1 kHz. || Ask them to calculate the false frequency with fs = 4 kHz: |3 − 4| = 1 kHz.
+% Clase 2 y 3: cuantizar y codificar || Classes 2 and 3: quantizing and coding
+= fig PCM: muestrear, cuantizar, codificar || PCM: sample, quantize, encode
+F pcm
+M M = 2^n;\quad Δ = \frac{V_{pp}}{M};\quad R = n\cdot f_s
+B Cada muestra se redondea al nivel más cercano. || Each sample is rounded to the nearest level.
+B Ese redondeo es el **ruido de cuantización**. || That rounding is the **quantization noise**.
+N Hacerlo con regla y papel milimetrado antes de mostrar la animación. || Do it with a ruler and graph paper before showing the animation.
+= gif Cada bit más divide el escalón por dos || Each extra bit halves the step
+A pcm
+M \frac{S}{N} = 6.02n + 1.76\u{dB}
+B Cada bit suma 6 dB. || Each bit adds 6 dB.
+B 8 bits: teléfono. 16 bits: CD. || 8 bits: telephone. 16 bits: CD.
+N Preguntar por qué no se usan 32 bits siempre: porque la tasa crece en la misma proporción. || Ask why 32 bits are not always used: because the rate grows in the same proportion.
+= ex Diseñar un PCM || Designing a PCM system
+X 8.6
+N Remarcar que la cantidad de bits se redondea siempre para arriba. || Stress that the number of bits is always rounded up.
+% Clase 4 y 5: TDM || Classes 4 and 5: TDM
+= gif Muchas voces, una sola línea || Many voices, a single line
+A tdm
+B Cada canal usa la línea un ratito, por turnos. || Each channel uses the line for a moment, in turns.
+B Las dos llaves tienen que girar **sincronizadas**. || Both switches must turn **in sync**.
+B FDM reparte frecuencias; TDM reparte tiempo. || FDM shares frequencies; TDM shares time.
+N Actuarlo en clase: cuatro estudiantes dicen su frase de a una palabra por turno. || Act it out in class: four students say their sentence one word at a time in turns.
+= ex Trama E1 || E1 frame
+X 8.8
+N Cada 125 µs porque se muestrea a 8 kHz. Es la trama de la telefonía argentina y europea. || Every 125 µs because sampling is at 8 kHz. It is the frame used in Argentine and European telephony.
+% Clase 6: códigos de línea || Class 6: line codes
+= fig Un mismo mensaje, varias formas de dibujarlo || The same message, several ways of drawing it
+F linecodes
+B **Unipolar:** simple, con continua. || **Unipolar:** simple, with DC.
+B **Polar:** resiste mejor el ruido. || **Polar:** withstands noise better.
+B **AMI:** sin continua. || **AMI:** no DC.
+B **Manchester:** trae el reloj, pero ocupa el doble. || **Manchester:** carries the clock, but takes up twice as much.
+N Dictar 8 bits y que cada fila dibuje un código distinto. || Dictate 8 bits and have each row draw a different code.
+= ask ¿Qué código uso? || Which code should I use?
+Q Mandás 0000000000. ¿Con qué código el receptor puede seguir contando los bits? || You send 0000000000. With which code can the receiver keep counting the bits?
+B Unipolar NRZ || Unipolar NRZ
+B AMI || AMI
+B Manchester || Manchester
+N Respuesta: C. Siempre hay un flanco en el medio del bit. AMI soluciona las tiras de unos pero no las de ceros. || Answer: C. There is always an edge in the middle of the bit. AMI solves runs of ones but not runs of zeros.
+% Clase 7: práctica || Class 7: practice
+= ex Ocho sensores || Eight sensors
+X 8.9
+N Junta muestreo, PCM, TDM y ancho de banda. Nivel de parcial. || It combines sampling, PCM, TDM and bandwidth. Midterm level.
+= end Para llevarse || To take away
+K Muestrear al doble de la frecuencia máxima, con un filtro antes. || Sample at twice the maximum frequency, with a filter before.
+K Cada bit mejora 6 dB la calidad y sube la tasa. || Each bit improves quality by 6 dB and raises the rate.
+K TDM reparte el tiempo; el código de línea decide cómo se ve cada bit. || TDM shares time; the line code decides what each bit looks like.
+H Guía de ejercicios, capítulo 8: del 8.1 al 8.5 después de la clase 4; del 8.6 al 8.9 para el parcial; 8.10 y 8.11 como desafío. || Exercise guide, chapter 8: 8.1 to 8.5 after class 4; 8.6 to 8.9 for the midterm; 8.10 and 8.11 as a challenge.
+N Puente: ya tenemos bits. Ahora hay que subirlos a una portadora. || Bridge: now we have bits. Next they must be put on a carrier.

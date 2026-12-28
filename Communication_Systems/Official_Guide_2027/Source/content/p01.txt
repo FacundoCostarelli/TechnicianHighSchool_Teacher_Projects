@@ -1,0 +1,71 @@
+% Clase 1: el sistema || Class 1: the system
+= cover Cómo viaja un mensaje y cuánto llega || How a message travels and how much of it arrives
+N Capítulo de 4 clases. La primera es sin cuentas: que se lleven la imagen completa del año. || A 4-class chapter. The first has no calculations: they should leave with the whole picture of the year.
+= ask Para arrancar || To start with
+Q Mandás un audio de WhatsApp a alguien que está en otra provincia. ¿Cuántas veces cambia de “medio” antes de llegar? || You send a WhatsApp voice note to someone in another province. How many times does it change “medium” before it arrives?
+B Ninguna, va por el aire || None, it goes through the air
+B Dos || Two
+B Cinco o más || Five or more
+N Respuesta: C. Aire hasta el micrófono, cable del teléfono, radio hasta la antena, fibra óptica entre ciudades y centros de datos, radio de nuevo, y aire del parlante al oído. Dibujar el recorrido en el pizarrón. || Answer: C. Air to the microphone, wires inside the phone, radio to the mast, optical fiber between cities and data centers, radio again, and air from the loudspeaker to the ear. Draw the route on the board.
+= fig Todos los sistemas tienen los mismos bloques || Every system has the same blocks
+F chain
+B **Transmisor:** adapta el mensaje al canal. || **Transmitter:** adapts the message to the channel.
+B **Canal:** atenúa y agrega ruido. || **Channel:** attenuates and adds noise.
+B **Receptor:** elige la señal y recupera el mensaje. || **Receiver:** selects the signal and recovers the message.
+B El ruido entra en todos lados, pero molesta donde la señal es débil. || Noise gets in everywhere, but it hurts where the signal is weak.
+N Pedir ejemplos y ubicarlos en los bloques: radio, control remoto, satélite, fibra. || Ask for examples and place them in the blocks: radio, remote control, satellite, fiber.
+= cards ¿Por qué no transmitir la voz directamente? || Why not transmit the voice directly?
+F bands
+C La antena :: Una onda de 1 kHz mide 300 km: la antena sería enorme. || The antenna :: A 1 kHz wave is 300 km long: the antenna would be huge.
+C Compartir el aire :: Todas las voces ocupan lo mismo. Cada portadora es un canal. || Sharing the air :: All voices take up the same band. Each carrier is a channel.
+C El medio :: Cada frecuencia se propaga distinto y sirve para otra cosa. || The medium :: Each frequency propagates differently and suits another use.
+N Modular es montar el mensaje sobre una portadora de alta frecuencia. Definirlo así hasta el capítulo 3. || Modulating is putting the message on a high-frequency carrier. Use that definition until chapter 3.
+% Clase 2: decibeles || Class 2: decibels
+= eq Los decibeles convierten productos en sumas || Decibels turn products into sums
+M G_{dB} = 10\log\frac{P_2}{P_1}
+M P_{dBm} = 10\log\frac{P}{1\u{mW}}
+B **+3 dB** es el doble, **+10 dB** es diez veces más. || **+3 dB** is double, **+10 dB** is ten times more.
+B **dB** compara dos potencias. **dBm** es una potencia. || **dB** compares two powers. **dBm** is a power.
+B dBm + dB = dBm. Dos dBm nunca se suman. || dBm + dB = dBm. Two dBm values are never added.
+N Hacer cuentas mentales: 13 dBm es 10 + 3, o sea 10 mW por 2 = 20 mW. Diez de estas en ronda rápida valen más que una hora de fórmula. || Do mental arithmetic: 13 dBm is 10 + 3, so 10 mW times 2 = 20 mW. Ten of these in a quick round are worth more than an hour of formulas.
+= table La tabla que conviene saber de memoria || The table worth knowing by heart
+T dBm | Potencia | Dónde aparece || dBm | Power | Where it appears
+T +50 | 100 W | Emisora de FM barrial || +50 | 100 W | Neighborhood FM station
+T +30 | 1 W | Handy || +30 | 1 W | Walkie-talkie
+T +20 | 100 mW | Wi-Fi || +20 | 100 mW | Wi-Fi
+T 0 | 1 mW | Referencia || 0 | 1 mW | Reference
+T −60 | 1 nW | Wi-Fi recibido, buena señal || −60 | 1 nW | Received Wi-Fi, good signal
+T −100 | 0.1 pW | Celular con una rayita || −100 | 0.1 pW | Phone with one bar
+N Mostrar en el celular la potencia recibida del Wi-Fi: hay aplicaciones gratuitas que la dan en dBm. || Show the received Wi-Fi power on a phone: there are free apps that give it in dBm.
+= ex Una cadena de bloques || A chain of blocks
+X t1
+N Primero sin fórmulas: solo sumar y restar. Convertir a watts al final. || First without formulas: just add and subtract. Convert to watts at the end.
+% Clase 3: el ruido || Class 3: noise
+= eq El ruido depende del ancho de banda || Noise depends on bandwidth
+M N_{dBm} = -174 + 10\log B
+M (S/N)_o = S_{dBm} - N_{dBm} - NF
+B Más ancho de banda deja entrar más ruido. || More bandwidth lets more noise in.
+B El receptor agrega el suyo: es la **NF**. || The receiver adds its own: that is **NF**.
+B Lo que importa no es la señal, sino cuánto supera al ruido. || What matters is not the signal but how far it is above the noise.
+N Comparación útil: hablar bajo en una biblioteca o a los gritos en una cancha. || Useful comparison: speaking softly in a library or shouting in a stadium.
+= gif Al alejarse, la señal se acerca al ruido || Moving away, the signal gets closer to the noise
+A link
+B La señal cae con cada kilómetro. || The signal falls with each kilometer.
+B El piso de ruido no se mueve. || The noise floor does not move.
+B Cuando se cruzan, se perdió el enlace. || When they cross, the link is lost.
+N Pedir que estimen a ojo la distancia máxima y verificarla con la cuenta. || Ask them to estimate the maximum distance by eye and check it with the calculation.
+% Clase 4: el enlace || Class 4: the link
+= fig El diagrama de niveles cuenta toda la historia || The level diagram tells the whole story
+F level
+B Se dibuja la potencia en dBm a lo largo del camino. || Power in dBm is drawn along the path.
+B La diferencia final con el ruido es la (S/N)o. || The final difference with the noise is (S/N)o.
+N Exigir siempre este dibujo antes de las cuentas: evita casi todos los errores de signo. || Always require this drawing before the calculations: it prevents almost every sign mistake.
+= ex ¿Llega la señal? || Does the signal arrive?
+X 1.7
+N Mismo formato que el trabajo práctico 1 y que el ejercicio 2 del parcial. || Same format as lab assignment 1 and exercise 2 of the midterm.
+= end Para llevarse || To take away
+K Transmisor, canal y receptor: todos los sistemas del año son variantes de lo mismo. || Transmitter, channel and receiver: every system this year is a variation of the same.
+K En dB las ganancias se suman y las pérdidas se restan. || In dB gains are added and losses are subtracted.
+K El ruido crece con el ancho de banda y la (S/N)o decide si se entiende. || Noise grows with bandwidth and (S/N)o decides whether it can be understood.
+H Guía de ejercicios, capítulo 1: del 1.1 al 1.6 después de la clase 2; del 1.7 al 1.10 antes del TP 1; 1.11 y 1.12 como desafío. || Exercise guide, chapter 1: 1.1 to 1.6 after class 2; 1.7 to 1.10 before assignment 1; 1.11 and 1.12 as a challenge.
+N Avisar la fecha del trabajo práctico 1. || Announce the date of assignment 1.

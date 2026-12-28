@@ -1,0 +1,54 @@
+% Clase 1: qué hace una antena || Class 1: what an antenna does
+= cover La pieza que convierte corriente en onda || The part that turns current into a wave
+N Capítulo corto, de 2 clases y sin examen. La idea es que se lleven algo para contar en casa. || A short, 2-class chapter without an exam. The idea is for them to have something to tell at home.
+= ask Para arrancar || To start with
+Q ¿Cuántas antenas hay en este momento en el aula? || How many antennas are there in the classroom right now?
+B Ninguna, están en los techos || None, they are on the roofs
+B Una por celular || One per phone
+B Más de cien || More than a hundred
+N Respuesta: C con 20 estudiantes. Un celular actual tiene entre 6 y 10: 4G/5G, Wi-Fi, Bluetooth, GPS, NFC. Sumar notebooks, auriculares, tarjetas SUBE y llaveros. || Answer: C with 20 students. A modern phone has 6 to 10: 4G/5G, Wi-Fi, Bluetooth, GPS, NFC. Add laptops, earbuds, transit cards and key fobs.
+= fig El tamaño lo decide la longitud de onda || Wavelength decides the size
+F dipole
+M λ = \frac{300}{f_{[MHz]}}\u{m}
+B Un dipolo mide media onda. || A dipole is half a wave long.
+B Un monopolo, un cuarto, y usa el suelo como espejo. || A monopole is a quarter, and uses the ground as a mirror.
+N Calcular juntos: FM 100 MHz, 3 m; Wi-Fi 2,4 GHz, 12,5 cm; 5G de 28 GHz, 1 cm. || Calculate together: FM at 100 MHz, 3 m; Wi-Fi at 2.4 GHz, 12.5 cm; 5G at 28 GHz, 1 cm.
+= gif Un dipolo no irradia para todos lados || A dipole does not radiate in every direction
+A ant
+B Máximo hacia los costados. || Maximum toward the sides.
+B Nada hacia las puntas. || Nothing toward the tips.
+B El diagrama es una dona vista de perfil. || The pattern is a doughnut seen from the side.
+N Demostración: girar un handy o un router y mirar la señal en el celular. || Demonstration: rotate a walkie-talkie or a router and watch the signal on the phone.
+= fig Ganar es concentrar, no crear potencia || Gain means concentrating, not creating power
+F antennas
+B Dipolo 2 dBi, Yagi 10 dBi, parabólica 30 a 70 dBi. || Dipole 2 dBi, Yagi 10 dBi, dish 30 to 70 dBi.
+B Más ganancia, haz más angosto: hay que apuntar mejor. || More gain, narrower beam: it must be aimed better.
+N Analogía: la lamparita y la linterna con la misma pila. || Analogy: the light bulb and the flashlight with the same battery.
+% Clase 2: alcance y construcción || Class 2: range and construction
+= eq ¿Cuánta señal llega? || How much signal arrives?
+M L = 32.4 + 20\log f_{[MHz]} + 20\log d_{[km]}
+M P_r = P_t + G_t + G_r - L
+B Doble distancia: 6 dB menos. || Twice the distance: 6 dB less.
+B Doble frecuencia: también 6 dB menos con las mismas ganancias. || Twice the frequency: also 6 dB less with the same gains.
+N Es el diagrama de niveles del capítulo 1, ahora con antenas. || It is the level diagram from chapter 1, now with antennas.
+= ex Enlace entre dos escuelas || Link between two schools
+X 7.4
+N Se puede hacer con dos escuelas reales del barrio, midiendo la distancia en un mapa. || It can be done with two real neighborhood schools, measuring the distance on a map.
+= cards Historias para contar || Stories to tell
+F antennas
+C Marconi, 1901 :: Cruzó el Atlántico con un cable colgado de un barrilete. || Marconi, 1901 :: He crossed the Atlantic with a wire hanging from a kite.
+C Lata de papas :: Una lata mejora el alcance del Wi-Fi varios dB. || Chip can :: A can improves Wi-Fi range by several dB.
+C Voyager :: Transmite 20 W desde más de 20 000 millones de km y la recibimos. || Voyager :: It transmits 20 W from more than 20 billion km and we receive it.
+N Elegir una y desarrollarla cinco minutos. Los detalles están en la guía digital. || Choose one and develop it for five minutes. The details are in the digital guide.
+= cards Taller: tu dipolo de FM || Workshop: your FM dipole
+F dipole
+C Calcular :: Largo total: 142.5/f. Para 95 MHz, 1.50 m. || Calculate :: Total length: 142.5/f. For 95 MHz, 1.50 m.
+C Armar :: Dos cables de 75 cm, una ficha y cinta. Diez minutos. || Build :: Two 75 cm wires, a plug and tape. Ten minutes.
+C Probar :: Horizontal, vertical y girado. Anotar qué cambia. || Test :: Horizontal, vertical and rotated. Write down what changes.
+N Materiales por grupo: 2 m de cable, ficha para la radio, cinta. No conectar nunca antenas a la red eléctrica ni acercarlas a cables aéreos. || Materials per group: 2 m of wire, a plug for the radio, tape. Never connect antennas to the mains or bring them near overhead power lines.
+= end Para llevarse || To take away
+K La antena mide una fracción de la longitud de onda. || The antenna measures a fraction of the wavelength.
+K Tener ganancia es apuntar la potencia hacia un lado. || Having gain is pointing the power in one direction.
+K Al doble de distancia llegan 6 dB menos. || At twice the distance 6 dB less arrives.
+H Guía de ejercicios, capítulo 7: 7.1 a 7.3 para todos; 7.4 a 7.6 para quienes quieran más. No entra en el parcial. || Exercise guide, chapter 7: 7.1 to 7.3 for everyone; 7.4 to 7.6 for those who want more. Not in the midterm.
+N Puente: hasta acá todo fue analógico; la clase que viene la señal se vuelve números. || Bridge: so far everything was analog; next class the signal becomes numbers.

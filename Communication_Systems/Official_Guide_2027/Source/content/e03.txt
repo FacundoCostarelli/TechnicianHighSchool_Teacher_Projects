@@ -1,0 +1,76 @@
+# 3 b Leer la envolvente || Reading the envelope
+Q La señal AM de la figura está sobre 50 Ω. Calculá Ac, la amplitud de la envolvente, m y el porcentaje de modulación. || The AM signal in the figure is across 50 Ω. Calculate Ac, the envelope amplitude, m and the percentage of modulation.
+F am_env(L, 18, 6)
+S Portadora: el promedio. || Carrier: the average. :: A_c = \frac{18+6}{2} = 12\u{V}
+S Variación de la envolvente. || Envelope variation. :: A_m = \frac{18-6}{2} = 6\u{V}
+S Índice. || Index. :: m = \frac{6}{12} = 0.5 = 50\%
+A Ac = 12 V; Am = 6 V; m = 0.5; 50 %.
+# 3 b Bandas laterales || Sidebands
+Q Una portadora de 1200 kHz se modula con un tono de 4 kHz. a) ¿Qué frecuencias salen? b) ¿Cuál es el ancho de banda? c) ¿Y si en lugar del tono hay voz de 300 a 3400 Hz? || A 1200 kHz carrier is modulated with a 4 kHz tone. a) Which frequencies come out? b) What is the bandwidth? c) And if instead of the tone there is voice from 300 to 3400 Hz?
+S Suma y diferencia. || Sum and difference. :: 1200 - 4 = 1196\u{kHz};\quad 1200 + 4 = 1204\u{kHz}
+S Ancho. || Bandwidth. :: BW = 2\cdot4 = 8\u{kHz}
+S Con voz manda la frecuencia más alta. || With voice the highest frequency rules. :: BW = 2\cdot3.4 = 6.8\u{kHz}
+A a) 1196, 1200 y 1204 kHz; b) 8 kHz; c) 6.8 kHz. || a) 1196, 1200 and 1204 kHz; b) 8 kHz; c) 6.8 kHz.
+# 3 b De la fórmula a los datos || From the formula to the data
+Q $s(t) = 20[1 + 0.8\cos(2π3000t)]\cos(2π10^6t)$ volts sobre 50 Ω. Calculá Ac, m, fc, fm, Vmáx, Vmín y las amplitudes de las tres rayas. || $s(t) = 20[1 + 0.8\cos(2π3000t)]\cos(2π10^6t)$ volts across 50 Ω. Calculate Ac, m, fc, fm, Vmax, Vmin and the amplitudes of the three lines.
+S Comparo con la fórmula general. || Compare with the general formula. :: A_c = 20\u{V};\quad m = 0.8;\quad f_c = 1\u{MHz};\quad f_m = 3\u{kHz}
+S Extremos de la envolvente. || Envelope extremes. :: V_{\max} = 20\cdot1.8 = 36\u{V};\quad V_{\min} = 20\cdot0.2 = 4\u{V}
+S Rayas. || Lines. :: \frac{mA_c}{2} = \frac{0.8\cdot20}{2} = 8\u{V}
+A Vmáx = 36 V; Vmín = 4 V; 8 V en 997 kHz, 20 V en 1000 kHz y 8 V en 1003 kHz. || Vmax = 36 V; Vmin = 4 V; 8 V at 997 kHz, 20 V at 1000 kHz and 8 V at 1003 kHz.
+# 3 b Potencias || Powers
+Q Una emisora de AM transmite una portadora de 10 kW. Calculá la potencia total y la de cada banda lateral con m = 0.5 y con m = 1. || An AM station transmits a 10 kW carrier. Calculate the total power and the power of each sideband with m = 0.5 and with m = 1.
+S Con m = 0.5. || With m = 0.5. :: P_t = 10\left(1 + \frac{0.25}{2}\right) = 11.25\u{kW};\quad P_{[[BL|SB]]} = \frac{0.25}{4}\cdot10 = 0.625\u{kW}
+S Con m = 1. || With m = 1. :: P_t = 10\cdot1.5 = 15\u{kW};\quad P_{[[BL|SB]]} = \frac{1}{4}\cdot10 = 2.5\u{kW}
+A m = 0.5: 11.25 kW y 0.625 kW por banda. m = 1: 15 kW y 2.5 kW por banda. || m = 0.5: 11.25 kW and 0.625 kW per sideband. m = 1: 15 kW and 2.5 kW per sideband.
+# 3 b ¿Está bien modulada? || Is it modulated correctly?
+Q Se aplican estas moduladoras a una portadora de 8 V. Calculá m y decí si hay sobremodulación: a) 2 V, b) 8 V, c) 10 V. || These messages are applied to an 8 V carrier. Calculate m and say whether there is overmodulation: a) 2 V, b) 8 V, c) 10 V.
+S Divido por la portadora. || Divide by the carrier. :: m = \frac{2}{8} = 0.25;\quad m = \frac{8}{8} = 1;\quad m = \frac{10}{8} = 1.25
+S Con m mayor que 1 la envolvente se cruza por cero y el receptor de diodo distorsiona. || When m is above 1 the envelope crosses zero and the diode receiver distorts.
+A a) 0.25, correcta; b) 1, el límite; c) 1.25, sobremodulada. || a) 0.25, correct; b) 1, the limit; c) 1.25, overmodulated.
+# 3 i Problema completo de osciloscopio || Complete oscilloscope problem
+Q La señal de la figura está sobre 50 Ω, con portadora de 1 MHz y tono de 5 kHz. Calculá m, la potencia de la portadora, la de cada banda lateral, la total y el rendimiento. Dibujá el espectro. || The signal in the figure is across 50 Ω, with a 1 MHz carrier and a 5 kHz tone. Calculate m, the carrier power, the power of each sideband, the total power and the efficiency. Draw the spectrum.
+F am_env(L, 35, 5)
+V m=.75; pc=4; pb=m*m/4*pc; pt=pc+2*pb
+S Portadora e índice. || Carrier and index. :: A_c = \frac{35+5}{2} = 20\u{V};\quad m = \frac{35-5}{35+5} = 0.75
+S Rayas laterales. || Side lines. :: \frac{mA_c}{2} = 7.5\u{V}
+S Potencia de portadora. || Carrier power. :: P_c = \frac{20^2}{2\cdot50} = 4\u{W}
+S Cada banda y el total. || Each sideband and the total. :: P_{[[BL|SB]]} = \frac{7.5^2}{2\cdot50} = «pb:4»\u{W};\quad P_t = 4 + 2\cdot«pb:4» = «pt:3»\u{W}
+S Rendimiento. || Efficiency. :: η = \frac{«2*pb:3»}{«pt:3»} = «2*pb/pt*100:1»\%
+FS spec(L, [(995,7.5),(1000,20),(1005,7.5)])
+A m = 0.75; Pc = 4 W; 0.5625 W por banda; Pt = 5.125 W; η = «2*pb/pt*100:1» %. || m = 0.75; Pc = 4 W; 0.5625 W per sideband; Pt = 5.125 W; η = «2*pb/pt*100:1» %.
+# 3 i Al revés: del espectro a la señal || Backwards: from the spectrum to the signal
+Q El analizador muestra el espectro de la figura. Calculá m, la frecuencia de la moduladora y escribí la señal. ¿Cuánto valen Vmáx y Vmín? || The analyser shows the spectrum in the figure. Calculate m, the message frequency and write the signal. What are Vmax and Vmin?
+F spec(L, [(707,3),(710,10),(713,3)])
+S De la raya lateral despejo m. || Solve for m from the side line. :: \frac{m\cdot10}{2} = 3 \Rightarrow m = 0.6
+S La separación es fm. || The spacing is fm. :: f_m = 713 - 710 = 3\u{kHz}
+S Señal. || Signal. :: s(t) = 10[1 + 0.6\cos(2π3000t)]\cos(2π\cdot710\cdot10^3t)\u{V}
+S Envolvente. || Envelope. :: V_{\max} = 16\u{V};\quad V_{\min} = 4\u{V}
+A m = 0.6; fm = 3 kHz; Vmáx = 16 V; Vmín = 4 V. || m = 0.6; fm = 3 kHz; Vmax = 16 V; Vmin = 4 V.
+# 3 i Corriente de antena || Antenna current
+Q El amperímetro de la antena de una emisora marca 8 A sin modulación y 8.93 A con un tono. a) ¿Cuánto vale m? b) ¿Qué corriente marcaría con m = 1? || The antenna ammeter of a station reads 8 A without modulation and 8.93 A with a tone. a) What is m? b) What current would it read with m = 1?
+V m=sqrt(2*((8.93/8)**2-1))
+S La potencia va con el cuadrado de la corriente. || Power goes with the square of the current. :: \left(\frac{I_t}{I_c}\right)^2 = 1 + \frac{m^2}{2}
+S Despejo m. || Solve for m. :: m = \sqrt{2\left[(8.93/8)^2 - 1\right]} = «m:2»
+S Con m = 1. || With m = 1. :: I_t = 8\sqrt{1.5} = «8*sqrt(1.5):1»\u{A}
+A a) m = «m:2»; b) «8*sqrt(1.5):1» A.
+# 3 i Dos tonos a la vez || Two tones at once
+Q Una portadora de 100 W se modula al mismo tiempo con dos tonos: 1 kHz con m₁ = 0.6 y 3 kHz con m₂ = 0.4. Calculá el índice total, la potencia total, el ancho de banda y cuántas rayas tiene el espectro. || A 100 W carrier is modulated at the same time by two tones: 1 kHz with m₁ = 0.6 and 3 kHz with m₂ = 0.4. Calculate the total index, the total power, the bandwidth and how many lines the spectrum has.
+V mt=sqrt(.52)
+S Índice total. || Total index. :: m_t = \sqrt{0.6^2 + 0.4^2} = «mt:2»
+S Potencia. || Power. :: P_t = 100\left(1 + \frac{0.52}{2}\right) = 126\u{W}
+S El ancho lo fija el tono más alto. || The highest tone sets the bandwidth. :: BW = 2\cdot3 = 6\u{kHz}
+S Una portadora y dos rayas por tono. || One carrier and two lines per tone. :: 1 + 2\cdot2 = 5
+A mt = «mt:2»; 126 W; 6 kHz; 5 rayas. || mt = «mt:2»; 126 W; 6 kHz; 5 lines.
+# 3 a Cuántas emisoras entran || How many stations fit
+Q La banda de AM va de 535 a 1705 kHz con canales de 10 kHz. a) ¿Cuántos canales entran? b) ¿Cuál es la frecuencia de audio más alta que puede mandar cada una? c) Si todas pasaran a BLU con el mismo audio, ¿cuántas entrarían? || The AM band runs from 535 to 1705 kHz with 10 kHz channels. a) How many channels fit? b) What is the highest audio frequency each one can send? c) If they all changed to SSB with the same audio, how many would fit?
+S Divido el ancho total. || Divide the total width. :: \frac{1705 - 535}{10} = 117
+S Audio máximo. || Maximum audio. :: f_m = \frac{10}{2} = 5\u{kHz}
+S En BLU cada una ocupa solo fm. || In SSB each one takes up only fm. :: \frac{1170}{5} = 234
+A a) 117; b) 5 kHz; c) 234, el doble. || a) 117; b) 5 kHz; c) 234, twice as many.
+# 3 a El modulador del laboratorio || The lab modulator
+Q El modulador del trabajo práctico tiene un tanque con L = 10 µH. A un grupo le toca una portadora de 1 MHz, con audio de hasta 5 kHz. a) Calculá la capacidad total C del tanque. b) ¿Qué Q máximo puede tener el tanque para no recortar las bandas laterales? c) Si a la salida se mide Vmáx = 9 V y Vmín = 3 V, ¿cuánto vale m? || The lab modulator has a tank with L = 10 µH. One group gets a 1 MHz carrier, with audio up to 5 kHz. a) Calculate the total tank capacitance C. b) What is the highest Q the tank can have without clipping the sidebands? c) If Vmax = 9 V and Vmin = 3 V are measured at the output, what is m?
+V c=1/((2*pi*1e6)**2*1e-5)
+S Resonancia. || Resonance. :: C = \frac{1}{(2πf)^2L} = \frac{1}{(2π\cdot10^6)^2\cdot10^{-5}} = «c*1e9:2»\u{nF}
+S El ancho del tanque tiene que ser al menos 10 kHz. || The tank bandwidth must be at least 10 kHz. :: Q \le \frac{f_0}{BW} = \frac{1000}{10} = 100
+S Índice. || Index. :: m = \frac{9-3}{9+3} = 0.5
+A a) «c*1e9:2» nF (en el Colpitts, la serie de C1 y C2); b) 100; c) 0.5. || a) «c*1e9:2» nF (in the Colpitts circuit, C1 and C2 in series); b) 100; c) 0.5.

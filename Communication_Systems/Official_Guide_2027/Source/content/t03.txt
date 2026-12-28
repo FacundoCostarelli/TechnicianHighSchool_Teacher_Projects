@@ -1,0 +1,52 @@
+# 3 Modulación de amplitud (AM) || Amplitude modulation (AM)
+I La radio AM tiene más de cien años y se puede recibir con un diodo, un capacitor y un auricular. Esa simpleza se paga: más de la mitad de la potencia viaja sin llevar información. || AM radio is more than a hundred years old and can be received with a diode, a capacitor and an earphone. That simplicity has a price: more than half of the power travels without carrying any information.
+G Escribir y dibujar una señal AM a partir de la portadora y del mensaje. || Write and draw an AM signal from the carrier and the message.
+G Medir el índice de modulación con Vmáx y Vmín. || Measure the modulation index with Vmax and Vmin.
+G Dibujar el espectro y calcular el ancho de banda. || Draw the spectrum and calculate the bandwidth.
+G Calcular la potencia de la portadora, de las bandas laterales y el rendimiento. || Calculate the carrier power, the sideband power and the efficiency.
+H La idea: subir y bajar la amplitud || The idea: raising and lowering the amplitude
+P Tomamos una portadora de alta frecuencia y hacemos que su amplitud copie la forma del mensaje. La línea imaginaria que une los picos se llama **envolvente**, y es el mensaje. || We take a high-frequency carrier and make its amplitude copy the shape of the message. The imaginary line joining the peaks is called the **envelope**, and it is the message.
+FIG am_env :: Señal AM en el osciloscopio. En naranja, la envolvente. || AM signal on the oscilloscope. The envelope is shown in orange.
+M s(t) = A_c\left[1 + m\cos(2πf_mt)\right]\cos(2πf_ct) :: $A_c$ y $f_c$: portadora. $f_m$: mensaje. $m$: índice de modulación. || $A_c$ and $f_c$: carrier. $f_m$: message. $m$: modulation index.
+H El índice de modulación || The modulation index
+P El índice $m$ dice cuánto se mueve la amplitud respecto de la portadora sin modular. || The index $m$ tells how much the amplitude moves compared with the unmodulated carrier.
+M m = \frac{A_m}{A_c} = \frac{V_{\max} - V_{\min}}{V_{\max} + V_{\min}};\quad A_c = \frac{V_{\max} + V_{\min}}{2};\quad A_m = \frac{V_{\max} - V_{\min}}{2}
+FIG am_m :: Con m mayor que 1 la envolvente se cruza y deja de copiar al mensaje. || When m is greater than 1 the envelope crosses over and no longer copies the message.
+T m | Nombre | Qué pasa || m | Name | What happens
+T 0 | Sin modulación | Sale solo la portadora || 0 | No modulation | Only the carrier is sent
+T 0 a 1 | Modulación correcta | La envolvente copia al mensaje || 0 to 1 | Correct modulation | The envelope copies the message
+T 1 | Modulación al 100 % | Es el límite: Vmín = 0 || 1 | 100 % modulation | This is the limit: Vmin = 0
+T más de 1 | Sobremodulación | Distorsión e interferencia a otras emisoras || above 1 | Overmodulation | Distortion and interference to other stations
+X am :: Subí m hasta pasar de 1 y mirá la envolvente. Fijate también que la potencia de la portadora no cambia nunca: solo crecen las bandas laterales. || Raise m above 1 and watch the envelope. Notice also that the carrier power never changes: only the sidebands grow.
+H El espectro: aparecen las bandas laterales || The spectrum: the sidebands appear
+P Usando la identidad del producto de cosenos, la señal AM se separa en tres senoidales: || Using the product-of-cosines identity, the AM signal splits into three sine waves:
+M s(t) = A_c\cos(2πf_ct) + \frac{mA_c}{2}\cos 2π(f_c - f_m)t + \frac{mA_c}{2}\cos 2π(f_c + f_m)t
+FIG am_spec :: Con un tono aparecen dos rayas; con voz o música, dos bandas. || One tone gives two lines; voice or music gives two bands.
+M BW = 2f_{m([[máx|max]])} :: Una emisora con audio de hasta 5 kHz ocupa 10 kHz. || A station with audio up to 5 kHz takes up 10 kHz.
+K Las dos bandas laterales llevan la misma información, una es el espejo de la otra. La portadora no lleva ninguna. || Both sidebands carry the same information, one is the mirror image of the other. The carrier carries none.
+H ¿Adónde va la potencia? || Where does the power go?
+M P_c = \frac{A_c^2}{2R};\quad P_{[[BLS|USB]]} = P_{[[BLI|LSB]]} = \frac{m^2}{4}P_c;\quad P_t = P_c\left(1 + \frac{m^2}{2}\right) :: BLS y BLI: bandas laterales superior e inferior. || USB and LSB: upper and lower sidebands.
+M η = \frac{P_{[[BL|SB]]}}{P_t} = \frac{m^2}{2 + m^2} :: Rendimiento: qué parte de la potencia lleva información. || Efficiency: the share of the power that carries information.
+FIG am_pow :: Aun modulando al 100 %, dos tercios de la potencia son portadora. || Even with 100 % modulation, two thirds of the power is carrier.
+E Leer una pantalla de osciloscopio || Reading an oscilloscope screen
+V mx=25;mn=5;ac=15;m=10/15;pc=225/100;pl=m*m/4*pc
+Q En una carga de 50 Ω se mide Vmáx = 25 V y Vmín = 5 V. La portadora es de 800 kHz y el tono, de 4 kHz. Calculá m, el espectro, las potencias y el rendimiento. || Across a 50 Ω load we measure Vmax = 25 V and Vmin = 5 V. The carrier is 800 kHz and the tone is 4 kHz. Calculate m, the spectrum, the powers and the efficiency.
+S Portadora e índice. || Carrier and index. :: A_c = \frac{25+5}{2} = 15\u{V};\quad m = \frac{25-5}{25+5} = «m:3»
+S Amplitud de cada banda lateral. || Amplitude of each sideband. :: \frac{mA_c}{2} = \frac{«m:3»\cdot15}{2} = 5\u{V}
+S Frecuencias y ancho de banda. || Frequencies and bandwidth. :: 796,\ 800\ \text{[[y|and]]}\ 804\u{kHz};\quad BW = 2\cdot4 = 8\u{kHz}
+S Potencias. || Powers. :: P_c = \frac{15^2}{2\cdot50} = 2.25\u{W};\quad P_{[[BLS|USB]]} = P_{[[BLI|LSB]]} = \frac{5^2}{2\cdot50} = 0.25\u{W};\quad P_t = 2.75\u{W}
+S Rendimiento. || Efficiency. :: η = \frac{0.5}{2.75} = «0.5/2.75*100:1»\%
+A Solo el 18 % de la potencia lleva información. || Only 18 % of the power carries information.
+H Cómo se genera || How it is generated
+P Para que aparezcan frecuencias nuevas hace falta un elemento **no lineal**: un transistor o un diodo. En el trabajo práctico un solo transistor NPN hace todo: con un tanque Colpitts genera la portadora, y el audio entra por la base y cambia el punto de trabajo, y con él la amplitud de la oscilación. Un circuito LC sintonizado en $f_c$ se queda solo con la portadora y sus bandas laterales. || New frequencies only appear with a **non-linear** device: a transistor or a diode. In the lab project a single NPN transistor does everything: it generates the carrier with a Colpitts tank, and the audio enters through the base and moves the operating point, and with it the amplitude of the oscillation. An LC circuit tuned to $f_c$ keeps only the carrier and its sidebands.
+D En la Argentina la banda de AM va de 535 a 1705 kHz, con canales cada 10 kHz. De noche la ionosfera refleja estas ondas y se escuchan emisoras a cientos de kilómetros. || In Argentina the AM band runs from 535 to 1705 kHz, with channels every 10 kHz. At night the ionosphere reflects these waves and stations hundreds of kilometres away can be heard.
+U Varios tonos y corriente de antena || Several tones and antenna current
+UP Si el mensaje tiene varios tonos, los índices se combinan como la hipotenusa, porque lo que se suma son las potencias: || If the message has several tones, the indices combine like a hypotenuse, because it is the powers that add up:
+UM m_t = \sqrt{m_1^2 + m_2^2 + m_3^2 + \dots}
+UP En una emisora se mide la corriente de antena con y sin modulación, y de ahí se saca el índice: || In a broadcast station the antenna current is measured with and without modulation, which gives the index:
+UM \frac{I_t}{I_c} = \sqrt{1 + \frac{m^2}{2}}
+UP Con envolvente compleja (Couch), toda señal pasabanda se escribe $s(t) = \text{Re}\{g(t)e^{jω_ct}\}$. Para AM, $g(t) = A_c[1 + m(t)]$. || With the complex envelope (Couch), every band-pass signal is written $s(t) = \text{Re}\{g(t)e^{jω_ct}\}$. For AM, $g(t) = A_c[1 + m(t)]$.
+C Si m = 0, ¿se transmite potencia? ¿Y información? || If m = 0, is any power sent? And any information? :: Se transmite toda la potencia de la portadora, pero ninguna información. || All of the carrier power is sent, but no information.
+C ¿Cuál es el máximo rendimiento de la AM completa? || What is the maximum efficiency of full AM? :: 33.3 %, con un tono y m = 1. || 33.3 %, with one tone and m = 1.
+C Una emisora de 1000 kHz transmite audio de hasta 5 kHz. ¿Qué frecuencias ocupa? || A 1000 kHz station sends audio up to 5 kHz. Which frequencies does it take up? :: De 995 a 1005 kHz. || From 995 to 1005 kHz.
+R Couch, secciones 4-1 a 4-4 y 5-1 a 5-2. Carlson, secciones 4{.}1 a 4{.}3. || Couch, sections 4-1 to 4-4 and 5-1 to 5-2. Carlson, sections 4{.}1 to 4{.}3.

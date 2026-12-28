@@ -1,0 +1,71 @@
+# 6 b Leer una señal FM || Reading an FM signal
+Q $s(t) = 20\cos(2π\cdot10^8t + 4\sin 2π\cdot5000t)$ volts sobre 50 Ω. Calculá fc, fm, β, Δf, el ancho de banda y la potencia. || $s(t) = 20\cos(2π\cdot10^8t + 4\sin 2π\cdot5000t)$ volts across 50 Ω. Calculate fc, fm, β, Δf, the bandwidth and the power.
+S Comparo con la fórmula. || Compare with the formula. :: f_c = 100\u{MHz};\quad f_m = 5\u{kHz};\quad β = 4
+S Desviación. || Deviation. :: Δf = β\cdot f_m = 20\u{kHz}
+S Carson. || Carson. :: B_T = 2(4+1)5 = 50\u{kHz}
+S La potencia no depende del mensaje. || The power does not depend on the message. :: P = \frac{20^2}{2\cdot50} = 4\u{W}
+A Δf = 20 kHz; BT = 50 kHz; P = 4 W.
+# 6 b La constante del modulador || The modulator constant
+Q Un modulador FM tiene kf = 15 kHz/V. Entra un tono de 3 V y 9 kHz. Calculá Δf, β y BT. ¿Es banda angosta o ancha? || An FM modulator has kf = 15 kHz/V. A 3 V, 9 kHz tone comes in. Calculate Δf, β and BT. Is it narrowband or wideband?
+S Desviación. || Deviation. :: Δf = 15\cdot3 = 45\u{kHz}
+S Índice. || Index. :: β = \frac{45}{9} = 5
+S Carson. || Carson. :: B_T = 2(45+9) = 108\u{kHz}
+A 45 kHz; 5; 108 kHz; banda ancha, porque β es mucho mayor que 0.3. || 45 kHz; 5; 108 kHz; wideband, because β is much larger than 0.3.
+# 6 b Qué cambia si… || What changes if…
+Q Una señal tiene β = 2 con un tono de 4 kHz. Calculá β, Δf y BT después de a) duplicar la amplitud del tono y b) duplicar su frecuencia, para FM y para PM. || A signal has β = 2 with a 4 kHz tone. Calculate β, Δf and BT after a) doubling the tone amplitude and b) doubling its frequency, for FM and for PM.
+S Punto de partida, igual en las dos. || Starting point, the same in both. :: Δf = 8\u{kHz};\quad B_T = 2(8+4) = 24\u{kHz}
+S a) Doble amplitud, igual en FM y PM. || a) Twice the amplitude, the same in FM and PM. :: β = 4;\quad Δf = 16\u{kHz};\quad B_T = 2(16+4) = 40\u{kHz}
+S b) En FM manda Δf, que no cambia. || b) In FM Δf rules, and it does not change. :: Δf = 8\u{kHz};\quad β = 1;\quad B_T = 2(8+8) = 32\u{kHz}
+S b) En PM manda β, que no cambia. || b) In PM β rules, and it does not change. :: β = 2;\quad Δf = 16\u{kHz};\quad B_T = 2(16+8) = 48\u{kHz}
+A a) β = 4, 16 kHz, 40 kHz en las dos. b) FM: β = 1, 8 kHz, 32 kHz; PM: β = 2, 16 kHz, 48 kHz. || a) β = 4, 16 kHz, 40 kHz in both. b) FM: β = 1, 8 kHz, 32 kHz; PM: β = 2, 16 kHz, 48 kHz.
+# 6 b Tres servicios || Three services
+Q Calculá β y BT para a) radio FM (Δf = 75 kHz, fm = 15 kHz), b) un handy (Δf = 5 kHz, fm = 3 kHz), c) el sonido de la TV analógica (Δf = 25 kHz, fm = 15 kHz). || Calculate β and BT for a) FM radio (Δf = 75 kHz, fm = 15 kHz), b) a walkie-talkie (Δf = 5 kHz, fm = 3 kHz), c) analogue TV sound (Δf = 25 kHz, fm = 15 kHz).
+S Radio. || Radio. :: β = 5;\quad B_T = 2(75+15) = 180\u{kHz}
+S Handy. || Walkie-talkie. :: β = \frac{5}{3} = 1.67;\quad B_T = 2(5+3) = 16\u{kHz}
+S TV. || TV. :: β = \frac{25}{15} = 1.67;\quad B_T = 2(25+15) = 80\u{kHz}
+A a) 5 y 180 kHz; b) 1.67 y 16 kHz; c) 1.67 y 80 kHz. || a) 5 and 180 kHz; b) 1.67 and 16 kHz; c) 1.67 and 80 kHz.
+# 6 b Capturar el máximo || Catching the maximum
+Q Una portadora de 98.5 MHz se modula en FM con Δf = 60 kHz. ¿Entre qué valores se mueve la frecuencia instantánea? ¿Cuándo vale exactamente fc? || A 98.5 MHz carrier is frequency modulated with Δf = 60 kHz. Between which values does the instantaneous frequency move? When is it exactly fc?
+S Sumo y resto la desviación. || Add and subtract the deviation. :: 98.5 \pm 0.06 \Rightarrow 98.44\ \text{[[a|to]]}\ 98.56\u{MHz}
+S La frecuencia sigue al mensaje: vale fc cuando el mensaje cruza por cero. || The frequency follows the message: it equals fc when the message crosses zero.
+A De 98.44 a 98.56 MHz; vale fc cuando m(t) = 0. || From 98.44 to 98.56 MHz; it equals fc when m(t) = 0.
+# 6 i Espectro con Bessel || Spectrum with Bessel
+Q Una FM de 10 V de amplitud sobre 50 Ω tiene β = 1 y fm = 10 kHz, con fc = 90 MHz. a) Dibujá el espectro con la tabla. b) Calculá la potencia de la portadora y la de las rayas dentro del ancho de Carson. c) ¿Qué porcentaje del total es? || An FM signal of 10 V amplitude across 50 Ω has β = 1 and fm = 10 kHz, with fc = 90 MHz. a) Draw the spectrum with the table. b) Calculate the power of the carrier and of the lines inside the Carson bandwidth. c) What percentage of the total is it?
+V j=[.77,.44,.11]; p=j[0]**2+2*j[1]**2+2*j[2]**2
+S Amplitudes. || Amplitudes. :: J_0\cdot10 = 7.7\u{V};\quad J_1\cdot10 = 4.4\u{V};\quad J_2\cdot10 = 1.1\u{V};\quad J_3\cdot10 = 0.2\u{V}
+FS spec(L, [(-30,.2),(-20,1.1),(-10,4.4),(0,7.7),(10,4.4),(20,1.1),(30,.2)], 'kHz − fc')
+S Ancho de Carson: entran la portadora y dos pares. || Carson bandwidth: the carrier and two pairs fit. :: B_T = 2(1+1)10 = 40\u{kHz}
+S Potencia total y de portadora. || Total and carrier power. :: P_t = \frac{10^2}{100} = 1\u{W};\quad P_0 = 0.77^2\cdot1 = «.77**2:3»\u{W}
+S Dentro de Carson. || Inside Carson. :: 0.77^2 + 2\cdot0.44^2 + 2\cdot0.11^2 = «p:3»
+A b) «.77**2:3» W la portadora y «p:3» W en total; c) prácticamente el 100 % (la tabla está redondeada; el valor exacto es 99.9 %). || b) «.77**2:3» W for the carrier and «p:3» W in all; c) practically 100 % (the table is rounded; the exact value is 99.9 %).
+# 6 i La portadora que desaparece || The carrier that disappears
+Q Para calibrar un transmisor se aplica un tono de 10 kHz y se sube su amplitud hasta que la portadora desaparece por primera vez en el analizador de espectro (β = 2.405). En ese momento el tono mide 1.2 V. Calculá Δf y kf. || To calibrate a transmitter, a 10 kHz tone is applied and its amplitude is raised until the carrier disappears for the first time on the spectrum analyser (β = 2.405). At that moment the tone is 1.2 V. Calculate Δf and kf.
+S Desviación. || Deviation. :: Δf = 2.405\cdot10 = 24.05\u{kHz}
+S Constante. || Constant. :: k_f = \frac{24.05}{1.2} = «24.05/1.2:1»\u{kHz/V}
+A 24.05 kHz; «24.05/1.2:1» kHz/V.
+# 6 i Modulador de Armstrong || Armstrong modulator
+Q Un modulador indirecto produce fc = 200 kHz y Δf = 25 Hz con audio de 50 Hz. Se quiere transmitir en 96 MHz con Δf = 75 kHz. a) ¿Por cuánto hay que multiplicar? b) ¿Qué portadora queda después de multiplicar? c) ¿Con qué oscilador se la baja a 96 MHz? || An indirect modulator produces fc = 200 kHz and Δf = 25 Hz with 50 Hz audio. The goal is to transmit at 96 MHz with Δf = 75 kHz. a) By how much must it be multiplied? b) What is the carrier after multiplying? c) Which oscillator brings it down to 96 MHz?
+S Multiplicación necesaria. || Required multiplication. :: N = \frac{75000}{25} = 3000
+S La portadora también se multiplica. || The carrier is multiplied too. :: 3000\cdot0.2 = 600\u{MHz}
+S Un mezclador resta frecuencia sin cambiar Δf. || A mixer subtracts frequency without changing Δf. :: 600 - 96 = 504\u{MHz}
+A a) 3000; b) 600 MHz; c) 504 MHz (también sirve 696 MHz). En la práctica se mezcla a mitad de camino para no llegar a 600 MHz. || a) 3000; b) 600 MHz; c) 504 MHz (696 MHz also works). In practice mixing is done halfway to avoid reaching 600 MHz.
+# 6 i Receptor de FM || FM receiver
+Q Una radio FM (88 a 108 MHz, FI = 10.7 MHz) está sintonizada en 95.1 MHz. Calculá el oscilador y la imagen. ¿Puede caer la imagen de alguna emisora dentro de la banda? || An FM radio (88 to 108 MHz, IF = 10.7 MHz) is tuned to 95.1 MHz. Calculate the oscillator and the image. Can the image of any station fall inside the band?
+S Oscilador. || Oscillator. :: 95.1 + 10.7 = 105.8\u{MHz}
+S Imagen. || Image. :: 95.1 + 21.4 = 116.5\u{MHz}
+S Peor caso: la emisora más baja. || Worst case: the lowest station. :: 88 + 21.4 = 109.4\u{MHz} > 108\u{MHz}
+A 105.8 MHz y 116.5 MHz. No: por eso se eligió 10.7 MHz. || 105.8 MHz and 116.5 MHz. No: that is why 10.7 MHz was chosen.
+# 6 a Diseñar un micrófono inalámbrico || Designing a wireless microphone
+Q Un micrófono inalámbrico de FM tiene un canal de 200 kHz y audio de hasta 15 kHz. a) ¿Cuál es el mayor Δf posible? b) ¿Cuánto vale β? c) El micrófono entrega 20 mV de pico y el modulador tiene kf = 50 kHz/V: ¿qué ganancia tiene que tener el preamplificador? || A wireless FM microphone has a 200 kHz channel and audio up to 15 kHz. a) What is the largest possible Δf? b) What is β? c) The microphone delivers 20 mV peak and the modulator has kf = 50 kHz/V: what gain must the preamplifier have?
+S Despejo de Carson. || Solve from Carson. :: Δf = \frac{200}{2} - 15 = 85\u{kHz}
+S Índice. || Index. :: β = \frac{85}{15} = «85/15:2»
+S Tensión que necesita el modulador. || Voltage the modulator needs. :: \frac{85}{50} = 1.7\u{V}
+S Ganancia. || Gain. :: \frac{1.7}{0.02} = 85 = «dBv(85):1»\u{dB}
+A a) 85 kHz; b) «85/15:2»; c) 85 veces («dBv(85):1» dB). || a) 85 kHz; b) «85/15:2»; c) 85 times («dBv(85):1» dB).
+# 6 a AM contra FM || AM against FM
+Q Se quiere mandar un audio de 15 kHz con una portadora de 1 kW. Compará AM con m = 1 y FM con Δf = 75 kHz: a) ancho de banda, b) potencia total, c) potencia que lleva información, d) mejora de (S/N) de FM respecto de una banda base de igual potencia, en dB. || A 15 kHz audio signal must be sent with a 1 kW carrier. Compare AM with m = 1 and FM with Δf = 75 kHz: a) bandwidth, b) total power, c) power that carries information, d) S/N improvement of FM compared with baseband of the same power, in dB.
+S Anchos. || Bandwidths. :: [[AM|AM]]: 30\u{kHz};\quad FM: 2(75+15) = 180\u{kHz}
+S Potencias. || Powers. :: [[AM|AM]]: 1.5\u{kW};\quad FM: 1\u{kW}
+S En AM, solo las bandas laterales. En FM, todo menos la portadora residual (J₀² = 0.18² = 0.03). || In AM, only the sidebands. In FM, everything except the residual carrier (J₀² = 0.18² = 0.03). :: 0.5\u{kW};\quad 0.97\u{kW}
+S Mejora de FM. || FM improvement. :: \frac{3}{2}β^2 = \frac{3}{2}\cdot5^2 = 37.5 = «dB(37.5):1»\u{dB}
+A a) 30 y 180 kHz; b) 1.5 y 1 kW; c) 0.5 y 0.97 kW; d) «dB(37.5):1» dB. FM gasta seis veces más espectro para ganar calidad. || a) 30 and 180 kHz; b) 1.5 and 1 kW; c) 0.5 and 0.97 kW; d) «dB(37.5):1» dB. FM uses six times more spectrum to gain quality.

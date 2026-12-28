@@ -1,0 +1,70 @@
+# 2 b Datos de una senoidal || Data of a sine wave
+Q En la pantalla del osciloscopio una senoidal ocupa 6 divisiones de pico a pico con 2 V/div, y un ciclo ocupa 5 divisiones con 50 µs/div. Calculá Vp, Vef, T y f. || On the oscilloscope screen a sine wave takes up 6 divisions peak to peak at 2 V/div, and one cycle takes up 5 divisions at 50 µs/div. Calculate Vp, Vrms, T and f.
+S Amplitud. || Amplitude. :: V_{pp} = 6\cdot2 = 12\u{V} \Rightarrow V_p = 6\u{V}
+S Valor eficaz. || RMS value. :: V_{[[ef|rms]]} = \frac{6}{\sqrt{2}} = «6/sqrt(2):2»\u{V}
+S Período y frecuencia. || Period and frequency. :: T = 5\cdot50 = 250\u{µs};\quad f = \frac{1}{250\u{µs}} = 4\u{kHz}
+A Vp = 6 V; Vef = 4.24 V; T = 250 µs; f = 4 kHz. || Vp = 6 V; Vrms = 4.24 V; T = 250 µs; f = 4 kHz.
+# 2 b Del tiempo al espectro || From time to spectrum
+Q Dibujá el espectro de $v(t) = 5 + 8\cos(2π500t) + 3\cos(2π2000t)$ volts e indicá el ancho de banda. || Draw the spectrum of $v(t) = 5 + 8\cos(2π500t) + 3\cos(2π2000t)$ volts and state the bandwidth.
+S Cada término es una raya. La constante está en 0 Hz. || Each term is a line. The constant is at 0 Hz.
+FS spec(L, [(0,5),(500,8),(2000,3)], 'Hz', cs=['#e8590c','#257de0','#257de0'])
+S Ancho de banda: de la más baja a la más alta. || Bandwidth: from the lowest to the highest. :: BW = 2000 - 0 = 2\u{kHz}
+A 5 V en 0 Hz, 8 V en 500 Hz y 3 V en 2 kHz; BW = 2 kHz. || 5 V at 0 Hz, 8 V at 500 Hz and 3 V at 2 kHz; BW = 2 kHz.
+# 2 b Del espectro al tiempo || From spectrum to time
+Q Escribí la señal cuyo espectro muestra la figura y calculá su potencia sobre 75 Ω. || Write the signal whose spectrum is shown in the figure and calculate its power across 75 Ω.
+F spec(L, [(10,6),(20,3),(30,1.5)], 'kHz')
+V p=(36+9+2.25)/150
+S Sumo un coseno por cada raya. || Add one cosine per line. :: v(t) = 6\cos(2π10^4t) + 3\cos(2π2\cdot10^4t) + 1.5\cos(2π3\cdot10^4t)
+S Potencia: cada raya aporta Vp²/(2R). || Power: each line contributes Vp²/(2R). :: P = \frac{6^2 + 3^2 + 1.5^2}{2\cdot75} = «p*1000:0»\u{mW}
+A P = «p*1000:0» mW.
+# 2 b Armónicas de un reloj || Harmonics of a clock
+Q Una señal cuadrada de reloj oscila entre +5 V y −5 V a 1 MHz. Calculá la amplitud y la frecuencia de las tres primeras componentes no nulas. || A square clock signal swings between +5 V and −5 V at 1 MHz. Calculate the amplitude and frequency of the first three non-zero components.
+S Solo hay armónicas impares, de amplitud 4A/(nπ). || There are only odd harmonics, of amplitude 4A/(nπ). :: V_1 = \frac{4\cdot5}{π} = «20/pi:2»\u{V}
+S Divido por 3 y por 5. || Divide by 3 and by 5. :: V_3 = \frac{«20/pi:2»}{3} = «20/pi/3:2»\u{V};\quad V_5 = \frac{«20/pi:2»}{5} = «20/pi/5:2»\u{V}
+A «20/pi:2» V en 1 MHz, «20/pi/3:2» V en 3 MHz y «20/pi/5:2» V en 5 MHz. || «20/pi:2» V at 1 MHz, «20/pi/3:2» V at 3 MHz and «20/pi/5:2» V at 5 MHz.
+# 2 b Frecuencia de corte || Cut-off frequency
+Q Un filtro RC pasa bajos usa R = 4.7 kΩ y C = 10 nF. Calculá fc y la atenuación en dB a 1 kHz, 3.4 kHz y 34 kHz. || An RC low-pass filter uses R = 4.7 kΩ and C = 10 nF. Calculate fc and the attenuation in dB at 1 kHz, 3.4 kHz and 34 kHz.
+V fc=1/(2*pi*4700*1e-8); a=lambda f:-10*lg(1+(f/fc)**2)
+S Corte. || Cut-off. :: f_c = \frac{1}{2π\cdot4700\cdot10^{-8}} = «fc/1000:2»\u{kHz}
+S Aplico la fórmula en cada frecuencia. || Apply the formula at each frequency. :: 20\log\frac{1}{\sqrt{1+(1/«fc/1000:2»)^2}} = «a(1000):1»\u{dB}
+S En el corte y diez veces más arriba. || At the cut-off and ten times higher. :: 3.4\u{kHz}: «a(3400):1»\u{dB};\quad 34\u{kHz}: «a(34000):1»\u{dB}
+A fc = «fc/1000:2» kHz; «a(1000):1» dB, «a(3400):1» dB y «a(34000):1» dB. || fc = «fc/1000:2» kHz; «a(1000):1» dB, «a(3400):1» dB and «a(34000):1» dB.
+# 2 b ¿Pasa o no pasa? || Does it get through?
+Q Decí, sin calcular, qué pasa con cada señal: a) 50 Hz en un pasa altos con fc = 5 kHz; b) 50 Hz en un pasa bajos con fc = 5 kHz; c) 5 kHz en cualquiera de los dos; d) una cuadrada de 1 kHz en un pasa bajos con fc = 1.5 kHz. || Say, without calculating, what happens to each signal: a) 50 Hz in a high-pass with fc = 5 kHz; b) 50 Hz in a low-pass with fc = 5 kHz; c) 5 kHz in either of them; d) a 1 kHz square wave in a low-pass with fc = 1.5 kHz.
+S a) Está 100 veces por debajo del corte: sale 100 veces menor (−40 dB). || a) It is 100 times below the cut-off: it comes out 100 times smaller (−40 dB).
+S b) Pasa casi sin cambios. || b) It gets through almost unchanged.
+S c) Está justo en el corte: sale con el 70.7 % (−3 dB). || c) It is exactly at the cut-off: it comes out at 70.7 % (−3 dB).
+S d) Las armónicas de 3, 5, 7 kHz… se atenúan mucho: sale una onda redondeada, parecida a una senoidal. || d) The 3, 5, 7 kHz… harmonics are strongly attenuated: a rounded wave comes out, similar to a sine wave.
+A a) se elimina; b) pasa; c) −3 dB; d) sale casi una senoidal. || a) removed; b) passes; c) −3 dB; d) almost a sine wave comes out.
+# 2 i Diseñar un pasa altos || Designing a high-pass filter
+Q Diseñá un pasa altos RC con fc = 300 Hz para la entrada de un equipo telefónico, usando C = 100 nF. ¿Cuánto atenúa un zumbido de 50 Hz? || Design an RC high-pass filter with fc = 300 Hz for the input of a telephone unit, using C = 100 nF. How much does it attenuate a 50 Hz hum?
+V r=1/(2*pi*300*1e-7); h=(1/6)/sqrt(1+1/36)
+S Despejo R. || Solve for R. :: R = \frac{1}{2πf_cC} = \frac{1}{2π\cdot300\cdot10^{-7}} = «r/1000:2»\u{kΩ}
+S A 50 Hz la relación f/fc es 1/6. || At 50 Hz the ratio f/fc is 1/6. :: |H| = \frac{0.167}{\sqrt{1+0.167^2}} = «h:3» \Rightarrow «dBv(h):1»\u{dB}
+A R = «r/1000:2» kΩ (comercial: 5.1 o 5.6 kΩ); atenúa «-dBv(h):1» dB. || R = «r/1000:2» kΩ (standard value: 5.1 or 5.6 kΩ); it attenuates «-dBv(h):1» dB.
+# 2 i Limpiar una onda cuadrada || Cleaning up a square wave
+Q Una cuadrada de ±1 V y 1 kHz entra a un pasa bajos RC con fc = 1 kHz. Calculá la amplitud de la fundamental y de la tercera armónica a la salida. ¿Qué porcentaje de la fundamental es la tercera, antes y después? || A ±1 V, 1 kHz square wave enters an RC low-pass filter with fc = 1 kHz. Calculate the amplitude of the fundamental and the third harmonic at the output. What percentage of the fundamental is the third harmonic, before and after?
+V a1=4/pi;a3=a1/3;o1=a1/sqrt(2);o3=a3/sqrt(10)
+S Entrada. || Input. :: V_1 = \frac{4}{π} = «a1:3»\u{V};\quad V_3 = «a3:3»\u{V}
+S Ganancia del filtro. || Filter gain. :: |H_1| = \frac{1}{\sqrt{1+1}} = 0.707;\quad |H_3| = \frac{1}{\sqrt{1+9}} = 0.316
+S Salida. || Output. :: «a1:3»\cdot0.707 = «o1:3»\u{V};\quad «a3:3»\cdot0.316 = «o3:3»\u{V}
+S Porcentajes. || Percentages. :: \frac{«a3:3»}{«a1:3»} = 33.3\%;\quad \frac{«o3:3»}{«o1:3»} = «o3/o1*100:1»\%
+A «o1:2» V y «o3:3» V; pasa del 33.3 % al «o3/o1*100:1» %. || «o1:2» V and «o3:3» V; it goes from 33.3 % to «o3/o1*100:1» %.
+# 2 i ¿Cuánta potencia entra? || How much power gets in?
+Q Una cuadrada de ±A y frecuencia f₀ pasa por un filtro ideal que solo deja pasar hasta 6f₀. ¿Qué porcentaje de la potencia sale? || A ±A square wave of frequency f₀ goes through an ideal filter that only lets frequencies up to 6f₀ through. What percentage of the power comes out?
+V p=8/pi**2*(1+1/9+1/25)
+S Potencia total normalizada de la cuadrada. || Total normalised power of the square wave. :: P = A^2
+S Pasan las armónicas 1, 3 y 5. || Harmonics 1, 3 and 5 get through. :: P' = \frac{1}{2}\left(\frac{4A}{π}\right)^2\left(1 + \frac{1}{9} + \frac{1}{25}\right) = «p:3»A^2
+A «p*100:1» %.
+# 2 a Diodo y armónicas || Diode and harmonics
+Q Un elemento no lineal tiene salida $y = 2x + 0.5x^2$. Entra $x = 2\cos(2πf_1t)$ con f₁ = 10 kHz. ¿Qué frecuencias salen y con qué amplitud? ¿Por qué esto importa para modular? || A non-linear element has output $y = 2x + 0.5x^2$. The input is $x = 2\cos(2πf_1t)$ with f₁ = 10 kHz. Which frequencies come out and with what amplitude? Why does this matter for modulation?
+S Reemplazo. || Substitute. :: y = 4\cos(2πf_1t) + 0.5\cdot4\cos^2(2πf_1t)
+S Uso la identidad del coseno al cuadrado. || Use the cosine squared identity. :: \cos^2 a = \frac{1 + \cos 2a}{2} \Rightarrow y = 1 + 4\cos(2πf_1t) + \cos(2π2f_1t)
+S Aparecieron dos frecuencias que no estaban: 0 y 20 kHz. Con dos señales de entrada aparecen también la suma y la diferencia. || Two frequencies that were not there have appeared: 0 and 20 kHz. With two input signals the sum and the difference also appear.
+A 1 V en continua, 4 V en 10 kHz y 1 V en 20 kHz. Solo un elemento no lineal crea frecuencias nuevas, y modular es crear frecuencias nuevas. || 1 V DC, 4 V at 10 kHz and 1 V at 20 kHz. Only a non-linear element creates new frequencies, and modulating means creating new frequencies.
+# 2 a Un pulso cada vez más corto || An ever shorter pulse
+Q Un pulso rectangular de 5 V dura 2 µs. a) ¿En qué frecuencia está el primer cero de su espectro? b) ¿Cuánto vale el espectro en f = 0? c) Si el pulso se acorta a 0.5 µs, ¿qué pasa con los dos valores? || A 5 V rectangular pulse lasts 2 µs. a) At what frequency is the first zero of its spectrum? b) What is the value of the spectrum at f = 0? c) If the pulse is shortened to 0.5 µs, what happens to both values?
+S Primer cero. || First zero. :: f = \frac{1}{τ} = \frac{1}{2\u{µs}} = 500\u{kHz}
+S En f = 0 el espectro vale el área del pulso. || At f = 0 the spectrum equals the area of the pulse. :: V(0) = Aτ = 5\cdot2 = 10\u{µV·s}
+S Con 0.5 µs. || With 0.5 µs. :: f = 2\u{MHz};\quad V(0) = 2.5\u{µV·s}
+A a) 500 kHz; b) 10 µV·s; c) 2 MHz y 2.5 µV·s: cuatro veces más ancho y cuatro veces más bajo. || a) 500 kHz; b) 10 µV·s; c) 2 MHz and 2.5 µV·s: four times wider and four times lower.

@@ -1,0 +1,62 @@
+% Clase 1: el transmisor || Class 1: the transmitter
+= cover Cómo elige una radio una sola emisora || How a radio picks a single station
+N Capítulo de 5 clases. Si hay una radio vieja para abrir, traerla a la clase 3. || A 5-class chapter. If there is an old radio to open, bring it to class 3.
+= ask Para arrancar || To start with
+Q A la antena de una radio llegan todas las emisoras a la vez. ¿Cómo hace para que escuches una sola? || Every station reaches a radio antenna at the same time. How does it let you hear only one?
+B La antena elige || The antenna selects
+B Un filtro fijo y un oscilador que se mueve || A fixed filter and an oscillator that moves
+B Escucha la más fuerte || It listens to the loudest
+N Respuesta: B. En lugar de mover el filtro, se mueve la emisora hasta el filtro. Esa es toda la idea del superheterodino. || Answer: B. Instead of moving the filter, the station is moved to the filter. That is the whole idea of the superheterodyne.
+= fig ¿Dónde conviene modular? || Where is it better to modulate?
+F tx_am
+B **Bajo nivel:** modula primero y amplifica después. Etapas lineales, poco rendimiento. || **Low level:** modulates first and amplifies later. Linear stages, low efficiency.
+B **Alto nivel:** modula en la última etapa, clase C. Mucho rendimiento, amplificador de audio grande. || **High level:** modulates in the last stage, class C. High efficiency, large audio amplifier.
+N El trabajo práctico 3 es de bajo nivel. Una emisora de 50 kW es de alto nivel. || Assignment 3 is low level. A 50 kW station is high level.
+% Clase 2: el detector || Class 2: the detector
+= fig Un diodo, una resistencia y un capacitor || A diode, a resistor and a capacitor
+F envdet
+B El diodo deja pasar los picos positivos. || The diode lets the positive peaks through.
+B El capacitor los une y recupera la envolvente. || The capacitor joins them and recovers the envelope.
+N Relacionarlo con el rectificador de una fuente: es el mismo circuito con otra constante de tiempo. || Relate it to a power supply rectifier: it is the same circuit with another time constant.
+= gif RC ni muy chico ni muy grande || RC neither too small nor too large
+A det
+M \frac{1}{f_c} \ll RC \le \frac{\sqrt{1 - m^2}}{m\cdot2πf_m}
+B Chico: queda rizado. || Small: ripple remains.
+B Grande: no puede bajar con la envolvente. || Large: it cannot follow the envelope down.
+N La animación recorre RC de 0,5 a 60 µs. Pedir que elijan el mejor valor a ojo y calcularlo después. || The animation sweeps RC from 0.5 to 60 µs. Ask them to choose the best value by eye and then calculate it.
+= ex Diseñar el detector || Designing the detector
+X 5.6
+N Recordar que se elige un valor comercial, no el exacto. || Remind them that a standard value is chosen, not the exact one.
+% Clase 3: el superheterodino || Class 3: the superheterodyne
+= fig Todas las emisoras terminan en 455 kHz || Every station ends up at 455 kHz
+F superhet
+M f_{[[osc|osc]]} = f_o + [[FI|IF]]
+B El mezclador traslada la emisora elegida a la FI. || The mixer moves the chosen station to the IF.
+B El filtro de FI es fijo y muy selectivo. || The IF filter is fixed and very selective.
+N Seguir una emisora de 790 kHz con el dedo por todos los bloques, diciendo la frecuencia en cada punto. || Follow a 790 kHz station through every block with your finger, saying the frequency at each point.
+= gif Girar el dial mueve el oscilador || Turning the dial moves the oscillator
+A rx
+B El oscilador va siempre 455 kHz arriba. || The oscillator is always 455 kHz above.
+B La imagen va 910 kHz arriba. || The image is 910 kHz above.
+B El filtro de RF tiene que rechazarla. || The RF filter has to reject it.
+N Detener la mirada en la emisora que cae en la imagen: es la que se cuela si el filtro de RF es malo. || Look closely at the station that falls on the image: it is the one that slips in if the RF filter is poor.
+% Clase 4: la imagen || Class 4: the image
+= fig La imagen: otra emisora que llega al mismo lugar || The image: another station that arrives at the same place
+F image_f
+M f_{[[img|img]]} = f_o + 2[[FI|IF]]
+B Se elimina **antes** del mezclador. || It is removed **before** the mixer.
+B Una FI más alta la aleja y facilita el filtro. || A higher IF pushes it away and makes filtering easier.
+N Pregunta de parcial frecuente: por qué no la elimina el filtro de FI. || A frequent midterm question: why the IF filter does not remove it.
+= ex Se escuchan dos emisoras || Two stations are heard
+X 5.7
+N Empezar por el síntoma y deducir el bloque que falla. || Start from the symptom and work out which block is failing.
+% Clase 5: receptor completo || Class 5: complete receiver
+= ex De la antena al parlante || From the antenna to the loudspeaker
+X 5.9
+N Integra los capítulos 1, 3 y 5. Es un buen repaso general antes del parcial. || It combines chapters 1, 3 and 5. A good general review before the midterm.
+= end Para llevarse || To take away
+K El detector de envolvente es un rectificador con el RC bien elegido. || The envelope detector is a rectifier with a well-chosen RC.
+K El superheterodino mueve la emisora hasta un filtro fijo. || The superheterodyne moves the station to a fixed filter.
+K La imagen está a dos FI y solo se elimina antes del mezclador. || The image is two IFs away and can only be removed before the mixer.
+H Guía de ejercicios, capítulo 5: del 5.1 al 5.5 después de la clase 3; del 5.6 al 5.8 para el parcial; 5.9 y 5.10 como desafío. || Exercise guide, chapter 5: 5.1 to 5.5 after class 3; 5.6 to 5.8 for the midterm; 5.9 and 5.10 as a challenge.
+N Pedir que en casa busquen el número de FI en la hoja de datos de una radio. || Ask them to look up the IF in the data sheet of a radio at home.

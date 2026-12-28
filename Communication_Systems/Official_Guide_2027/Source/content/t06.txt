@@ -1,0 +1,70 @@
+# 6 Modulación de frecuencia y de fase (FM y PM) || Frequency and phase modulation (FM and PM)
+I En AM el ruido entra por la amplitud, justo donde está el mensaje. Edwin Armstrong propuso en 1933 algo que parecía absurdo: gastar veinte veces más ancho de banda para escuchar sin ruido. Hoy es la FM. || In AM, noise gets in through the amplitude, exactly where the message is. In 1933 Edwin Armstrong proposed something that seemed absurd: spending twenty times more bandwidth to listen without noise. Today we call it FM.
+G Explicar la diferencia entre FM y PM, y cómo se obtiene una con la otra. || Explain the difference between FM and PM, and how to get one from the other.
+G Calcular desviación, índice β y ancho de banda por Carson. || Calculate deviation, index β and Carson bandwidth.
+G Dibujar el espectro con la tabla de Bessel. || Draw the spectrum with the Bessel table.
+G Describir cómo se genera y se detecta FM. || Describe how FM is generated and detected.
+H La amplitud no cambia: cambia el ángulo || The amplitude does not change: the angle does
+FIG fm_pm :: En FM la onda está más apretada cuando el mensaje es máximo. En PM, cuando el mensaje sube más rápido. || In FM the wave is most compressed when the message is at its maximum. In PM, when the message is rising fastest.
+M s_{FM}(t) = A_c\cos(2πf_ct + β\sin 2πf_mt);\quad s_{PM}(t) = A_c\cos(2πf_ct + β_p\cos 2πf_mt)
+P En **FM** la frecuencia instantánea sigue al mensaje: || In **FM** the instantaneous frequency follows the message:
+M f_i = f_c + k_f\cdot m(t);\quad Δf = k_f\cdot A_m;\quad β = \frac{Δf}{f_m} :: $k_f$ en Hz/V. $Δf$ es la desviación de pico: cuánto se aparta la frecuencia de $f_c$. || $k_f$ in Hz/V. $Δf$ is the peak deviation: how far the frequency moves away from $f_c$.
+P En **PM** es la fase la que sigue al mensaje: || In **PM** it is the phase that follows the message:
+M β_p = Δθ = k_p\cdot A_m;\quad Δf = β_p\cdot f_m :: $k_p$ en rad/V. || $k_p$ in rad/V.
+T Si duplico… | FM | PM || If I double… | FM | PM
+T la amplitud del audio | Δf y β se duplican | Δf y β se duplican || the audio amplitude | Δf and β double | Δf and β double
+T la frecuencia del audio | Δf igual, β baja a la mitad | β igual, Δf se duplica || the audio frequency | Δf stays, β halves | β stays, Δf doubles
+K Con un solo tono, FM y PM se ven iguales en el osciloscopio. Se distinguen al cambiar la frecuencia del tono. || With a single tone, FM and PM look the same on the oscilloscope. They can be told apart by changing the tone frequency.
+P Además, FM es PM con el mensaje **integrado** antes, y PM es FM con el mensaje **derivado** antes. Un mismo modulador sirve para las dos. || Also, FM is PM with the message **integrated** first, and PM is FM with the message **differentiated** first. The same modulator can do both.
+H El espectro: muchas bandas laterales || The spectrum: many sidebands
+P En AM un tono crea dos rayas. En FM crea infinitas, separadas $f_m$ entre sí. La amplitud de cada una la dan las **funciones de Bessel** $J_n(β)$: || In AM one tone creates two lines. In FM it creates infinitely many, spaced $f_m$ apart. The amplitude of each one is given by the **Bessel functions** $J_n(β)$:
+M s(t) = A_c\sum_{n} J_n(β)\cos 2π(f_c + nf_m)t
+FIG bessel :: Para leer: con β = 2 la portadora vale 0.22 y el primer par 0.58. Con β = 2.405 la portadora desaparece. || How to read it: with β = 2 the carrier is 0.22 and the first pair is 0.58. With β = 2.405 the carrier disappears.
+T β | J₀ | J₁ | J₂ | J₃ | J₄ | J₅ | J₆ | J₇ | J₈
+T 0.25 | 0.98 | 0.12 | 0.01
+T 0.5 | 0.94 | 0.24 | 0.03
+T 1 | 0.77 | 0.44 | 0.11 | 0.02
+T 2 | 0.22 | 0.58 | 0.35 | 0.13 | 0.03 | 0.01
+T 3 | −0.26 | 0.34 | 0.49 | 0.31 | 0.13 | 0.04 | 0.01
+T 4 | −0.40 | −0.07 | 0.36 | 0.43 | 0.28 | 0.13 | 0.05 | 0.02
+T 5 | −0.18 | −0.33 | 0.05 | 0.36 | 0.39 | 0.26 | 0.13 | 0.05 | 0.02
+P La potencia total no cambia al modular, porque la amplitud es constante. Solo se reparte distinto: || The total power does not change with modulation, because the amplitude is constant. It is just shared out differently:
+M P_t = \frac{A_c^2}{2R};\quad J_0^2 + 2(J_1^2 + J_2^2 + J_3^2 + \dots) = 1
+H La regla de Carson || Carson's rule
+M B_T = 2(Δf + f_m) = 2(β + 1)f_m :: Dentro de este ancho está al menos el 98 % de la potencia. || At least 98 % of the power is inside this bandwidth.
+FIG fm_spec :: A mayor β, más bandas y más ancho. En naranja, la regla de Carson. || The larger β, the more sidebands and the wider the signal. Carson's rule is shown in orange.
+X fm :: Dejá fm en 15 kHz y subí Δf desde cero: primero parece AM y después se abre. Buscá el valor de β en que la portadora desaparece. || Leave fm at 15 kHz and raise Δf from zero: at first it looks like AM and then it spreads. Find the value of β at which the carrier disappears.
+E Una emisora de FM || An FM station
+Q La norma de radiodifusión fija Δf = 75 kHz y audio de hasta 15 kHz. Calculá β y el ancho de banda. || The broadcasting standard sets Δf = 75 kHz and audio up to 15 kHz. Calculate β and the bandwidth.
+S Índice de modulación. || Modulation index. :: β = \frac{75}{15} = 5
+S Carson. || Carson. :: B_T = 2(75 + 15) = 180\u{kHz}
+A Entra en el canal de 200 kHz que tiene cada emisora. || It fits in the 200 kHz channel assigned to each station.
+E Dibujar el espectro || Drawing the spectrum
+V j=[.22,.58,.35,.13]
+Q $s(t) = 10\cos(2π10^8t + 2\sin 2π10^4t)$ volts sobre 50 Ω. Calculá Δf, el ancho de banda, las rayas y la potencia. || $s(t) = 10\cos(2π10^8t + 2\sin 2π10^4t)$ volts across 50 Ω. Calculate Δf, the bandwidth, the lines and the power.
+S Leo los datos de la fórmula. || Read the data from the formula. :: f_c = 100\u{MHz};\quad f_m = 10\u{kHz};\quad β = 2
+S Desviación y ancho de banda. || Deviation and bandwidth. :: Δf = 2\cdot10 = 20\u{kHz};\quad B_T = 2(2+1)10 = 60\u{kHz}
+S Amplitudes con la tabla. || Amplitudes from the table. :: 10J_0 = 2.2\u{V};\quad 10J_1 = 5.8\u{V};\quad 10J_2 = 3.5\u{V};\quad 10J_3 = 1.3\u{V}
+S Potencia total. || Total power. :: P = \frac{10^2}{2\cdot50} = 1\u{W}
+H Generar y detectar || Generating and detecting
+B **Modulador directo:** un oscilador cuya capacidad cambia con el audio (varicap), es decir un VCO. || **Direct modulator:** an oscillator whose capacitance changes with the audio (varactor), that is, a VCO.
+B **Modulador indirecto (Armstrong):** genera FM de banda angosta muy estable y la ensancha con multiplicadores de frecuencia. Multiplicar por $N$ multiplica también $Δf$ y $β$. || **Indirect modulator (Armstrong):** generates very stable narrowband FM and widens it with frequency multipliers. Multiplying by $N$ also multiplies $Δf$ and $β$.
+B **Detector por pendiente:** un filtro convierte los cambios de frecuencia en cambios de amplitud, y un detector de envolvente hace el resto. || **Slope detector:** a filter turns the frequency changes into amplitude changes, and an envelope detector does the rest.
+B **PLL:** un oscilador persigue a la señal; la tensión que lo corrige es el audio. || **PLL:** an oscillator chases the signal; the voltage that corrects it is the audio.
+FIG pll :: El PLL como detector de FM. || The PLL as an FM detector.
+P Antes del detector, un **limitador** recorta la amplitud. Con ella se va casi todo el ruido: esa es la ventaja de la FM. || Before the detector, a **limiter** clips the amplitude. Almost all of the noise goes away with it: that is the advantage of FM.
+FIG stereo :: La FM estéreo manda la suma y la diferencia de los canales. Una radio mono usa solo la suma. || Stereo FM sends the sum and the difference of the channels. A mono radio uses only the sum.
+T | AM | FM comercial || | AM | Broadcast FM
+T Banda | 535 a 1705 kHz | 88 a 108 MHz || Band | 535 to 1705 kHz | 88 to 108 MHz
+T Ancho de canal | 10 kHz | 200 kHz || Channel width | 10 kHz | 200 kHz
+T Audio | 5 kHz | 15 kHz estéreo || Audio | 5 kHz | 15 kHz stereo
+T FI | 455 kHz | 10.7 MHz || IF | 455 kHz | 10.7 MHz
+T Alcance | Cientos de km | Unos 50 a 80 km || Range | Hundreds of km | About 50 to 80 km
+U ¿Cuánto mejora la FM? || How much better is FM?
+UP Para un tono y por encima del umbral, la relación señal a ruido a la salida del detector es: || For one tone and above the threshold, the signal-to-noise ratio at the detector output is:
+UM \left(\frac{S}{N}\right)_o = \frac{3}{2}β^2\cdot\frac{S}{N_0f_m} :: Con β = 5 son 37.5 veces: casi 16 dB más que una banda base con la misma potencia. || With β = 5 this is 37.5 times: almost 16 dB more than baseband with the same power.
+UP El precio es el **efecto umbral**: si la relación de entrada baja de unos 10 dB, la calidad se derrumba de golpe. Además el ruido detectado crece con la frecuencia, por eso se refuerzan los agudos al transmitir (**preénfasis**, 75 µs en la Argentina) y se atenúan al recibir (**deénfasis**). || The price is the **threshold effect**: if the input ratio falls below about 10 dB, quality collapses suddenly. The detected noise also grows with frequency, so treble is boosted when transmitting (**pre-emphasis**, 75 µs in Argentina) and cut when receiving (**de-emphasis**).
+C ¿Por qué la FM resiste mejor el ruido? || Why does FM resist noise better? :: Porque la información está en la frecuencia, y el ruido afecta sobre todo a la amplitud, que se recorta con el limitador. || Because the information is in the frequency, and noise mostly affects the amplitude, which is clipped by the limiter.
+C En FM, si subo el volumen del micrófono, ¿qué cambia? || In FM, if I turn up the microphone volume, what changes? :: Crece Δf, y con ella β y el ancho de banda. La potencia transmitida no cambia. || Δf grows, and with it β and the bandwidth. The transmitted power does not change.
+C ¿Qué ancho ocupa una FM con β = 0.2 y fm = 3 kHz? || What bandwidth does FM with β = 0.2 and fm = 3 kHz take up? :: Unos 2·fm = 6 kHz, como AM (con Carson, 7.2 kHz). || About 2·fm = 6 kHz, like AM (7.2 kHz with Carson).
+R Couch, secciones 4-13, 4-14 y 5-6 a 5-8. Carlson, cap. 5 y sección 10{.}3. || Couch, sections 4-13, 4-14 and 5-6 to 5-8. Carlson, ch. 5 and section 10{.}3.

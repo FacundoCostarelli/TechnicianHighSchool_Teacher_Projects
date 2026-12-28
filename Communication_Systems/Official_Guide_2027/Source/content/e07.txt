@@ -1,0 +1,36 @@
+# 7 b Longitud de onda || Wavelength
+Q Calculá la longitud de onda de a) Radio Nacional AM 870 kHz, b) una FM en 95 MHz, c) Bluetooth en 2.45 GHz, d) el 5G en 3.5 GHz. || Calculate the wavelength of a) an AM station at 870 kHz, b) an FM station at 95 MHz, c) Bluetooth at 2.45 GHz, d) 5G at 3.5 GHz.
+S Con f en MHz, λ = 300/f en metros. || With f in MHz, λ = 300/f in metres. :: \frac{300}{0.87} = «300/.87:0»\u{m};\quad \frac{300}{95} = «300/95:2»\u{m}
+S Microondas. || Microwaves. :: \frac{300}{2450} = «30000/2450:1»\u{cm};\quad \frac{300}{3500} = «30000/3500:1»\u{cm}
+A a) «300/.87:0» m; b) «300/95:2» m; c) «30000/2450:1» cm; d) «30000/3500:1» cm.
+# 7 b Cortar un dipolo || Cutting a dipole
+Q ¿Cuánto mide en total un dipolo de media onda real (largo = 142.5/f) para a) 95 MHz y b) 433 MHz? ¿Y un monopolo de λ/4 para el portón de 433 MHz? || How long is a real half-wave dipole (length = 142.5/f) for a) 95 MHz and b) 433 MHz? And a λ/4 monopole for a 433 MHz gate remote?
+S FM. || FM. :: \frac{142.5}{95} = 1.5\u{m}
+S Portón. || Gate. :: \frac{142.5}{433} = «14250/433:1»\u{cm}
+S El monopolo es la mitad. || The monopole is half. :: \frac{«14250/433:1»}{2} = «14250/866:1»\u{cm}
+A a) 1.50 m; b) «14250/433:1» cm; monopolo de «14250/866:1» cm. || a) 1.50 m; b) «14250/433:1» cm; «14250/866:1» cm monopole.
+# 7 b Doblar la distancia || Doubling the distance
+Q A 1 km de una antena se reciben −40 dBm. ¿Cuánto se recibe, en espacio libre, a 2 km, a 4 km y a 10 km? || −40 dBm are received 1 km from an antenna. How much is received, in free space, at 2 km, 4 km and 10 km?
+S Cada duplicación resta 6 dB. || Each doubling subtracts 6 dB. :: -40 - 6 = -46\u{dBm};\quad -46 - 6 = -52\u{dBm}
+S Diez veces más lejos. || Ten times farther. :: -40 - 20\log 10 = -60\u{dBm}
+A −46, −52 y −60 dBm. || −46, −52 and −60 dBm.
+# 7 i Enlace entre dos escuelas || Link between two schools
+Q Dos escuelas a 8 km se conectan en 5.8 GHz con parabólicas de 30 dBi y 23 dBm de transmisión. a) Calculá la potencia recibida. b) Si el equipo necesita −72 dBm, ¿cuánto margen hay para lluvia y árboles? || Two schools 8 km apart are connected at 5.8 GHz with 30 dBi dishes and 23 dBm of transmit power. a) Calculate the received power. b) If the unit needs −72 dBm, how much margin is there for rain and trees?
+V l=32.4+20*lg(5800)+20*lg(8); p=23+60-l
+S Pérdida del camino. || Path loss. :: L = 32.4 + 20\log 5800 + 20\log 8 = «l:1»\u{dB}
+S Sumo. || Add up. :: P_r = 23 + 30 + 30 - «l:1» = «p:1»\u{dBm}
+S Margen. || Margin. :: «p:1» - (-72) = «p+72:1»\u{dB}
+A a) «p:1» dBm; b) «p+72:1» dB.
+# 7 i Leer un diagrama || Reading a pattern
+Q Una Yagi de 12 dBi irradia 2 W. a) ¿Qué potencia tendría que darle a una antena isotrópica para que en la mejor dirección se reciba lo mismo (PIRE)? b) Por detrás irradia 15 dB menos que por delante: ¿cuánto es la PIRE hacia atrás? || A 12 dBi Yagi radiates 2 W. a) What power would an isotropic antenna need for the same reception in the best direction (EIRP)? b) Backwards it radiates 15 dB less than forwards: what is the backward EIRP?
+S En dBm. || In dBm. :: 2\u{W} = 33\u{dBm};\quad [[PIRE|EIRP]] = 33 + 12 = 45\u{dBm} = «w(45):0»\u{W}
+S Hacia atrás. || Backwards. :: 45 - 15 = 30\u{dBm} = 1\u{W}
+A a) 45 dBm, unos «w(45):0» W; b) 1 W. || a) 45 dBm, about «w(45):0» W; b) 1 W.
+# 7 a Una antena para Marte || An antenna for Mars
+Q Una sonda transmite 20 W en 8.4 GHz con una antena de 47 dBi desde 200 millones de km. En la Tierra la recibe una parabólica de 35 m con eficiencia 0.6. Calculá a) la ganancia de la parabólica, b) la pérdida del camino, c) la potencia recibida. || A probe transmits 20 W at 8.4 GHz with a 47 dBi antenna from 200 million km. On Earth a 35 m dish with efficiency 0.6 receives it. Calculate a) the dish gain, b) the path loss, c) the received power.
+V la=3e8/8.4e9; g=dB(.6*(pi*35/la)**2); l=32.4+20*lg(8400)+20*lg(2e8); p=dbm(20)+47+g-l
+S Longitud de onda. || Wavelength. :: λ = \frac{3\cdot10^8}{8.4\cdot10^9} = «la*100:2»\u{cm}
+S Ganancia. || Gain. :: G = 10\log\left[0.6\left(\frac{π\cdot35}{0.0357}\right)^2\right] = «g:1»\u{dBi}
+S Pérdida. || Loss. :: L = 32.4 + 20\log 8400 + 20\log(2\cdot10^8) = «l:1»\u{dB}
+S Potencia. || Power. :: P_r = 43 + 47 + «g:1» - «l:1» = «p:1»\u{dBm}
+A a) «g:1» dBi; b) «l:1» dB; c) «p:1» dBm, cerca de una billonésima de miliwatt. Se recibe igual porque el ancho de banda es chico y el receptor está enfriado. || a) «g:1» dBi; b) «l:1» dB; c) «p:1» dBm, about a trillionth of a milliwatt. It is still received because the bandwidth is small and the receiver is cooled.

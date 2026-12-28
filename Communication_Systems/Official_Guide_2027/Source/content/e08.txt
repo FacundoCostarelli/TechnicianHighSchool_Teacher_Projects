@@ -1,0 +1,71 @@
+# 8 b ¿A cuánto muestreo? || How fast should I sample?
+Q Indicá la mínima frecuencia de muestreo teórica para a) voz de hasta 3.4 kHz, b) música de hasta 20 kHz, c) un sensor de temperatura que cambia como máximo a 0.1 Hz. || State the minimum theoretical sampling frequency for a) voice up to 3.4 kHz, b) music up to 20 kHz, c) a temperature sensor that changes at 0.1 Hz at most.
+S El doble de la frecuencia máxima. || Twice the maximum frequency. :: 6.8\u{kHz};\quad 40\u{kHz};\quad 0.2\u{Hz}
+S En la práctica se usa un poco más (8 kHz y 44.1 kHz) para que el filtro antialias tenga lugar. || In practice a little more is used (8 kHz and 44.1 kHz) to leave room for the anti-aliasing filter.
+A a) 6.8 kHz; b) 40 kHz; c) 0.2 Hz (una muestra cada 5 s). || a) 6.8 kHz; b) 40 kHz; c) 0.2 Hz (one sample every 5 s).
+# 8 b Frecuencias falsas || False frequencies
+Q Se muestrea a 8 kHz sin filtro antialias. ¿Qué frecuencia se escucha si entran tonos de a) 3 kHz, b) 5 kHz, c) 7.5 kHz, d) 9 kHz? || Sampling is done at 8 kHz without an anti-aliasing filter. What frequency is heard if the input tones are a) 3 kHz, b) 5 kHz, c) 7.5 kHz, d) 9 kHz?
+S Hasta fs/2 = 4 kHz se escucha bien. || Up to fs/2 = 4 kHz it is heard correctly. :: 3\u{kHz} \to 3\u{kHz}
+S Por encima aparece la distancia a fs. || Above that the distance to fs appears. :: |5-8| = 3\u{kHz};\quad |7.5-8| = 0.5\u{kHz};\quad |9-8| = 1\u{kHz}
+A a) 3 kHz; b) 3 kHz; c) 0.5 kHz; d) 1 kHz.
+# 8 b Niveles y bits || Levels and bits
+Q Un conversor de 10 bits trabaja entre 0 y 5 V. Calculá M, Δ y el error máximo. ¿Qué código le toca a 3.3 V? || A 10-bit converter works between 0 and 5 V. Calculate M, Δ and the maximum error. Which code does 3.3 V get?
+V d=5/1024; k=floor(3.3/d)
+S Niveles y escalón. || Levels and step. :: M = 2^{10} = 1024;\quad Δ = \frac{5}{1024} = «d*1000:2»\u{mV}
+S Error. || Error. :: e = \frac{Δ}{2} = «d*500:2»\u{mV}
+S Código: cuántos escalones enteros entran. || Code: how many whole steps fit. :: \frac{3.3}{0.004883} = 675.8 \Rightarrow «k» = «format(k,"010b")»_2
+A M = 1024; Δ = «d*1000:2» mV; ±«d*500:2» mV; código «k». || M = 1024; Δ = «d*1000:2» mV; ±«d*500:2» mV; code «k».
+# 8 b Tasa de bits || Bit rate
+Q Calculá la tasa de bits de a) un canal telefónico (8 kHz, 8 bits), b) un CD (44.1 kHz, 16 bits, estéreo). ¿Cuántos MB ocupa una canción de 4 minutos de CD? || Calculate the bit rate of a) a telephone channel (8 kHz, 8 bits), b) a CD (44.1 kHz, 16 bits, stereo). How many MB does a 4-minute CD song take?
+S Teléfono. || Telephone. :: R = 8\cdot8 = 64\u{kbit/s}
+S CD. || CD. :: R = 44.1\cdot16\cdot2 = 1411.2\u{kbit/s}
+S Canción: bits totales dividido 8. || Song: total bits divided by 8. :: \frac{1411.2\cdot10^3\cdot240}{8} = «1411.2e3*240/8/1e6:1»\u{MB}
+A a) 64 kbit/s; b) 1411.2 kbit/s; unos «1411.2e3*240/8/1e6:0» MB. || a) 64 kbit/s; b) 1411.2 kbit/s; about «1411.2e3*240/8/1e6:0» MB.
+# 8 b Dibujar códigos de línea || Drawing line codes
+Q Dibujá la secuencia 1 0 1 1 0 0 1 en unipolar NRZ, polar NRZ, AMI con retorno a cero y Manchester (1: alto-bajo). || Draw the sequence 1 0 1 1 0 0 1 in unipolar NRZ, polar NRZ, return-to-zero AMI and Manchester (1: high-low).
+S Unipolar: 1 = +A, 0 = 0. Polar: 1 = +A, 0 = −A. || Unipolar: 1 = +A, 0 = 0. Polar: 1 = +A, 0 = −A.
+S AMI: el 0 es 0 y los unos alternan +A y −A durante medio bit. || AMI: 0 is 0 and the ones alternate +A and −A for half a bit.
+S Manchester: siempre hay un salto en la mitad del bit. || Manchester: there is always a jump in the middle of the bit.
+FS linecodes(L)
+A Los cuatro dibujos están en la guía resuelta. || The four drawings are in the solved guide.
+# 8 i Diseñar un PCM || Designing a PCM system
+Q Se quiere digitalizar audio de hasta 15 kHz con S/N de al menos 70 dB, muestreando a 32 kHz. Calculá a) los bits por muestra, b) la S/N que se consigue, c) la tasa de bits. || Audio up to 15 kHz must be digitised with an S/N of at least 70 dB, sampling at 32 kHz. Calculate a) the bits per sample, b) the S/N achieved, c) the bit rate.
+V n=ceil((70-1.76)/6.02)
+S Despejo n. || Solve for n. :: n \ge \frac{70 - 1.76}{6.02} = «(70-1.76)/6.02:2» \Rightarrow n = «n»
+S S/N real. || Actual S/N. :: 6.02\cdot«n» + 1.76 = «6.02*n+1.76:1»\u{dB}
+S Tasa. || Rate. :: R = «n»\cdot32 = «n*32»\u{kbit/s}
+A a) «n» bits; b) «6.02*n+1.76:1» dB; c) «n*32» kbit/s.
+# 8 i Cuantizar a mano || Quantising by hand
+Q Un cuantizador de 3 bits trabaja entre −4 V y +4 V. Las muestras son 0.7, 2.6, 3.8 y −1.3 V. Escribí el código de cada una (000 es el nivel más bajo), el valor que reconstruye el receptor y el error. || A 3-bit quantiser works between −4 V and +4 V. The samples are 0.7, 2.6, 3.8 and −1.3 V. Write the code of each one (000 is the lowest level), the value the receiver rebuilds and the error.
+S Escalón de 1 V: el nivel k va de −4 + k a −3 + k, y se reconstruye en el medio. || Step of 1 V: level k goes from −4 + k to −3 + k, and is rebuilt at its middle. :: Δ = \frac{8}{8} = 1\u{V}
+S 0.7 V está entre 0 y 1: k = 4. || 0.7 V is between 0 and 1: k = 4. :: 100 \to 0.5\u{V}\ (e = -0.2)
+S 2.6 V: k = 6. || 2.6 V: k = 6. :: 110 \to 2.5\u{V}\ (e = -0.1)
+S 3.8 V: k = 7. || 3.8 V: k = 7. :: 111 \to 3.5\u{V}\ (e = -0.3)
+S −1.3 V está entre −2 y −1: k = 2. || −1.3 V is between −2 and −1: k = 2. :: 010 \to -1.5\u{V}\ (e = -0.2)
+A 100, 110, 111 y 010; 0.5, 2.5, 3.5 y −1.5 V. Ningún error supera 0.5 V. || 100, 110, 111 and 010; 0.5, 2.5, 3.5 and −1.5 V. No error exceeds 0.5 V.
+# 8 i Trama E1 || E1 frame
+Q Una trama E1 lleva 32 canales de 8 bits y se repite cada 125 µs. Calculá a) los bits por trama, b) la tasa, c) la duración de un bit, d) la eficiencia si 30 canales son de voz. || An E1 frame carries 32 channels of 8 bits and repeats every 125 µs. Calculate a) the bits per frame, b) the rate, c) the duration of a bit, d) the efficiency if 30 channels carry voice.
+S Bits. || Bits. :: 32\cdot8 = 256
+S Tasa. || Rate. :: R = \frac{256}{125\u{µs}} = 2.048\u{Mbit/s}
+S Bit. || Bit. :: T_b = \frac{1}{2.048\cdot10^6} = 488\u{ns}
+S Eficiencia. || Efficiency. :: \frac{30}{32} = 93.75\%
+A a) 256; b) 2.048 Mbit/s; c) 488 ns; d) 93.75 %.
+# 8 i Ocho sensores || Eight sensors
+Q Un sistema multiplexa 8 sensores de 100 Hz de ancho de banda. Cada uno se muestrea un 25 % por encima de Nyquist con 12 bits, y cada trama agrega 4 bits de sincronismo. Calculá a) fs, b) los bits por trama, c) la tasa total, d) el ancho de banda mínimo en banda base con pulsos de Nyquist y roll-off 0.5. || A system multiplexes 8 sensors with a 100 Hz bandwidth. Each one is sampled 25 % above Nyquist with 12 bits, and each frame adds 4 synchronisation bits. Calculate a) fs, b) the bits per frame, c) the total rate, d) the minimum baseband bandwidth with Nyquist pulses and roll-off 0.5.
+S Muestreo. || Sampling. :: f_s = 1.25\cdot2\cdot100 = 250\u{Hz}
+S Trama. || Frame. :: 8\cdot12 + 4 = 100\u{bits}
+S Tasa. || Rate. :: R = 100\cdot250 = 25\u{kbit/s}
+S Ancho de banda. || Bandwidth. :: B = \frac{R}{2}(1 + r) = \frac{25}{2}\cdot1.5 = 18.75\u{kHz}
+A a) 250 Hz; b) 100 bits; c) 25 kbit/s; d) 18.75 kHz.
+# 8 a Voz analógica o digital || Analogue or digital voice
+Q Un canal de voz de 4 kHz puede mandarse en BLU (4 kHz) o en PCM de 64 kbit/s con pulsos de Nyquist ideales. a) ¿Cuántas veces más ancho de banda usa el PCM? b) ¿Qué se gana? c) Con un codificador moderno de 8 kbit/s, ¿cuántas llamadas entran en los 64 kbit/s? || A 4 kHz voice channel can be sent in SSB (4 kHz) or as 64 kbit/s PCM with ideal Nyquist pulses. a) How many times more bandwidth does PCM use? b) What is gained? c) With a modern 8 kbit/s codec, how many calls fit in 64 kbit/s?
+S Ancho mínimo. || Minimum bandwidth. :: B = \frac{64}{2} = 32\u{kHz} \Rightarrow \frac{32}{4} = 8
+S Se gana calidad que no depende de la distancia: cada repetidor regenera los bits y el ruido no se acumula. || What is gained is quality that does not depend on distance: each repeater regenerates the bits and noise does not build up.
+S Llamadas. || Calls. :: \frac{64}{8} = 8
+A a) 8 veces; b) el ruido no se acumula y se puede procesar; c) 8 llamadas. || a) 8 times; b) noise does not build up and it can be processed; c) 8 calls.
+# 8 a Bits contra ancho de banda || Bits against bandwidth
+Q Un PCM de 8 bits pasa a 12 bits sin cambiar fs. a) ¿Cuántos dB mejora la S/N? b) ¿Cuánto crece la tasa? c) ¿Qué pasaría si en lugar de eso se duplicara la potencia del transmisor? || An 8-bit PCM system changes to 12 bits without changing fs. a) By how many dB does S/N improve? b) How much does the rate grow? c) What would happen if the transmitter power were doubled instead?
+S Mejora. || Improvement. :: 6.02\cdot(12-8) = 24.1\u{dB}
+S Tasa. || Rate. :: \frac{12}{8} = 1.5 \Rightarrow +50\%
+S La potencia no cambia el ruido de cuantización: ya está dentro de los números. || Power does not change quantisation noise: it is already inside the numbers.
+A a) 24.1 dB; b) 50 %; c) nada, mientras los bits lleguen bien. || a) 24.1 dB; b) 50 %; c) nothing, as long as the bits arrive correctly.

@@ -1,0 +1,169 @@
+# 1
+M Radio AM a pilas, celular con una aplicación que muestre la señal Wi-Fi en dBm, calculadora científica. || Battery-powered AM radio, a phone with an app showing Wi-Fi signal in dBm, scientific calculator.
+R **El hilo del capítulo.** Todo enlace se puede contar como una cadena de ganancias y pérdidas. Si el grupo aprende a dibujar el diagrama de niveles, el resto del año es más fácil. || **The thread of the chapter.** Every link can be told as a chain of gains and losses. If the group learns to draw the level diagram, the rest of the year is easier.
+R **dB y dBm.** El dB compara, el dBm mide. Sumar dBm con dBm equivale a multiplicar dos potencias, que no tiene sentido físico. || **dB and dBm.** dB compares, dBm measures. Adding dBm to dBm is the same as multiplying two powers, which has no physical meaning.
+R **De dónde sale −174.** Es kT a temperatura ambiente (unos 290 K) en 1 Hz, expresado en dBm. Con eso alcanza; la deducción está en la ampliación. || **Where −174 comes from.** It is kT at room temperature (about 290 K) in 1 Hz, expressed in dBm. That is enough; the derivation is in the extension box.
+R **NF.** Dice cuántos dB empeora la relación señal a ruido al pasar por el receptor. Por eso se resta. || **NF.** It tells by how many dB the signal-to-noise ratio gets worse when going through the receiver. That is why it is subtracted.
+C 1 | El sistema completo, sin cuentas || The complete system, without calculations | 15 min pregunta inicial; 30 min bloques con ejemplos del grupo; 25 min por qué modular; 10 min cierre || 15 min opening question; 30 min blocks with examples from the group; 25 min why modulate; 10 min closing | 1–4 | 1.4
+C 2 | Decibeles || Decibels | 20 min idea y tabla; 20 min ronda rápida mental; 30 min cadena de bloques; 10 min dudas || 20 min idea and table; 20 min quick mental round; 30 min chain of blocks; 10 min questions | 5–7 | 1.1–1.3, 1.5
+C 3 | Ruido y S/N || Noise and S/N | 25 min fórmula del ruido; 25 min simulación; 30 min ejercicios || 25 min noise formula; 25 min simulation; 30 min exercises | 8–9 | 1.6, 1.7
+C 4 | Enlace completo || Complete link | 20 min diagrama de niveles; 45 min problemas en grupos; 15 min corrección en el pizarrón || 20 min level diagram; 45 min problems in groups; 15 min correction on the board | 10–12 | 1.8–1.10
+E Usar 20·log para potencias || Using 20·log for powers | Preguntar qué se está comparando: tensión va con 20, potencia con 10. || Ask what is being compared: voltage goes with 20, power with 10.
+E Sumar dBm con dBm || Adding dBm to dBm | Pedir que pasen a mW y sumen: 0 dBm + 0 dBm son 2 mW, o sea 3 dBm. || Ask them to convert to mW and add: 0 dBm + 0 dBm is 2 mW, that is, 3 dBm.
+E Poner el ancho de banda en MHz || Entering the bandwidth in MHz | La fórmula usa hertz. Escribir siempre 10⁶. || The formula uses hertz. Always write 10⁶.
+V Trabajo práctico 1 (decibeles, ruido y enlaces), con dos temas. Hay modelos con solución en Decibels_Noise_And_Radio_Links. || Assignment 1 (decibels, noise and links), in two versions. There are models with solutions in Decibels_Noise_And_Radio_Links.
+X 1.7
+# 2
+M Osciloscopio, generador de funciones, protoboard, R y C comerciales, aplicación de analizador de espectro en el celular. || Oscilloscope, function generator, breadboard, standard R and C values, a spectrum analyzer app on the phone.
+R **Dos vistas de lo mismo.** Tiempo y frecuencia no son dos señales: son dos formas de mirar una. Conviene repetirlo en cada figura. || **Two views of the same thing.** Time and frequency are not two signals: they are two ways of looking at one. It is worth repeating with each figure.
+R **Fourier sin integrales.** Alcanza con mostrar que sumando senoidales aparece la cuadrada y que las amplitudes caen como 1/n. La integral está en la ampliación. || **Fourier without integrals.** It is enough to show that adding sine waves produces the square wave and that amplitudes fall as 1/n. The integral is in the extension box.
+R **Potencia.** Cada raya aporta la suya y se suman. La continua no lleva el 2 en el denominador. || **Power.** Each line contributes its own and they add up. DC does not have the 2 in the denominator.
+R **Filtro RC.** A frecuencia baja el capacitor es un circuito abierto; a frecuencia alta, un cable. Con esa imagen se deduce qué tipo de filtro es sin fórmulas. || **RC filter.** At low frequency the capacitor is an open circuit; at high frequency, a wire. With that picture the type of filter can be worked out without formulas.
+C 1 | Tiempo y frecuencia || Time and frequency | 10 min pregunta del violín; 25 min senoidal; 30 min cuadrada y simulación; 15 min ejercicios || 10 min violin question; 25 min sine wave; 30 min square wave and simulation; 15 min exercises | 1–5 | 2.1, 2.2
+C 2 | Ancho de banda y potencia || Bandwidth and power | 20 min tabla de señales; 30 min potencia por raya; 30 min ejercicios || 20 min signal table; 30 min power per line; 30 min exercises | 6–7 | 2.3–2.5
+C 3 | Filtros || Filters | 25 min tipos; 25 min RC; 10 min pregunta; 20 min ejemplo || 25 min types; 25 min RC; 10 min question; 20 min example | 8–11 | 2.6, 2.7
+C 4 | Laboratorio: armado y mediciones || Lab: building and measuring | 15 min seguridad y consigna; 55 min mediciones; 10 min guardar datos || 15 min safety and assignment; 55 min measurements; 10 min saving data | 12 | 2.8
+C 5 | Laboratorio: curvas y conclusiones || Lab: curves and conclusions | 30 min terminar mediciones; 40 min gráfico logarítmico; 10 min cierre || 30 min finishing measurements; 40 min logarithmic plot; 10 min closing | 12–13 | 2.9
+E Confundir Vp, Vpp y Vef || Mixing up Vp, Vpp and Vrms | Dibujar las tres sobre la misma senoidal y dejarlo a la vista todo el año. || Draw all three on the same sine wave and leave it on display all year.
+E Creer que a la frecuencia de corte no pasa nada || Believing nothing passes at the cut-off frequency | Pasa el 70,7 % de la tensión y la mitad de la potencia. || 70.7 % of the voltage and half of the power pass.
+E Punta en ×1 y osciloscopio en ×10 || Probe set to ×1 and oscilloscope to ×10 | Verificar con la señal de calibración antes de empezar. || Check with the calibration signal before starting.
+V Trabajo práctico 2: filtros pasivos, con informe grupal. Pedir gráfico en escala logarítmica y comparación con la teoría. || Assignment 2: passive filters, with a group report. Ask for a logarithmic plot and a comparison with theory.
+X 2.7
+# 3
+M Radio AM, osciloscopio, generador, componentes del trabajo práctico 3 (transistor NPN, L = 10 µH, capacitores del tanque). || AM radio, oscilloscope, generator, parts for assignment 3 (NPN transistor, L = 10 µH, tank capacitors).
+R **La envolvente es el mensaje.** Es la única idea imprescindible: de ahí salen el índice, el detector y la sobremodulación. || **The envelope is the message.** It is the one essential idea: the index, the detector and overmodulation all follow from it.
+R **Las bandas laterales.** Salen de cos·cos. Alcanza con hacer la cuenta una vez y después trabajar siempre con el dibujo de tres rayas. || **Sidebands.** They come from cos·cos. It is enough to do the calculation once and then always work with the three-line drawing.
+R **Potencias.** Cada banda lleva m²/4 de la portadora; las dos, m²/2. El rendimiento máximo sin distorsión es 33 %. || **Powers.** Each sideband carries m²/4 of the carrier; both, m²/2. The maximum efficiency without distortion is 33 %.
+R **Por qué se sigue usando.** El receptor es baratísimo y las ondas medias llegan lejos, sobre todo de noche. || **Why it is still used.** The receiver is extremely cheap and medium waves travel far, especially at night.
+C 1 | La señal en el tiempo || The signal in time | 10 min pregunta; 25 min envolvente; 20 min simulación; 25 min leer m || 10 min question; 25 min envelope; 20 min simulation; 25 min reading m | 1–5 | 3.1, 3.5
+C 2 | El espectro || The spectrum | 30 min deducción y dibujo; 10 min pregunta; 40 min ejercicios || 30 min derivation and drawing; 10 min question; 40 min exercises | 6–7 | 3.2, 3.3
+C 3 | Del espectro a la señal || From the spectrum to the signal | 20 min ejemplo; 45 min problemas de a dos; 15 min puesta en común || 20 min example; 45 min problems in pairs; 15 min sharing | 8 | 3.7
+C 4 | Potencias y rendimiento || Powers and efficiency | 30 min potencias; 50 min ejercicios || 30 min powers; 50 min exercises | 9 | 3.4, 3.8
+C 5 | Problema completo || Complete problem | 35 min problema tipo parcial; 15 min errores; 30 min práctica || 35 min midterm-type problem; 15 min mistakes; 30 min practice | 10–11 | 3.6, 3.9
+C 6 | Laboratorio: armado del modulador || Lab: building the modulator | 20 min cálculo del tanque; 60 min armado || 20 min tank calculation; 60 min building | 12 | 3.11
+C 7 | Laboratorio: medición de m || Lab: measuring m | 60 min mediciones; 20 min cierre || 60 min measurements; 20 min closing | 12–13 | 3.10
+E Medir Vmáx y Vmín pico a pico || Measuring Vmax and Vmin peak to peak | m sale igual, pero Ac y las potencias no: con Vpp hay que dividir por 2. || m comes out the same, but Ac and the powers do not: Vpp must be divided by 2.
+E Olvidar el 2 en Vp²/2R || Forgetting the 2 in Vp²/2R | Relacionarlo siempre con el valor eficaz. || Always relate it to the RMS value.
+E Decir que con m chico hay menos ancho de banda || Saying that a small m means less bandwidth | El ancho depende de fm, no de m. Mostrarlo en la simulación. || The bandwidth depends on fm, not on m. Show it in the simulation.
+V Trabajo práctico 3: modulador de bajo nivel. En el parcial, el ejercicio 1 suele ser una envolvente con Vmáx y Vmín. || Assignment 3: low-level modulator. In the midterm, exercise 1 is usually an envelope with Vmax and Vmin.
+X 3.6
+# 4
+M Un receptor web de onda corta para escuchar BLU en vivo, dos generadores y un osciloscopio con función producto. || A web short-wave receiver to hear SSB live, two generators and an oscilloscope with a multiply function.
+R **Qué se gana.** Sin portadora toda la potencia lleva información. BLU agrega la mitad de ancho de banda. || **What is gained.** Without a carrier all the power carries information. SSB also halves the bandwidth.
+R **Qué se paga.** El receptor necesita una portadora local con la misma frecuencia y, en DBL-PS, la misma fase. || **What it costs.** The receiver needs a local carrier with the same frequency and, in DSB-SC, the same phase.
+R **Error de fase y de frecuencia.** El primero baja el volumen (cos θ); el segundo hace variar el volumen en DBL-PS y corre el tono en BLU. || **Phase and frequency errors.** The first lowers the volume (cos θ); the second makes the volume fluctuate in DSB-SC and shifts the pitch in SSB.
+R **Conexión con lo digital.** BPSK es una DBL-PS cuyo mensaje vale +1 o −1. Conviene dejarlo anotado para septiembre. || **Link to digital.** BPSK is a DSB-SC signal whose message is +1 or −1. It is worth noting down for September.
+C 1 | DBL-PS y detector sincrónico || DSB-SC and the synchronous detector | 10 min pregunta; 25 min señal; 30 min detector; 15 min ejercicios || 10 min question; 25 min signal; 30 min detector; 15 min exercises | 1–4 | 4.1, 4.2
+C 2 | Error de fase || Phase error | 20 min simulación; 30 min ejemplo; 30 min práctica || 20 min simulation; 30 min example; 30 min practice | 5–6 | 4.3, 4.5
+C 3 | BLU || SSB | 20 min idea; 25 min generación; 15 min escuchar BLU; 20 min ejercicios || 20 min idea; 25 min generation; 15 min listening to SSB; 20 min exercises | 7–9 | 4.6, 4.8
+C 4 | Comparar sistemas || Comparing systems | 25 min tabla; 40 min ejercicios; 15 min justificar por escrito || 25 min table; 40 min exercises; 15 min written justification | 10–12 | 4.4, 4.7
+E Creer que DBL-PS ocupa la mitad || Believing DSB-SC takes up half | La que ocupa la mitad es BLU. DBL-PS ahorra potencia, no espectro. || SSB is the one that takes up half. DSB-SC saves power, not spectrum.
+E Querer detectarla con un diodo || Trying to detect it with a diode | Mostrar qué envolvente saldría: el mensaje rectificado. || Show the envelope that would come out: the rectified message.
+E Confundir error de fase con error de frecuencia || Mixing up phase and frequency errors | Usar la simulación con un control por vez. || Use the simulation with one control at a time.
+V Pregunta escrita: elegir y justificar AM, DBL-PS o BLU para un caso real. Entra en el parcial de julio. || Written question: choose and justify AM, DSB-SC or SSB for a real case. It is part of the July midterm.
+X 4.3
+# 5
+M Una radio AM que se pueda abrir, hoja de datos de un receptor integrado, osciloscopio. || An AM radio that can be opened, the data sheet of an integrated receiver, an oscilloscope.
+R **La idea de Armstrong.** Es más fácil mover todas las emisoras hasta un filtro fijo que mover un filtro muy selectivo por toda la banda. || **Armstrong's idea.** It is easier to move every station to a fixed filter than to move a very selective filter across the whole band.
+R **La imagen.** El mezclador da |f − fosc|, así que hay dos frecuencias que terminan en 455 kHz. Solo se pueden separar antes de mezclar. || **The image.** The mixer gives |f − fosc|, so two frequencies end up at 455 kHz. They can only be separated before mixing.
+R **El compromiso de la FI.** FI alta aleja la imagen; FI baja facilita la selectividad. Por eso existen los receptores de doble conversión. || **The IF trade-off.** A high IF pushes the image away; a low IF makes selectivity easier. That is why double-conversion receivers exist.
+R **Detector.** RC tiene que ser mucho mayor que el período de la portadora y no superar el límite que fija el audio más alto. || **Detector.** RC must be much larger than the carrier period and not exceed the limit set by the highest audio frequency.
+C 1 | Transmisores || Transmitters | 10 min pregunta; 40 min bajo y alto nivel; 30 min comparación || 10 min question; 40 min low and high level; 30 min comparison | 1–3 | 5.5
+C 2 | Detector de envolvente || Envelope detector | 20 min circuito; 20 min simulación; 40 min diseño || 20 min circuit; 20 min simulation; 40 min design | 4–6 | 5.6
+C 3 | El superheterodino || The superheterodyne | 35 min diagrama; 20 min simulación; 25 min ejercicios || 35 min diagram; 20 min simulation; 25 min exercises | 7–8 | 5.1, 5.3
+C 4 | La frecuencia imagen || The image frequency | 25 min explicación; 25 min ejemplo; 30 min práctica || 25 min explanation; 25 min example; 30 min practice | 9–10 | 5.2, 5.7, 5.8
+C 5 | Receptor completo || Complete receiver | 45 min problema integrador; 35 min abrir una radio e identificar bloques || 45 min comprehensive problem; 35 min opening a radio and identifying blocks | 11–12 | 5.4, 5.9
+E Sumar una sola FI para la imagen || Adding only one IF for the image | Dibujar fo, fosc y fimg en una recta: el oscilador queda en el medio. || Draw fo, fosc and fimg on a line: the oscillator is in the middle.
+E Decir que el filtro de FI rechaza la imagen || Saying the IF filter rejects the image | A esa altura las dos señales ya están en 455 kHz. || By then both signals are already at 455 kHz.
+E Elegir RC demasiado grande || Choosing too large an RC | Mostrar en la simulación el corte en diagonal. || Show the diagonal clipping in the simulation.
+V Ejercicio de receptor en el parcial de julio y parte del trabajo práctico 4. Modelos en FM_PM_And_Superheterodyne_Receiver. || Receiver exercise in the July midterm and part of assignment 4. Models in FM_PM_And_Superheterodyne_Receiver.
+X 5.9
+# 6
+M Radio FM, tabla de Bessel impresa, generador con modulación FM, osciloscopio con FFT o receptor SDR. || FM radio, printed Bessel table, a generator with FM modulation, an oscilloscope with FFT or an SDR receiver.
+R **Qué cambia y qué no.** Cambia el ángulo; la amplitud y la potencia total quedan fijas. || **What changes and what does not.** The angle changes; amplitude and total power stay fixed.
+R **Δf y β.** Δf depende del volumen del audio. β compara Δf con la frecuencia del audio. En FM el dato firme es Δf; en PM, β. || **Δf and β.** Δf depends on the audio volume. β compares Δf with the audio frequency. In FM the fixed value is Δf; in PM, β.
+R **Bessel.** Se usa como una tabla de amplitudes. No hace falta explicar la función, solo cómo se lee y que J₀² + 2ΣJₙ² = 1. || **Bessel.** It is used as a table of amplitudes. There is no need to explain the function, only how to read it and that J₀² + 2ΣJₙ² = 1.
+R **Por qué suena mejor.** El limitador borra el ruido de amplitud y la mejora crece con β². El precio es el ancho de banda. || **Why it sounds better.** The limiter removes amplitude noise and the improvement grows with β². The price is bandwidth.
+C 1 | FM y PM en el tiempo || FM and PM in time | 10 min pregunta; 30 min señal; 40 min leer fórmulas || 10 min question; 30 min signal; 40 min reading formulas | 1–5 | 6.1, 6.2, 6.5
+C 2 | El espectro || The spectrum | 25 min simulación; 25 min tabla de Bessel; 30 min dibujar || 25 min simulation; 25 min Bessel table; 30 min drawing | 6–7 | 6.6
+C 3 | Potencias por raya || Power per line | 30 min ejemplo; 50 min práctica || 30 min example; 50 min practice | 8 | 6.7
+C 4 | Carson y comparación FM/PM || Carson and FM/PM comparison | 25 min regla; 30 min qué cambia si…; 25 min ejercicios || 25 min rule; 30 min what changes if…; 25 min exercises | 9–10 | 6.3, 6.4
+C 5 | Generar, detectar y estéreo || Generating, detecting and stereo | 30 min PLL; 30 min estéreo; 20 min ejercicios || 30 min PLL; 30 min stereo; 20 min exercises | 11–12 | 6.8, 6.9
+C 6 | AM contra FM || AM against FM | 20 min tabla; 60 min trabajo práctico 4 || 20 min table; 60 min assignment 4 | 13 | 6.11
+C 7 | Repaso para el parcial || Midterm review | 40 min problema en grupos; 40 min dudas || 40 min group problem; 40 min questions | 14–15 | 6.10
+E Decir que β mayor que 1 sobremodula || Saying β above 1 overmodulates | Eso es de AM. En FM comercial β vale 5. || That belongs to AM. In commercial FM β is 5.
+E Creer que Δf es el ancho de banda || Believing Δf is the bandwidth | Mostrar el espectro: hay rayas más allá de Δf. Usar Carson. || Show the spectrum: there are lines beyond Δf. Use Carson.
+E Sumar la potencia de la portadora más las bandas, como en AM || Adding carrier plus sideband power as in AM | En FM la potencia total es la de la portadora sin modular. || In FM the total power is that of the unmodulated carrier.
+V Trabajo práctico 4 (FM, PM y receptor) y parcial del primer cuatrimestre con los capítulos 1 a 6. || Assignment 4 (FM, PM and receiver) and the first-term midterm on chapters 1 to 6.
+X 6.6
+# 7
+M Por grupo: 2 m de cable, ficha para la radio, cinta, regla. Una radio FM con entrada de antena. || Per group: 2 m of wire, a plug for the radio, tape, ruler. An FM radio with an antenna input.
+R **Es un recreo con contenido.** Va justo después del receso, cuando conviene retomar de a poco, y sirve de puente entre lo analógico y lo digital. No se evalúa. || **It is a break with content.** It comes right after the winter break, when it is better to resume gradually, and it bridges analog and digital. It is not assessed.
+R **Tamaño y longitud de onda.** El dipolo mide media onda porque la corriente tiene que anularse en las puntas. || **Size and wavelength.** The dipole is half a wave long because the current must be zero at the tips.
+R **Ganancia.** No hay energía extra: se concentra. La lamparita y la linterna alcanzan como analogía. || **Gain.** There is no extra energy: it is concentrated. The light bulb and the flashlight are enough as an analogy.
+R **La fórmula del enlace.** Es un diagrama de niveles con dos ganancias más. El 32.4 junta las constantes para usar MHz y km. || **The link formula.** It is a level diagram with two more gains. The 32.4 gathers the constants so that MHz and km can be used.
+C 1 | Qué hace una antena || What an antenna does | 15 min contar antenas; 25 min tamaño; 20 min simulación; 20 min ganancia || 15 min counting antennas; 25 min size; 20 min simulation; 20 min gain | 1–5 | 7.1, 7.2
+C 2 | Alcance, historias y taller || Range, stories and workshop | 15 min enlace; 15 min una historia; 40 min construir y probar; 10 min cierre || 15 min link; 15 min one story; 40 min building and testing; 10 min closing | 6–10 | 7.3
+E Creer que una antena con ganancia amplifica || Believing an antenna with gain amplifies | Es pasiva: lo que gana en una dirección lo pierde en las otras. || It is passive: what it gains in one direction it loses in the others.
+E Pensar que más larga siempre es mejor || Thinking longer is always better | Lo que importa es la relación con la longitud de onda. || What matters is the ratio to the wavelength.
+V No se evalúa. Opcional: una foto del dipolo funcionando con una explicación de tres renglones. || Not assessed. Optional: a photo of the working dipole with a three-line explanation.
+X 7.4
+# 8
+M Papel milimetrado, regla, micrófono y computadora con un editor de audio. || Graph paper, ruler, microphone and a computer with an audio editor.
+R **Tres pasos distintos.** Muestrear no pierde información si se respeta Nyquist. Cuantizar siempre pierde. Codificar no agrega error. || **Three different steps.** Sampling loses no information if Nyquist is respected. Quantizing always does. Coding adds no error.
+R **Solapamiento.** Una vez que ocurrió no se puede arreglar: por eso el filtro va antes. || **Aliasing.** Once it has happened it cannot be fixed: that is why the filter goes first.
+R **6 dB por bit.** Cada bit divide el escalón por dos, y la potencia del error por cuatro. || **6 dB per bit.** Each bit halves the step, and divides the error power by four.
+R **Para qué digitalizar.** El repetidor digital regenera la señal: el ruido no se acumula con la distancia. || **Why digitize.** A digital repeater regenerates the signal: noise does not build up with distance.
+C 1 | Muestreo || Sampling | 10 min pregunta; 30 min Nyquist; 20 min simulación; 20 min ejercicios || 10 min question; 30 min Nyquist; 20 min simulation; 20 min exercises | 1–4 | 8.1, 8.2
+C 2 | Cuantizar a mano || Quantizing by hand | 30 min explicación; 50 min actividad con papel || 30 min explanation; 50 min activity on paper | 5 | 8.3, 8.7
+C 3 | PCM y calidad || PCM and quality | 20 min simulación; 30 min ejemplo; 30 min ejercicios || 20 min simulation; 30 min example; 30 min exercises | 6–7 | 8.4, 8.6
+C 4 | TDM || TDM | 15 min actuarlo en el aula; 25 min simulación; 40 min ejercicios || 15 min acting it out; 25 min simulation; 40 min exercises | 8 | 8.8
+C 5 | Tramas E1 y T1 || E1 and T1 frames | 30 min ejemplo; 50 min problemas || 30 min example; 50 min problems | 9 | 8.9
+C 6 | Códigos de línea || Line codes | 30 min explicación; 10 min pregunta; 40 min dibujar || 30 min explanation; 10 min question; 40 min drawing | 10–11 | 8.5
+C 7 | Práctica integradora || Comprehensive practice | 60 min problemas; 20 min cierre || 60 min problems; 20 min closing | 12–13 | 8.10, 8.11
+E Confundir M con n || Mixing up M and n | n son bits, M son niveles: M = 2ⁿ. || n is bits, M is levels: M = 2ⁿ.
+E Redondear n para abajo || Rounding n down | Con menos bits no se llega a la S/N pedida. || With fewer bits the required S/N is not reached.
+E Olvidar los bits de sincronismo || Forgetting the synchronization bits | Dibujar siempre la trama completa antes de calcular la tasa. || Always draw the complete frame before calculating the rate.
+V Evaluación escrita corta de PCM y TDM, y un trabajo práctico de audio: grabar una frase y bajar los bits hasta que deje de entenderse. || A short written test on PCM and TDM, and an audio assignment: record a sentence and lower the bits until it can no longer be understood.
+X 8.6
+# 9
+M Control remoto de 433 MHz, receptor SDR si hay, osciloscopio, tabla de suma módulo 2. || A 433 MHz remote, an SDR receiver if available, an oscilloscope, a modulo-2 addition table.
+R **Nada nuevo, salvo los datos.** OOK es AM, FSK es FM y BPSK es DBL-PS con un mensaje de dos valores. Apoyarse en eso ahorra dos clases. || **Nothing new but the data.** OOK is AM, FSK is FM and BPSK is DSB-SC with a two-valued message. Relying on that saves two classes.
+R **Integrar y descargar.** Promediar durante el bit suma la señal y cancela el ruido. Es el filtro acoplado para pulsos rectangulares. || **Integrate and dump.** Averaging over the bit adds up the signal and cancels the noise. It is the matched filter for rectangular pulses.
+R **Eb/N₀.** Es la energía de un bit comparada con el ruido por hertz. Permite comparar sistemas de distinta velocidad. || **Eb/N₀.** It is the energy of one bit compared with the noise per hertz. It allows systems of different speeds to be compared.
+R **DPSK y MSK.** La primera evita recuperar la portadora; la segunda evita los saltos de fase y permite amplificadores no lineales. || **DPSK and MSK.** The first avoids recovering the carrier; the second avoids phase jumps and allows non-linear amplifiers.
+C 1 | De lo analógico a lo digital || From analog to digital | 10 min pregunta; 40 min tres modulaciones; 30 min dibujar || 10 min question; 40 min three modulations; 30 min drawing | 1–3 | 9.1
+C 2 | OOK || OOK | 25 min espectro y potencia; 25 min control de portón; 30 min ejercicios || 25 min spectrum and power; 25 min gate remote; 30 min exercises | 4–5 | 9.2
+C 3 | BPSK y ancho de banda || BPSK and bandwidth | 30 min BPSK; 50 min ejercicios || 30 min BPSK; 50 min exercises | 4 | 9.3
+C 4 | Recibir con ruido || Receiving with noise | 30 min receptor; 30 min simulación; 20 min debate || 30 min receiver; 30 min simulation; 20 min discussion | 6–7 | 9.9
+C 5 | DPSK || DPSK | 25 min explicación; 55 min codificar y decodificar de a dos || 25 min explanation; 55 min encoding and decoding in pairs | 8–9 | 9.4, 9.5
+C 6 | FSK || FSK | 30 min FSK y bandas; 50 min ejercicios || 30 min FSK and bandwidth; 50 min exercises | 4 | 9.6
+C 7 | MSK y GMSK || MSK and GMSK | 35 min fase continua; 45 min GSM || 35 min continuous phase; 45 min GSM | 10–11 | 9.7
+C 8 | Comparar sistemas || Comparing systems | 25 min tabla; 25 min sensibilidad; 30 min justificar por escrito || 25 min table; 25 min sensitivity; 30 min written justification | 12–13 | 9.8, 9.11
+C 9 | Práctica integradora || Comprehensive practice | 65 min problemas; 15 min cierre || 65 min problems; 15 min closing | 14 | 9.10
+E Olvidar que OOK está apagada la mitad del tiempo || Forgetting that OOK is off half the time | La potencia promedio es la mitad de la de pico. || Average power is half of the peak power.
+E Confundir ΔF con la separación entre tonos || Mixing up ΔF with the tone separation | La separación es 2ΔF. || The separation is 2ΔF.
+E Equivocar el bit de referencia en DPSK || Getting the DPSK reference bit wrong | Escribirlo siempre primero y encerrarlo en un círculo. || Always write it first and circle it.
+V Evaluación escrita con formas de onda, anchos de banda y DPSK. Hay guías y soluciones de otros años en Digital_Modulation. || Written test on waveforms, bandwidths and DPSK. There are guides and solutions from other years in Digital_Modulation.
+X 9.2
+# 10
+M Constelaciones impresas, celular con aplicación de medición de Wi-Fi, computadora con la guía digital. || Printed constellations, a phone with a Wi-Fi measuring app, a computer with the digital guide.
+R **Bit y símbolo.** Un símbolo es lo que se manda en un período; cada uno lleva ℓ = log₂M bits. El ancho de banda lo decide la cantidad de símbolos por segundo. || **Bit and symbol.** A symbol is what is sent in one period; each carries ℓ = log₂M bits. Bandwidth is decided by the number of symbols per second.
+R **IQ.** Un coseno y un seno de la misma frecuencia son independientes: se pueden usar como dos canales a la vez. || **IQ.** A cosine and a sine of the same frequency are independent: they can be used as two channels at once.
+R **El precio.** Más puntos en la misma potencia quedan más juntos y el ruido los confunde. Shannon dice cuánto se puede pedir. || **The price.** More points at the same power are closer together and noise confuses them. Shannon says how much can be asked for.
+R **OFDM y espectro ensanchado.** La primera reparte los datos en muchas portadoras lentas para resistir los ecos; el segundo los reparte en mucho ancho de banda para esconderse o convivir. || **OFDM and spread spectrum.** The first shares the data among many slow carriers to withstand echoes; the second spreads it over a wide bandwidth to hide or coexist.
+C 1 | Símbolos y baudios || Symbols and baud | 10 min pregunta; 35 min fórmulas; 35 min ejercicios || 10 min question; 35 min formulas; 35 min exercises | 1–3 | 10.1
+C 2 | Constelaciones y Gray || Constellations and Gray | 30 min constelaciones; 50 min actividad impresa || 30 min constellations; 50 min printed activity | 4 | 10.2, 10.3
+C 3 | Modulador IQ || IQ modulator | 35 min circuito; 45 min ejercicios || 35 min circuit; 45 min exercises | 5 | 10.7
+C 4 | Elegir la modulación || Choosing the modulation | 25 min ejemplo; 55 min práctica || 25 min example; 55 min practice | 6 | 10.8
+C 5 | El precio en S/N || The price in S/N | 30 min simulación; 25 min tabla; 25 min ejercicios || 30 min simulation; 25 min table; 25 min exercises | 7–8 | 10.11
+C 6 | Shannon || Shannon | 30 min límite; 50 min problema integrador || 30 min limit; 50 min comprehensive problem | 9–10 | 10.4, 10.6
+C 7 | OFDM y Wi-Fi || OFDM and Wi-Fi | 30 min simulación; 25 min cálculo; 25 min medición real || 30 min simulation; 25 min calculation; 25 min real measurement | 11–12 | 10.5, 10.10
+C 8 | Espectro ensanchado y GPS || Spread spectrum and GPS | 35 min explicación; 45 min ejercicios || 35 min explanation; 45 min exercises | 13 | 10.9
+C 9 | Presentaciones grupales || Group presentations | 70 min presentaciones; 10 min devolución || 70 min presentations; 10 min feedback | 14 | 10.12
+C 10 | Cierre del año || Closing the year | 50 min repaso general; 30 min balance de la materia || 50 min general review; 30 min course wrap-up | 14–15 | 10.12
+E Dividir por M en lugar de log₂M || Dividing by M instead of log₂M | Volver al semáforo: 4 colores son 2 bits. || Go back to the traffic light: 4 colors are 2 bits.
+E Usar S/N en dB dentro de Shannon || Using S/N in dB inside Shannon | Primero pasar a veces. || Convert to a ratio first.
+E Creer que más QAM siempre es más rápido || Believing more QAM is always faster | Solo si la señal alcanza; si no, hay que repetir los datos. || Only if the signal is good enough; otherwise the data must be repeated.
+V Parcial del segundo cuatrimestre con los capítulos 8 a 10 y presentación grupal de un sistema real. || Second-term midterm on chapters 8 to 10 and a group presentation of a real system.
+X 10.6

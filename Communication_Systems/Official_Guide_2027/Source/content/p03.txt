@@ -1,0 +1,68 @@
+% Clase 1: la señal || Class 1: the signal
+= cover De la voz a la antena: la modulación más simple de todas || From the voice to the antenna: the simplest modulation of all
+N Capítulo de 7 clases. Traer una radio AM a pilas para la primera. || A 7-class chapter. Bring a battery-powered AM radio to the first one.
+= ask Para arrancar || To start with
+Q Cuando hablás más fuerte en una radio AM, ¿qué cambia en la onda que sale de la antena? || When you speak louder into an AM radio station, what changes in the wave leaving the antenna?
+B La frecuencia || The frequency
+B La altura de la onda || The height of the wave
+B La velocidad || The speed
+N Respuesta: B. La amplitud copia el mensaje. Dejar que discutan dos minutos antes de contestar. Si alguien dice “la frecuencia”, anotarlo en el pizarrón: eso es FM y se retoma en el capítulo 6. || Answer: B. The amplitude copies the message. Let them discuss for two minutes before answering. If someone says “the frequency”, write it on the board: that is FM and it comes back in chapter 6.
+= fig La amplitud de la portadora copia el mensaje || The carrier amplitude copies the message
+F am_env
+M s(t) = A_c\left[1 + m\cos(2πf_mt)\right]\cos(2πf_ct)
+B La **envolvente** une los picos: es el mensaje. || The **envelope** joins the peaks: it is the message.
+B La portadora es mucho más rápida que el audio. || The carrier is much faster than the audio.
+N Señalar primero la envolvente y recién después la portadora. Preguntar cuántas veces oscila la portadora de 1 MHz mientras el audio de 1 kHz da una vuelta: mil. || Point at the envelope first and only then at the carrier. Ask how many times a 1 MHz carrier oscillates while a 1 kHz tone completes one cycle: a thousand.
+= gif El índice m dice cuánto se mueve la envolvente || The index m tells how much the envelope moves
+A am
+M m = \frac{V_{\max} - V_{\min}}{V_{\max} + V_{\min}}
+B Con m = 0 no hay mensaje. || With m = 0 there is no message.
+B Con m = 1 la envolvente toca el cero. || With m = 1 the envelope touches zero.
+B Con m > 1 se cruza: el receptor simple distorsiona. || With m > 1 it crosses over: the simple receiver distorts.
+N La animación recorre m de 0 a 1,4. Pedir que digan “ahora” cuando empieza la sobremodulación. La misma simulación está en la guía digital, capítulo 3, con controles para mover. || The animation sweeps m from 0 to 1.4. Ask them to say “now” when overmodulation starts. The same simulation is in the digital guide, chapter 3, with controls to move.
+= ex Leer m en el osciloscopio || Reading m on the oscilloscope
+X 3.1
+N Los pasos aparecen con cada clic. Dar tres minutos para intentarlo antes de mostrar el primero. || The steps appear with each click. Give them three minutes to try before showing the first one.
+% Clase 2 y 3: el espectro || Classes 2 and 3: the spectrum
+= fig Aparecen dos bandas laterales || Two sidebands appear
+F am_spec
+M BW = 2f_{m([[máx|max]])}
+B Cada banda mide $mA_c/2$. || Each sideband measures $mA_c/2$.
+B Las dos llevan **la misma** información. || Both carry **the same** information.
+B La portadora no lleva ninguna. || The carrier carries none.
+N Sale del producto de cosenos: conviene hacerlo una vez en el pizarrón y no volver a pedirlo. Lo que sí tienen que poder hacer es dibujar las tres rayas con sus amplitudes. || It comes from the product of cosines: do it once on the board and do not ask for it again. What they must be able to do is draw the three lines with their amplitudes.
+= ask ¿Entran dos emisoras? || Do two stations fit?
+Q Una radio transmite en 790 kHz con audio de hasta 5 kHz. ¿Qué frecuencias ocupa? || A station transmits at 790 kHz with audio up to 5 kHz. Which frequencies does it take up?
+B 790 a 795 kHz || 790 to 795 kHz
+B 785 a 795 kHz || 785 to 795 kHz
+B Solo 790 kHz || Only 790 kHz
+N Respuesta: B. Ancho de 10 kHz: por eso las emisoras de AM se separan 10 kHz. || Answer: B. A 10 kHz bandwidth: that is why AM stations are 10 kHz apart.
+= ex Del espectro a la señal || From the spectrum to the signal
+X 3.7
+N Es el camino inverso del ejercicio anterior. Es el tipo de problema que más cuesta en el parcial. || It is the reverse of the previous exercise. It is the kind of problem they find hardest in the midterm.
+% Clase 4 y 5: la potencia || Classes 4 and 5: power
+= fig La mayor parte de la potencia no lleva mensaje || Most of the power carries no message
+F am_pow
+M P_t = P_c\left(1 + \frac{m^2}{2}\right);\quad η = \frac{m^2}{2 + m^2}
+B Con m = 1 el rendimiento es 33 %. || With m = 1 the efficiency is 33 %.
+B Con m = 0.5 baja a 11 %. || With m = 0.5 it drops to 11 %.
+N Preguntar por qué se tolera ese desperdicio: porque el receptor cuesta un diodo. Un transmisor caro y millones de receptores baratos. || Ask why such waste is accepted: because the receiver costs one diode. One expensive transmitter and millions of cheap receivers.
+= ex Problema completo, como en el parcial || Complete problem, as in the midterm
+X 3.6
+N Es el ejercicio 1 típico del parcial de julio. Insistir en las unidades y en que cada banda es m²/4 de la portadora, no m²/2. || It is the typical exercise 1 of the July midterm. Insist on the units and on each sideband being m²/4 of the carrier, not m²/2.
+= cards Tres errores que se repiten || Three mistakes that keep coming back
+F am_env
+C Medir pico a pico :: Vmáx y Vmín se miden desde el cero hasta la envolvente. || Measuring peak to peak :: Vmax and Vmin are measured from zero to the envelope.
+C Olvidar el 2 :: La potencia de una senoidal es Vp²/2R. Sin el 2 todo da el doble. || Forgetting the 2 :: The power of a sine wave is Vp²/2R. Without the 2 everything comes out doubled.
+C Confundir fm con BW :: El ancho de banda es el doble de la frecuencia más alta del audio. || Mixing up fm and BW :: The bandwidth is twice the highest audio frequency.
+N Repasarlos antes del trabajo práctico y otra vez antes del parcial. || Go over them before the lab and again before the midterm.
+% Clase 6 y 7: el laboratorio || Classes 6 and 7: the lab
+= ex El modulador del laboratorio || The lab modulator
+X 3.11
+N Hacer la cuenta del capacitor antes de ir al laboratorio. El trabajo práctico 3 está en AM_Modulator_Lab. || Do the capacitor calculation before going to the lab. Lab 3 is in AM_Modulator_Lab.
+= end Para llevarse || To take away
+K La envolvente es el mensaje, y m dice cuánto se mueve. || The envelope is the message, and m tells how much it moves.
+K Un tono da tres rayas: portadora y dos bandas laterales. || One tone gives three lines: a carrier and two sidebands.
+K AM ocupa el doble del audio y como mucho un tercio de la potencia es útil. || AM takes up twice the audio bandwidth and at most a third of the power is useful.
+H Guía de ejercicios, capítulo 3: del 3.1 al 3.5 para la próxima clase; del 3.6 al 3.9 para el parcial; 3.10 y 3.11 como desafío. || Exercise guide, chapter 3: 3.1 to 3.5 for next class; 3.6 to 3.9 for the midterm; 3.10 and 3.11 as a challenge.
+N Cerrar volviendo a la pregunta del comienzo. || Close by going back to the opening question.

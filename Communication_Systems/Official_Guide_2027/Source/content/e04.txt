@@ -1,0 +1,63 @@
+# 4 b Comparar anchos de banda || Comparing bandwidths
+Q Un mensaje de voz va de 300 a 3000 Hz y la portadora es de 3.6 MHz. Indicá qué frecuencias ocupa en a) AM completa, b) DBL-PS y c) BLU superior. || A voice message goes from 300 to 3000 Hz and the carrier is 3.6 MHz. State which frequencies it takes up in a) full AM, b) DSB-SC and c) upper SSB.
+S AM y DBL-PS ocupan fc ± fmáx. || AM and DSB-SC take up fc ± fmax. :: 3597\ \text{[[a|to]]}\ 3603\u{kHz};\quad BW = 6\u{kHz}
+S La diferencia es que en DBL-PS no hay raya en 3600 kHz. || The difference is that DSB-SC has no line at 3600 kHz.
+S BLU superior: solo lo que está por encima. || Upper SSB: only what is above. :: 3600.3\ \text{[[a|to]]}\ 3603\u{kHz};\quad BW = 2.7\u{kHz}
+A a) y b) 3597 a 3603 kHz (6 kHz); c) 3600.3 a 3603 kHz (2.7 kHz). || a) and b) 3597 to 3603 kHz (6 kHz); c) 3600.3 to 3603 kHz (2.7 kHz).
+# 4 b Espectro de una DBL-PS || Spectrum of a DSB-SC signal
+Q $s(t) = 12\cos(2π2000t)\cos(2π10^5t)$ volts sobre 50 Ω. Calculá las rayas y la potencia. || $s(t) = 12\cos(2π2000t)\cos(2π10^5t)$ volts across 50 Ω. Calculate the lines and the power.
+S Producto de cosenos. || Product of cosines. :: s(t) = 6\cos(2π98000t) + 6\cos(2π102000t)
+S Potencia de las dos rayas. || Power of the two lines. :: P = 2\cdot\frac{6^2}{2\cdot50} = 0.72\u{W}
+FS spec(L, [(98,6),(100,0.001,''),(102,6)])
+A 6 V en 98 kHz y 6 V en 102 kHz; 720 mW. || 6 V at 98 kHz and 6 V at 102 kHz; 720 mW.
+# 4 b Potencia que se ahorra || Power saved
+Q Una AM completa tiene Pc = 400 W y m = 0.8. ¿Qué porcentaje de la potencia se ahorra si se elimina a) la portadora y b) la portadora y una banda? || A full AM signal has Pc = 400 W and m = 0.8. What percentage of the power is saved by removing a) the carrier and b) the carrier and one sideband?
+V pt=400*1.32; pb=64
+S Potencia total. || Total power. :: P_t = 400\left(1 + \frac{0.64}{2}\right) = 528\u{W}
+S Cada banda. || Each sideband. :: P_{[[BL|SB]]} = \frac{0.64}{4}\cdot400 = 64\u{W}
+S Sin portadora. || Without the carrier. :: \frac{400}{528} = «400/528*100:1»\%
+S Sin portadora ni una banda. || Without the carrier or one sideband. :: \frac{464}{528} = «464/528*100:1»\%
+A a) «400/528*100:1» %; b) «464/528*100:1» %.
+# 4 b Elegir el sistema || Choosing the system
+Q Elegí AM completa, DBL-PS o BLU para cada caso y justificá: a) una emisora con millones de oyentes con radios baratas; b) un barco que habla con la costa a 3000 km con una batería; c) la diferencia I−D de una FM estéreo. || Choose full AM, DSB-SC or SSB for each case and give reasons: a) a station with millions of listeners with cheap radios; b) a ship talking to the coast 3000 km away on a battery; c) the L−R difference in stereo FM.
+S a) AM completa: un solo transmisor caro y millones de receptores de un diodo. || a) Full AM: a single expensive transmitter and millions of one-diode receivers.
+S b) BLU: toda la potencia en una banda y la mitad del ruido, porque el receptor es más angosto. || b) SSB: all the power in one sideband and half the noise, because the receiver is narrower.
+S c) DBL-PS: no gasta potencia en la portadora, y el piloto de 19 kHz sirve para reconstruirla. || c) DSB-SC: it wastes no power on the carrier, and the 19 kHz pilot is used to rebuild it.
+A a) AM completa; b) BLU; c) DBL-PS. || a) full AM; b) SSB; c) DSB-SC.
+# 4 i El detector con error de fase || The detector with a phase error
+Q Un detector sincrónico recibe una DBL-PS. ¿Cuánto cae el audio, en porcentaje y en dB, con un error de fase de a) 30°, b) 60° y c) 90°? || A synchronous detector receives a DSB-SC signal. How much does the audio drop, as a percentage and in dB, with a phase error of a) 30°, b) 60° and c) 90°?
+S La salida es proporcional a cos θ. || The output is proportional to cos θ. :: \cos 30° = 0.866 \Rightarrow 20\log 0.866 = «dBv(.8660254):1»\u{dB}
+S Con 60°. || With 60°. :: \cos 60° = 0.5 \Rightarrow «dBv(.5):1»\u{dB}
+S Con 90° no hay salida. || With 90° there is no output. :: \cos 90° = 0
+A a) queda el 86.6 % (−1.2 dB); b) el 50 % (−6.0 dB); c) desaparece. || a) 86.6 % remains (−1.2 dB); b) 50 % (−6.0 dB); c) it disappears.
+# 4 i Oscilador corrido || Oscillator off frequency
+Q Se recibe BLU superior de un tono de 1 kHz con portadora de 7100 kHz (suprimida). El oscilador del receptor está en 7099.9 kHz. a) ¿Qué tono se escucha? b) ¿Y si la voz tenía 300 Hz, 600 Hz y 900 Hz? ¿Sigue sonando afinada? || An upper SSB signal of a 1 kHz tone is received with a 7100 kHz (suppressed) carrier. The receiver oscillator is at 7099.9 kHz. a) What tone is heard? b) And if the voice had 300 Hz, 600 Hz and 900 Hz? Does it still sound in tune?
+S Frecuencia que llega. || Frequency that arrives. :: 7100 + 1 = 7101\u{kHz}
+S El detector da la diferencia. || The detector gives the difference. :: 7101 - 7099.9 = 1.1\u{kHz}
+S Todo se corre 100 Hz. || Everything moves by 100 Hz. :: 300, 600, 900 \to 400, 700, 1000\u{Hz}
+S Las armónicas dejan de ser múltiplos de la fundamental: la voz suena metálica. || The harmonics are no longer multiples of the fundamental: the voice sounds metallic.
+A a) 1.1 kHz; b) 400, 700 y 1000 Hz: ya no está afinada. || a) 1.1 kHz; b) 400, 700 and 1000 Hz: it is no longer in tune.
+# 4 i Alcance de BLU contra AM || SSB range against AM
+Q Un transmisor puede dar 100 W de potencia total. En AM completa con m = 1, ¿cuántos watts van a una banda lateral? ¿Y en BLU? Expresá la ventaja en dB. || A transmitter can deliver 100 W of total power. In full AM with m = 1, how many watts go into one sideband? And in SSB? Express the advantage in dB.
+S AM: el total es 1.5 veces la portadora. || AM: the total is 1.5 times the carrier. :: P_c = \frac{100}{1.5} = 66.7\u{W};\quad P_{[[BL|SB]]} = \frac{66.7}{4} = 16.7\u{W}
+S BLU: todo en una banda. || SSB: everything in one sideband. :: P = 100\u{W}
+S Ventaja. || Advantage. :: 10\log\frac{100}{16.7} = «dB(6):1»\u{dB}
+A 16.7 W contra 100 W: «dB(6):1» dB. || 16.7 W against 100 W: «dB(6):1» dB.
+# 4 i El filtro de BLU || The SSB filter
+Q Se genera BLU por filtrado con voz de 300 a 3400 Hz. a) ¿Cuántos hertz hay entre las dos bandas laterales para que el filtro caiga? b) Expresalo como porcentaje si se filtra a 9 MHz y si se filtra a 100 kHz. ¿Dónde conviene filtrar? || SSB is generated by filtering with voice from 300 to 3400 Hz. a) How many hertz are there between the two sidebands for the filter to roll off? b) Express it as a percentage if filtering is done at 9 MHz and at 100 kHz. Where is it better to filter?
+S La banda inferior termina en fc − 300 y la superior empieza en fc + 300. || The lower sideband ends at fc − 300 and the upper one starts at fc + 300. :: 2\cdot300 = 600\u{Hz}
+S A 9 MHz. || At 9 MHz. :: \frac{600}{9\cdot10^6} = 0.0067\%
+S A 100 kHz. || At 100 kHz. :: \frac{600}{100\cdot10^3} = 0.6\%
+A a) 600 Hz; b) 0.0067 % y 0.6 %. Conviene filtrar en baja frecuencia y después subir con un mezclador. || a) 600 Hz; b) 0.0067 % and 0.6 %. It is better to filter at a low frequency and then move up with a mixer.
+# 4 a FM estéreo por dentro || Inside stereo FM
+Q En FM estéreo la diferencia I−D (hasta 15 kHz) modula en DBL-PS una portadora de 38 kHz y se agrega un piloto de 19 kHz. a) ¿Qué frecuencias ocupa la I−D? b) ¿Por qué el piloto está justo en 19 kHz? c) ¿Cómo separa el receptor I y D? || In stereo FM the L−R difference (up to 15 kHz) modulates a 38 kHz carrier in DSB-SC and a 19 kHz pilot is added. a) Which frequencies does L−R take up? b) Why is the pilot exactly at 19 kHz? c) How does the receiver separate L and R?
+S Ancho de la DBL-PS. || Width of the DSB-SC signal. :: 38 \pm 15 \Rightarrow 23\ \text{[[a|to]]}\ 53\u{kHz}
+S Entre 15 y 23 kHz está vacío, así que el piloto se filtra fácil. Duplicándolo se obtienen los 38 kHz con la fase correcta. || Between 15 and 23 kHz it is empty, so the pilot is easy to filter. Doubling it gives the 38 kHz with the right phase.
+S Sumo y resto. || Add and subtract. :: \text{[[(I+D) + (I−D) = 2I|(L+R) + (L−R) = 2L]]};\quad \text{[[(I+D) − (I−D) = 2D|(L+R) − (L−R) = 2R]]}
+A a) 23 a 53 kHz; b) está en un hueco del espectro y es la mitad de 38 kHz; c) sumando y restando. || a) 23 to 53 kHz; b) it is in a gap of the spectrum and is half of 38 kHz; c) by adding and subtracting.
+# 4 a Demostrar la detección || Proving the detection
+Q Demostrá que multiplicar $m(t)\cos(2πf_ct)$ por $\cos(2πf_ct)$ y filtrar recupera el mensaje. ¿Entre qué valores puede estar el corte del filtro si fc = 100 kHz y el audio llega a 5 kHz? || Prove that multiplying $m(t)\cos(2πf_ct)$ by $\cos(2πf_ct)$ and filtering recovers the message. What range can the filter cut-off have if fc = 100 kHz and the audio goes up to 5 kHz?
+S Producto. || Product. :: m(t)\cos^2(2πf_ct) = \frac{m(t)}{2} + \frac{m(t)}{2}\cos(4πf_ct)
+S El segundo término es una DBL-PS centrada en 200 kHz. || The second term is a DSB-SC signal centred on 200 kHz. :: 2f_c \pm 5 = 195\ \text{[[a|to]]}\ 205\u{kHz}
+S El filtro tiene que dejar pasar 5 kHz y eliminar 195 kHz. || The filter must let 5 kHz through and remove 195 kHz.
+A Queda m(t)/2. El corte puede estar en cualquier valor entre 5 y 195 kHz: el filtro es muy fácil de hacer. || m(t)/2 remains. The cut-off can be anywhere between 5 and 195 kHz: the filter is very easy to build.

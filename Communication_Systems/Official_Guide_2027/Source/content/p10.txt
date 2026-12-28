@@ -1,0 +1,87 @@
+% Clase 1: símbolos || Class 1: symbols
+= cover De dos símbolos a miles: Wi-Fi, TV y 5G || From two symbols to thousands: Wi-Fi, TV and 5G
+N Capítulo de 10 clases que cierra el año. || A 10-class chapter that closes the year.
+= ask Para arrancar || To start with
+Q Un semáforo de 4 colores cambia una vez por segundo. ¿Cuántos bits por segundo puede mandar? || A traffic light with 4 colors changes once per second. How many bits per second can it send?
+B 1 || 1
+B 2 || 2
+B 4 || 4
+N Respuesta: B. Cuatro posibilidades se numeran con dos bits: 00, 01, 10 y 11. || Answer: B. Four possibilities are numbered with two bits: 00, 01, 10 and 11.
+= fig Más bits por símbolo, menos ancho de banda || More bits per symbol, less bandwidth
+F rcos
+M ℓ = \log_2 M;\quad D = R/ℓ;\quad B_T = (1 + r)D
+B El ancho depende de los **baudios**, no de los bits. || The bandwidth depends on the **baud rate**, not on the bits.
+B r es el roll-off del filtro, de 0 a 1. || r is the filter roll-off, from 0 to 1.
+N Insistir en la diferencia entre bit por segundo y baudio: es la confusión más común del capítulo. || Stress the difference between bits per second and baud: it is the most common confusion in the chapter.
+% Clases 2 a 4: constelaciones || Classes 2 to 4: constellations
+= fig Cada punto es un símbolo || Each point is a symbol
+F constellations
+B Distancia al centro: amplitud. Ángulo: fase. || Distance to the center: amplitude. Angle: phase.
+B Con código **Gray**, dos vecinos difieren en un solo bit. || With **Gray** code, two neighbors differ in only one bit.
+N Repartir una QPSK impresa y dictar 8 bits para que marquen los cuatro puntos. || Hand out a printed QPSK constellation and dictate 8 bits for them to mark the four points.
+= fig Dos portadoras a 90° no se molestan || Two carriers 90° apart do not disturb each other
+F qpsk_mod
+M s(t) = I\cos(2πf_ct) - Q\sin(2πf_ct)
+B Un seno y un coseno viajan juntos y se separan en el receptor. || A sine and a cosine travel together and are separated at the receiver.
+B Con este circuito se genera **cualquier** constelación. || This circuit generates **any** constellation.
+N Es el corazón de todo celular y de toda placa Wi-Fi. || It is the heart of every phone and every Wi-Fi card.
+= ex Elegir la modulación || Choosing the modulation
+X t1
+N Repetirlo con otros números en ronda rápida. || Repeat it with other numbers in a quick round.
+% Clases 5 y 6: el precio || Classes 5 and 6: the price
+= gif Con poca señal los puntos se mezclan || With little signal the points get mixed up
+A con
+B La nube es el ruido. || The cloud is the noise.
+B En rojo, los símbolos equivocados. || Wrong symbols are shown in red.
+B 16-QAM necesita unos 20 dB. || 16-QAM needs about 20 dB.
+N Por eso el celular baja de 64-QAM a QPSK cuando te alejás: prefiere ir lento a equivocarse. || That is why a phone drops from 64-QAM to QPSK when you move away: it prefers going slowly to making mistakes.
+= table Más velocidad pide más S/N || More speed needs more S/N
+T  | Bits por símbolo | S/N aproximada | Dónde ||  | Bits per symbol | Approximate S/N | Where
+T QPSK | 2 | 13 dB | Satélite, señal débil || QPSK | 2 | 13 dB | Satellite, weak signal
+T 8-PSK | 3 | 18 dB | TV satelital HD || 8-PSK | 3 | 18 dB | HD satellite TV
+T 16-QAM | 4 | 20 dB | 4G, señal media || 16-QAM | 4 | 20 dB | 4G, medium signal
+T 64-QAM | 6 | 26 dB | TV digital, Wi-Fi || 64-QAM | 6 | 26 dB | Digital TV, Wi-Fi
+B Cada paso pide más señal o estar más cerca. || Each step needs more signal or being closer.
+N Valores para un error cada 100 000 símbolos, sin corrección de errores. || Values for one error every 100,000 symbols, without error correction.
+= fig Shannon puso el límite en 1948 || Shannon set the limit in 1948
+F shannon
+M C = B\log_2\left(1 + \frac{S}{N}\right)
+B Ningún sistema puede superar esa velocidad sin errores. || No system can exceed that rate without errors.
+B Duplicar B duplica C; duplicar la potencia, no. || Doubling B doubles C; doubling the power does not.
+N Los sistemas actuales están a menos de 1 dB del límite. || Current systems are within 1 dB of the limit.
+= ex Elegir M || Choosing M
+X 10.6
+N Junta ancho de banda, constelación y Shannon. Nivel de parcial. || It combines bandwidth, constellation and Shannon. Midterm level.
+% Clases 7 y 8: OFDM y espectro ensanchado || Classes 7 and 8: OFDM and spread spectrum
+= gif OFDM: muchas portadoras lentas || OFDM: many slow carriers
+A ofdm
+B En el pico de una, las demás valen cero. || At the peak of one, the others are zero.
+B Un eco hunde algunas, no todas. || An echo sinks some of them, not all.
+B Wi-Fi, 4G, 5G y la TV digital la usan. || Wi-Fi, 4G, 5G and digital TV use it.
+N Analogía: repartir una mudanza en muchas camionetas lentas en lugar de un solo auto de carrera. || Analogy: moving house with many slow vans instead of a single race car.
+= ex Velocidad del Wi-Fi || Wi-Fi speed
+X 10.5
+N Comparar los 54 Mbit/s teóricos con una medición real en el aula. || Compare the theoretical 54 Mbit/s with a real measurement in the classroom.
+= fig Espectro ensanchado: esconderse en el ruido || Spread spectrum: hiding in the noise
+F spread
+M G_p = \frac{R_{chip}}{R}
+B Cada bit se multiplica por un código rápido. || Each bit is multiplied by a fast code.
+B Quien tiene el código lo vuelve a juntar. || Whoever has the code puts it back together.
+B Así funciona el GPS. || This is how GPS works.
+N El GPS llega unos 20 dB por debajo del ruido y el celular igual lo recibe. || GPS arrives about 20 dB below the noise and the phone still receives it.
+% Clases 9 y 10: cierre || Classes 9 and 10: closing
+= table Todo el año en una tabla || The whole year in one table
+T Sistema | Modulación | Capítulo || System | Modulation | Chapter
+T Radio AM | AM completa | 3 y 5 || AM radio | Full AM | 3 and 5
+T Radio FM estéreo | FM + DBL-PS | 4 y 6 || Stereo FM radio | FM + DSB-SC | 4 and 6
+T Control de portón | OOK | 9 || Gate remote | OOK | 9
+T Bluetooth | GFSK con saltos | 9 y 10 || Bluetooth | GFSK with hopping | 9 and 10
+T GPS | BPSK ensanchada | 9 y 10 || GPS | Spread BPSK | 9 and 10
+T Wi-Fi, 4G, 5G, TV | OFDM + QAM | 10 || Wi-Fi, 4G, 5G, TV | OFDM + QAM | 10
+N Cada grupo elige un sistema y lo presenta en cinco minutos, con su espectro y su constelación. || Each group chooses a system and presents it in five minutes, with its spectrum and constellation.
+= end Para llevarse || To take away
+K Más bits por símbolo: más velocidad en el mismo ancho, si la señal alcanza. || More bits per symbol: more speed in the same bandwidth, if the signal is good enough.
+K Shannon dice hasta dónde se puede llegar. || Shannon says how far it is possible to go.
+K OFDM y QAM son la base de casi todo lo que usás a diario. || OFDM and QAM are the basis of almost everything you use every day.
+H Guía de ejercicios, capítulo 10: del 10.1 al 10.5 después de la clase 6; del 10.6 al 10.9 para el parcial; 10.10 a 10.12 como cierre del año. || Exercise guide, chapter 10: 10.1 to 10.5 after class 6; 10.6 to 10.9 for the midterm; 10.10 to 10.12 to close the year.
+N Dejar cinco minutos para que cuenten qué se llevan de la materia. || Leave five minutes for them to say what they take away from the course.

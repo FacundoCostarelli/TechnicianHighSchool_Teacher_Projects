@@ -1,0 +1,76 @@
+# 10 b Bits por símbolo || Bits per symbol
+Q Un enlace transmite 24 Mbit/s. Calculá los baudios y el ancho de banda con r = 0.25 usando a) BPSK, b) QPSK, c) 16-QAM, d) 64-QAM. || A link transmits 24 Mbit/s. Calculate the baud rate and the bandwidth with r = 0.25 using a) BPSK, b) QPSK, c) 16-QAM, d) 64-QAM.
+S Divido por 1, 2, 4 y 6 bits por símbolo. || Divide by 1, 2, 4 and 6 bits per symbol. :: D = 24;\ 12;\ 6;\ 4\u{MBd}
+S Multiplico por 1.25. || Multiply by 1.25. :: B_T = 30;\ 15;\ 7.5;\ 5\u{MHz}
+A a) 24 MBd y 30 MHz; b) 12 y 15; c) 6 y 7.5; d) 4 MBd y 5 MHz. || a) 24 MBd and 30 MHz; b) 12 and 15; c) 6 and 7.5; d) 4 MBd and 5 MHz.
+# 10 b Leer una constelación || Reading a constellation
+Q En la QPSK de la figura con amplitud 1 V, escribí I, Q y la fase de cada símbolo y codificá 1 1 0 1 0 0 1 0. || In the QPSK constellation in the figure, with amplitude 1 V, write I, Q and the phase of each symbol and encode 1 1 0 1 0 0 1 0.
+F one(L, 'QPSK')
+S Cada punto está a 45° de los ejes. || Each point is 45° from the axes. :: |I| = |Q| = \cos 45° = 0.707\u{V}
+S Leo los signos en la figura. || Read the signs from the figure. :: 11: 45° (+,+);\quad 01: 135° (-,+);\quad 00: 225° (-,-);\quad 10: 315° (+,-)
+S Separo de a dos bits. || Split into pairs of bits. :: 11\ |\ 01\ |\ 00\ |\ 10
+A 45°, 135°, 225° y 315°. || 45°, 135°, 225° and 315°.
+# 10 b Por qué Gray || Why Gray
+Q En una 8-PSK con código Gray, ¿cuántos bits se arruinan si el ruido corre un símbolo a su vecino? ¿Y si los códigos fueran 000, 001, 010, 011, 100… en orden de conteo, en el peor caso? || In Gray-coded 8-PSK, how many bits are spoiled if noise moves a symbol to its neighbour? And if the codes were 000, 001, 010, 011, 100… in counting order, in the worst case?
+F one(L, '8-PSK')
+S Con Gray los vecinos difieren siempre en un bit. || With Gray neighbours always differ in one bit.
+S En orden de conteo, 011 y 100 son vecinos y difieren en los tres bits (también 111 y 000). || In counting order, 011 and 100 are neighbours and differ in all three bits (as do 111 and 000).
+A Uno; tres. || One; three.
+# 10 b Shannon || Shannon
+Q Calculá la capacidad de un canal de 20 MHz con S/N de a) 0 dB, b) 10 dB, c) 30 dB. || Calculate the capacity of a 20 MHz channel with S/N of a) 0 dB, b) 10 dB, c) 30 dB.
+S Paso a veces: 1, 10 y 1000. || Convert to ratios: 1, 10 and 1000. :: C = 20\log_2(1+1) = 20\u{Mbit/s}
+S 10 dB. || 10 dB. :: C = 20\log_2 11 = «20*log2(11):1»\u{Mbit/s}
+S 30 dB. || 30 dB. :: C = 20\log_2 1001 = «20*log2(1001):1»\u{Mbit/s}
+A a) 20; b) «20*log2(11):1»; c) «20*log2(1001):1» Mbit/s.
+# 10 b Velocidad del Wi-Fi || Wi-Fi speed
+Q Wi-Fi 802{.}11a usa 48 subportadoras de datos y símbolos de 4 µs. Calculá la tasa con a) BPSK y código 1/2, b) 16-QAM y código 1/2, c) 64-QAM y código 3/4. || Wi-Fi 802{.}11a uses 48 data subcarriers and 4 µs symbols. Calculate the rate with a) BPSK and code 1/2, b) 16-QAM and code 1/2, c) 64-QAM and code 3/4.
+S Bits útiles por símbolo = 48·ℓ·código. || Useful bits per symbol = 48·ℓ·code. :: 48\cdot1\cdot\frac{1}{2} = 24 \Rightarrow \frac{24}{4\u{µs}} = 6\u{Mbit/s}
+S 16-QAM. || 16-QAM. :: 48\cdot4\cdot\frac{1}{2} = 96 \Rightarrow 24\u{Mbit/s}
+S 64-QAM. || 64-QAM. :: 48\cdot6\cdot\frac{3}{4} = 216 \Rightarrow 54\u{Mbit/s}
+A a) 6; b) 24; c) 54 Mbit/s.
+# 10 i Elegir M || Choosing M
+Q Hay que transmitir 45 Mbit/s en un canal de 9 MHz con r = 0.2. a) ¿Cuántos bits por símbolo hacen falta? b) ¿Qué QAM elegís? c) ¿Qué ancho de banda usa? d) ¿Qué S/N mínima exige Shannon para esa tasa en 9 MHz? || 45 Mbit/s must be transmitted in a 9 MHz channel with r = 0.2. a) How many bits per symbol are needed? b) Which QAM do you choose? c) What bandwidth does it use? d) What minimum S/N does Shannon demand for that rate in 9 MHz?
+S Bits por símbolo. || Bits per symbol. :: ℓ \ge \frac{1.2\cdot45}{9} = 6
+S Con ℓ = 6 el canal queda justo. || With ℓ = 6 the channel is exactly full. :: M = 2^6 = 64;\quad B_T = 1.2\cdot\frac{45}{6} = 9\u{MHz}
+S Shannon, despejando S/N. || Shannon, solving for S/N. :: \frac{S}{N} = 2^{45/9} - 1 = 31 = «dB(31):1»\u{dB}
+A a) 6; b) 64-QAM; c) 9 MHz; d) «dB(31):1» dB (en la práctica 64-QAM necesita unos 26 dB). || a) 6; b) 64-QAM; c) 9 MHz; d) «dB(31):1» dB (in practice 64-QAM needs about 26 dB).
+# 10 i Distancia entre símbolos || Distance between symbols
+Q Con amplitud Ac = 1 V, calculá la distancia entre símbolos vecinos en BPSK, QPSK, 8-PSK y 16-PSK. ¿Por qué no se usa 32-PSK? || With amplitude Ac = 1 V, calculate the distance between neighbouring symbols in BPSK, QPSK, 8-PSK and 16-PSK. Why is 32-PSK not used?
+S Aplico d = 2·sen(π/M). || Apply d = 2·sin(π/M). :: d_2 = 2;\quad d_4 = 1.414;\quad d_8 = «2*sin(pi/8):3»;\quad d_{16} = «2*sin(pi/16):3»\u{V}
+S Con 32 símbolos. || With 32 symbols. :: d_{32} = «2*sin(pi/32):3»\u{V}
+S En QAM los puntos usan también el interior del círculo y quedan más separados con la misma potencia. || In QAM the points also use the inside of the circle and end up farther apart for the same power.
+A 2; 1.414; «2*sin(pi/8):3»; «2*sin(pi/16):3» V. Con 32-PSK los puntos quedan demasiado juntos: conviene QAM. || 2; 1.414; «2*sin(pi/8):3»; «2*sin(pi/16):3» V. With 32-PSK the points are too close together: QAM is better.
+# 10 i Potencia de 16-QAM || 16-QAM power
+Q Una 16-QAM usa niveles ±1 V y ±3 V en I y en Q sobre 50 Ω. Calculá a) las tres amplitudes posibles, b) la potencia media, c) la de pico, d) su relación en dB. || A 16-QAM signal uses ±1 V and ±3 V levels in I and Q across 50 Ω. Calculate a) the three possible amplitudes, b) the average power, c) the peak power, d) their ratio in dB.
+S Amplitudes. || Amplitudes. :: \sqrt{1+1} = 1.41;\quad \sqrt{1+9} = 3.16;\quad \sqrt{9+9} = 4.24\u{V}
+S Hay 4 puntos con la chica, 8 con la media y 4 con la grande. || There are 4 points with the small one, 8 with the middle one and 4 with the large one. :: \bar{A^2} = \frac{4\cdot2 + 8\cdot10 + 4\cdot18}{16} = 10\u{V}^2
+S Potencias (la de una senoidal es A²/2R). || Powers (for a sine wave it is A²/2R). :: P = \frac{10}{100} = 100\u{mW};\quad P_{[[pico|peak]]} = \frac{18}{100} = 180\u{mW}
+S Relación. || Ratio. :: 10\log 1.8 = 2.55\u{dB}
+A a) 1.41, 3.16 y 4.24 V; b) 100 mW; c) 180 mW; d) 2.55 dB. || a) 1.41, 3.16 and 4.24 V; b) 100 mW; c) 180 mW; d) 2.55 dB.
+# 10 i GPS debajo del ruido || GPS below the noise
+Q GPS usa datos de 50 bit/s con un código de 1.023 Mchip/s. a) Calculá la ganancia de procesamiento en dB. b) La señal llega con −130 dBm en un ancho de 2 MHz: ¿cuántos dB por debajo del ruido está? c) ¿Qué relación queda después de comprimir el espectro (sin contar NF)? || GPS uses 50 bit/s data with a 1.023 Mchip/s code. a) Calculate the processing gain in dB. b) The signal arrives at −130 dBm in a 2 MHz bandwidth: how many dB below the noise is it? c) What ratio is left after despreading (ignoring NF)?
+V g=dB(1.023e6/50); n=NT(2e6)
+S Ganancia. || Gain. :: G_p = \frac{1.023\cdot10^6}{50} = 20460 = «g:1»\u{dB}
+S Ruido. || Noise. :: N = -174 + 10\log(2\cdot10^6) = «n:1»\u{dBm} \Rightarrow -130 - («n:1») = «-130-n:1»\u{dB}
+S Después de comprimir. || After despreading. :: «-130-n:1» + «g:1» = «-130-n+g:1»\u{dB}
+A a) «g:1» dB; b) «n+130:0» dB por debajo; c) unos «-130-n+g:0» dB. || a) «g:1» dB; b) «n+130:0» dB below; c) about «-130-n+g:0» dB.
+# 10 a TV digital || Digital TV
+Q Un canal de TV digital tiene 6 MHz. Tomá el modo usado en la Argentina: 4992 subportadoras de datos, 64-QAM, código 3/4 y un símbolo de 1.071 ms (con intervalo de guarda 1/16). a) Calculá la tasa útil. b) Si hay además un código externo 188/204, ¿cuánto queda? c) ¿Cuántos programas HD de 8 Mbit/s entran? || A digital TV channel is 6 MHz wide. Take 4992 data subcarriers, 64-QAM, code 3/4 and a 1.071 ms symbol (with a 1/16 guard interval), the mode used in Argentina. a) Calculate the useful rate. b) If there is also an outer 188/204 code, how much is left? c) How many 8 Mbit/s HD programmes fit?
+V r=4992*6*.75/1.071e-3/1e6
+S Bits por símbolo. || Bits per symbol. :: 4992\cdot6\cdot\frac{3}{4} = 22464
+S Tasa. || Rate. :: R = \frac{22464}{1.071\u{ms}} = «r:1»\u{Mbit/s}
+S Código externo. || Outer code. :: «r:1»\cdot\frac{188}{204} = «r*188/204:1»\u{Mbit/s}
+A a) «r:1» Mbit/s; b) «r*188/204:1» Mbit/s; c) dos, y sobra lugar para un programa en definición estándar. || a) «r:1» Mbit/s; b) «r*188/204:1» Mbit/s; c) two, with room left for a standard definition programme.
+# 10 a El celular se aleja || The phone moves away
+Q Cerca de la antena un celular recibe con S/N = 27 dB y usa 64-QAM; al alejarse la S/N baja 14 dB. Con D = 5 MBd y la tabla de S/N de la teoría, a) ¿qué modulación puede usar ahora?, b) ¿a qué tasa pasa?, c) comparalo con el límite de Shannon en B = 6 MHz para la nueva S/N. || Near the mast a phone receives with S/N = 27 dB and uses 64-QAM; as it moves away S/N drops by 14 dB. With D = 5 MBd and the S/N table in the theory, a) which modulation can it use now?, b) what rate does it change to?, c) compare with the Shannon limit in B = 6 MHz for the new S/N.
+S Nueva S/N. || New S/N. :: 27 - 14 = 13\u{dB}
+S Según la tabla, alcanza para QPSK (13 dB). || According to the table, it is enough for QPSK (13 dB). :: R = 5\cdot2 = 10\u{Mbit/s}
+S Antes. || Before. :: R = 5\cdot6 = 30\u{Mbit/s}
+S Shannon. || Shannon. :: C = 6\log_2(1 + 10^{1.3}) = «6*log2(1+x(13)):1»\u{Mbit/s}
+A a) QPSK; b) de 30 a 10 Mbit/s; c) el límite es «6*log2(1+x(13)):1» Mbit/s: con buena corrección de errores se puede hacer bastante mejor. || a) QPSK; b) from 30 to 10 Mbit/s; c) the limit is «6*log2(1+x(13)):1» Mbit/s: with good error correction it is possible to do much better.
+# 10 a El año completo || The whole year
+Q Identificá las modulaciones y el capítulo donde se estudian en este recorrido: una persona abre el portón con el control, sube al auto y escucha FM estéreo, el GPS le marca el camino, habla por Bluetooth, paga el peaje con un tag sin pila y mira un video por 4G. || Identify the modulations and the chapter where they are studied along this trip: a person opens the gate with the remote, gets into the car and listens to stereo FM, the GPS shows the way, they talk over Bluetooth, pay the toll with a battery-free tag and watch a video over 4G.
+S Portón: OOK (cap. 9). FM estéreo: FM con la diferencia en DBL-PS (cap. 4 y 6). || Gate: OOK (ch. 9). Stereo FM: FM with the difference in DSB-SC (ch. 4 and 6).
+S GPS: BPSK con espectro ensanchado (cap. 9 y 10). Bluetooth: GFSK con saltos de frecuencia (cap. 9 y 10). || GPS: BPSK with spread spectrum (ch. 9 and 10). Bluetooth: GFSK with frequency hopping (ch. 9 and 10).
+S Tag: ASK, el tag refleja o no la onda del lector (cap. 9). 4G: OFDM con QPSK a 64-QAM o más (cap. 10). || Tag: ASK, the tag reflects the reader's wave or not (ch. 9). 4G: OFDM with QPSK to 64-QAM or more (ch. 10).
+A OOK; FM y DBL-PS; BPSK con DSSS; GFSK con FHSS; ASK; OFDM con QAM. || OOK; FM and DSB-SC; BPSK with DSSS; GFSK with FHSS; ASK; OFDM with QAM.

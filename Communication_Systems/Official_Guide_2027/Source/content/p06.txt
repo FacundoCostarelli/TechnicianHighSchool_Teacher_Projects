@@ -1,0 +1,82 @@
+% Clase 1: cambiar el ángulo || Class 1: changing the angle
+= cover Gastar ancho de banda para ganarle al ruido || Spending bandwidth to beat the noise
+N Capítulo de 7 clases, con el trabajo práctico 4. || A 7-class chapter, with assignment 4.
+= ask Para arrancar || To start with
+Q En una tormenta la radio AM hace ruido con cada rayo y la FM no. ¿Por qué? || During a storm AM radio crackles with every lightning bolt and FM does not. Why?
+B La FM transmite con más potencia || FM transmits with more power
+B El rayo cambia la amplitud, y la FM no la usa || Lightning changes the amplitude, and FM does not use it
+B Los rayos no llegan a 100 MHz || Lightning does not reach 100 MHz
+N Respuesta: B. El receptor de FM recorta la amplitud a propósito con el limitador. || Answer: B. The FM receiver clips the amplitude on purpose with the limiter.
+= fig La amplitud queda fija, cambia la frecuencia || The amplitude stays fixed, the frequency changes
+F fm_pm
+B **FM:** la frecuencia sigue al mensaje. || **FM:** the frequency follows the message.
+B **PM:** la fase sigue al mensaje. || **PM:** the phase follows the message.
+B Con un solo tono se ven iguales. || With a single tone they look the same.
+N Se distinguen al cambiar la frecuencia del tono: en FM queda fijo Δf, en PM queda fijo β. || They can be told apart by changing the tone frequency: in FM Δf stays fixed, in PM β stays fixed.
+= eq Tres números describen una FM || Three numbers describe an FM signal
+M Δf = k_f\cdot A_m
+M β = \frac{Δf}{f_m}
+B **Δf** es cuánto se corre la frecuencia. Depende del volumen. || **Δf** is how far the frequency moves. It depends on the volume.
+B **β** es el índice. Puede ser mayor que 1 sin problema. || **β** is the index. It can be greater than 1 without trouble.
+B La potencia no cambia nunca: $P = A_c^2/2R$. || The power never changes: $P = A_c^2/2R$.
+N Error clásico: creer que β mayor que 1 es sobremodulación, como en AM. || A classic mistake: believing that β above 1 is overmodulation, as in AM.
+= ex Leer una señal FM || Reading an FM signal
+X 6.1
+N Mostrar que los datos se leen de la fórmula, sin hacer cuentas. || Show that the data can be read from the formula, without calculations.
+% Clase 2 y 3: el espectro || Classes 2 and 3: the spectrum
+= gif Más desviación, más rayas || More deviation, more lines
+A fm
+B Las rayas están separadas $f_m$. || The lines are $f_m$ apart.
+B La portadora sube y baja, y a veces desaparece. || The carrier goes up and down, and sometimes disappears.
+B Casi todo queda dentro de Carson. || Almost everything stays inside the Carson bandwidth.
+N Preguntar en qué momento desaparece la portadora: con β = 2,4 (Δf de unos 36 kHz con tono de 15 kHz). || Ask when the carrier disappears: at β = 2.4 (Δf of about 36 kHz with a 15 kHz tone).
+= fig Las funciones de Bessel dan cada amplitud || Bessel functions give each amplitude
+F bessel
+B Se entra con β y se lee J₀ (portadora), J₁, J₂… || Enter with β and read J₀ (carrier), J₁, J₂…
+B Cada raya mide Jₙ por la amplitud de la portadora sin modular. || Each line measures Jₙ times the unmodulated carrier amplitude.
+N No se estudian de memoria: se usa la tabla, también en el parcial. || They are not memorized: the table is used, also in the midterm.
+= ex Espectro con Bessel || Spectrum with Bessel
+X 6.6
+N Pedir que comprueben que las potencias suman la total. || Ask them to check that the powers add up to the total.
+% Clase 4: Carson || Class 4: Carson
+= fig La regla de Carson alcanza para casi todo || Carson's rule is enough for almost everything
+F fm_spec
+M B_T = 2(Δf + f_m) = 2(β + 1)f_m
+B Dentro queda el 98 % de la potencia. || 98 % of the power stays inside.
+B Radio FM: 2(75 + 15) = 180 kHz. || FM radio: 2(75 + 15) = 180 kHz.
+N Comparar con AM: el mismo audio de 15 kHz ocuparía 30 kHz. || Compare with AM: the same 15 kHz audio would take up 30 kHz.
+= ex Qué cambia si… || What changes if…
+X 6.3
+N Es la mejor pregunta para saber si entendieron la diferencia entre FM y PM. || This is the best question to find out whether they understood the difference between FM and PM.
+% Clase 5: generar y detectar || Class 5: generating and detecting
+= fig El PLL persigue la frecuencia || The PLL chases the frequency
+F pll
+B Compara la fase de entrada con la de su propio oscilador. || It compares the input phase with that of its own oscillator.
+B La tensión que necesita para seguirla **es el audio**. || The voltage it needs to follow it **is the audio**.
+N Analogía: un auto que sigue a otro; el movimiento del acelerador cuenta lo que hace el de adelante. || Analogy: a car following another; the movement of the accelerator tells what the one in front is doing.
+= fig La FM estéreo suma todo lo del año || Stereo FM brings the whole year together
+F stereo
+B **I+D** para las radios mono. || **L+R** for mono radios.
+B **I−D** en DBL-PS sobre 38 kHz. || **L−R** in DSB-SC on 38 kHz.
+B Piloto de 19 kHz para el detector sincrónico. || 19 kHz pilot for the synchronous detector.
+B RDS: datos digitales en 57 kHz. || RDS: digital data at 57 kHz.
+N Recordar el capítulo 4: acá está la aplicación más escuchada de la DBL-PS. || Recall chapter 4: here is the most widely heard use of DSB-SC.
+% Clases 6 y 7: práctica || Classes 6 and 7: practice
+= table AM y FM, cara a cara || AM and FM, face to face
+T  | AM | FM comercial ||  | AM | Commercial FM
+T Banda | 535 a 1705 kHz | 88 a 108 MHz || Band | 535 to 1705 kHz | 88 to 108 MHz
+T Audio | 5 kHz | 15 kHz || Audio | 5 kHz | 15 kHz
+T Ancho de canal | 10 kHz | 200 kHz || Channel width | 10 kHz | 200 kHz
+T FI | 455 kHz | 10.7 MHz || IF | 455 kHz | 10.7 MHz
+T Alcance | cientos de km | decenas de km || Range | hundreds of km | tens of km
+T Ruido | molesta | casi no se escucha || Noise | annoying | hardly heard
+N Cierre de la primera mitad del año. Sirve como repaso para el parcial. || Closing of the first half of the year. It works as a review for the midterm.
+= ex Diseñar un micrófono inalámbrico || Designing a wireless microphone
+X 6.10
+N Problema integrador: hacerlo en grupos de tres. || Comprehensive problem: do it in groups of three.
+= end Para llevarse || To take away
+K En FM el mensaje está en la frecuencia, así que el ruido de amplitud se puede recortar. || In FM the message is in the frequency, so amplitude noise can be clipped off.
+K β y Bessel dan el espectro; Carson da el ancho de banda. || β and Bessel give the spectrum; Carson gives the bandwidth.
+K FM gasta más espectro que AM y a cambio suena mucho mejor. || FM uses more spectrum than AM and in return sounds much better.
+H Guía de ejercicios, capítulo 6: del 6.1 al 6.5 después de la clase 4; del 6.6 al 6.9 para el TP 4 y el parcial; 6.10 y 6.11 como desafío. || Exercise guide, chapter 6: 6.1 to 6.5 after class 4; 6.6 to 6.9 for assignment 4 and the midterm; 6.10 and 6.11 as a challenge.
+N Avisar la fecha del parcial y los temas: capítulos 1 a 6. || Announce the midterm date and topics: chapters 1 to 6.

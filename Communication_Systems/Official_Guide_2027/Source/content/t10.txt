@@ -1,0 +1,77 @@
+# 10 Modulación multinivel y sistemas actuales || Multilevel modulation and today's systems
+I Un Wi-Fi moderno puede mandar 10 bits de una sola vez. El truco es no conformarse con dos símbolos: usar 4, 16, 64 o 1024. El límite lo pone el ruido, y lo calculó Claude Shannon en 1948. || Modern Wi-Fi can send 10 bits at a time. The trick is not to settle for two symbols: use 4, 16, 64 or 1024. The limit is set by noise, and Claude Shannon calculated it in 1948.
+G Leer y dibujar constelaciones con código Gray. || Read and draw constellations with Gray coding.
+G Calcular baudios, ancho de banda y eficiencia espectral. || Calculate baud, bandwidth and spectral efficiency.
+G Aplicar el límite de Shannon. || Apply the Shannon limit.
+G Explicar con palabras qué hacen OFDM y el espectro ensanchado. || Explain in your own words what OFDM and spread spectrum do.
+H Símbolos, bits y baudios || Symbols, bits and baud
+M ℓ = \log_2 M;\quad D = \frac{R}{ℓ};\quad T_s = ℓ\cdot T_b :: $M$: cantidad de símbolos. $ℓ$: bits por símbolo. $D$: símbolos por segundo (baudios). || $M$: number of symbols. $ℓ$: bits per symbol. $D$: symbols per second (baud).
+M B_T = (1 + r)D;\quad η = \frac{R}{B_T} = \frac{ℓ}{1 + r} :: $r$: roll-off del filtro, entre 0 y 1. Entre nulos y sin filtro: $B = 2D$. || $r$: filter roll-off, between 0 and 1. Null to null and with no filter: $B = 2D$.
+FIG rcos :: El filtro de coseno realzado limita el espectro sin que los símbolos se pisen. || The raised cosine filter limits the spectrum without the symbols overlapping.
+K El ancho de banda depende de los baudios, no de los bits. Más bits por símbolo es más velocidad en el mismo espectro. || Bandwidth depends on the baud rate, not on the bit rate. More bits per symbol means more speed in the same spectrum.
+H Constelaciones || Constellations
+FIG constellations :: Cada punto es un símbolo: la distancia al centro es la amplitud y el ángulo es la fase. || Each point is a symbol: the distance to the centre is the amplitude and the angle is the phase.
+P Los códigos se asignan en orden **Gray**: dos puntos vecinos difieren en un solo bit. Así, el error más probable, confundir un punto con su vecino, arruina un solo bit. || The codes are assigned in **Gray** order: two neighbouring points differ in just one bit. So the most likely error, mistaking a point for its neighbour, spoils only one bit.
+T Modulación | M | Bits por símbolo | Dónde se usa || Modulation | M | Bits per symbol | Where it is used
+T BPSK | 2 | 1 | GPS, Wi-Fi con mala señal || BPSK | 2 | 1 | GPS, Wi-Fi with a poor signal
+T QPSK | 4 | 2 | Satélite, 4G || QPSK | 4 | 2 | Satellite, 4G
+T 8-PSK | 8 | 3 | EDGE, TV satelital || 8-PSK | 8 | 3 | EDGE, satellite TV
+T 16-QAM | 16 | 4 | 4G, Wi-Fi || 16-QAM | 16 | 4 | 4G, Wi-Fi
+T 64-QAM | 64 | 6 | TV digital abierta, 4G || 64-QAM | 64 | 6 | Terrestrial digital TV, 4G
+T 1024-QAM | 1024 | 10 | Wi-Fi 6
+H El modulador IQ || The IQ modulator
+FIG qpsk_mod :: Dos portadoras a 90° viajan juntas sin molestarse. || Two carriers at 90° travel together without disturbing each other.
+P Los bits se reparten en dos ramas. Una modula un coseno (**I**, en fase) y la otra un seno (**Q**, en cuadratura). Como son ortogonales, el receptor las separa por completo. QPSK son dos BPSK en paralelo: el doble de velocidad en el mismo ancho de banda y con el mismo Eb/N₀. || The bits are split into two branches. One modulates a cosine (**I**, in phase) and the other a sine (**Q**, in quadrature). As they are orthogonal, the receiver separates them completely. QPSK is two BPSK signals in parallel: twice the speed in the same bandwidth and with the same Eb/N₀.
+M s(t) = I\cdot\cos(2πf_ct) - Q\cdot\sin(2πf_ct);\quad A = \sqrt{I^2 + Q^2}
+E Elegir la modulación || Choosing the modulation
+Q Hay que mandar 12 Mbit/s en un canal de 4.5 MHz con r = 0.35. ¿Alcanza con QPSK? ¿Cuál es la modulación más simple que sirve? || 12 Mbit/s must be sent in a 4.5 MHz channel with r = 0.35. Is QPSK enough? What is the simplest modulation that works?
+S QPSK. || QPSK. :: B_T = 1.35\cdot\frac{12}{2} = 8.1\u{MHz}\ \text{[[(no entra)|(does not fit)]]}
+S Despejo los bits por símbolo. || Solve for the bits per symbol. :: ℓ \ge \frac{(1+r)R}{B} = \frac{1.35\cdot12}{4.5} = 3.6 \Rightarrow ℓ = 4
+S 16-QAM. || 16-QAM. :: B_T = 1.35\cdot\frac{12}{4} = 4.05\u{MHz}
+A 16-QAM entra. || 16-QAM fits.
+X con :: Con S/N = 15 dB probá QPSK, 16-QAM y 64-QAM. Los puntos rojos son símbolos mal recibidos. || With S/N = 15 dB try QPSK, 16-QAM and 64-QAM. The red dots are wrongly received symbols.
+H El precio: hace falta más señal || The price: more signal is needed
+P Más puntos en el mismo espacio quedan más cerca, y el ruido los confunde más fácil. Para poner más bits por símbolo hay que subir la S/N. Por eso el celular cambia de modulación todo el tiempo: 64-QAM cerca de la antena y QPSK lejos. || More points in the same space are closer together, and noise mixes them up more easily. To put more bits in each symbol the S/N must go up. That is why a phone changes modulation all the time: 64-QAM close to the mast and QPSK far away.
+T | QPSK | 8-PSK | 16-QAM | 64-QAM
+T S/N aproximada para Pe = 10⁻⁵ | 13 dB | 18 dB | 20 dB | 26 dB || Approximate S/N for Pe = 10⁻⁵ | 13 dB | 18 dB | 20 dB | 26 dB
+H El límite de Shannon || The Shannon limit
+M C = B\cdot\log_2\left(1 + \frac{S}{N}\right) :: $S/N$ va en veces, no en dB. $C$ en bit/s. || $S/N$ as a plain ratio, not in dB. $C$ in bit/s.
+FIG shannon :: Nadie puede cruzar la curva. La corrección de errores permite acercarse. || Nobody can cross the curve. Error correction lets us get closer.
+E La línea telefónica || The telephone line
+V C=3100*log2(1+x(35))
+Q Una línea telefónica tiene 3.1 kHz de ancho y S/N = 35 dB. ¿Cuál es su capacidad máxima? || A telephone line has a 3.1 kHz bandwidth and S/N = 35 dB. What is its maximum capacity?
+S Paso a veces. || Convert to a ratio. :: S/N = 10^{35/10} = «x(35):0»
+S Shannon. || Shannon. :: C = 3100\cdot\log_2(1 + «x(35):0») = «C/1000:1»\u{kbit/s}
+A Por eso los módems de la década de 1990 no pasaban de 33.6 kbit/s en una línea analógica. || That is why modems in the 1990s could not go beyond 33.6 kbit/s on an analogue line.
+H OFDM: muchas portadoras lentas || OFDM: many slow carriers
+FIG ofdm :: Subportadoras ortogonales, separadas exactamente 1/Ts. || Orthogonal subcarriers, spaced exactly 1/Ts apart.
+P En la ciudad la señal llega por muchos caminos, con ecos. Un símbolo muy corto se mezcla con el eco del anterior. **OFDM** reparte los bits en cientos de portadoras lentas: los símbolos duran mucho más que los ecos. Lo usan Wi-Fi, 4G, 5G y la TV digital argentina (norma ISDB-Tb). || In a city the signal arrives along many paths, with echoes. A very short symbol gets mixed with the echo of the previous one. **OFDM** spreads the bits over hundreds of slow carriers: the symbols last much longer than the echoes. Wi-Fi, 4G, 5G and Argentine digital TV (ISDB-Tb standard) use it.
+X ofdm :: Cambiá la separación y mirá cómo se pierde la ortogonalidad. Después subí el eco: se hunden unas pocas subportadoras. || Change the spacing and see how orthogonality is lost. Then raise the echo: a few subcarriers sink.
+E Wi-Fi 802{.}11a || Wi-Fi 802{.}11a
+Q Usa 48 subportadoras de datos, símbolos de 4 µs, 64-QAM y código corrector 3/4. ¿Qué velocidad da? || It uses 48 data subcarriers, 4 µs symbols, 64-QAM and a 3/4 error-correcting code. What rate does it give?
+S Bits por símbolo OFDM. || Bits per OFDM symbol. :: 48\cdot6\cdot\frac{3}{4} = 216
+S Tasa. || Rate. :: R = \frac{216}{4\u{µs}} = 54\u{Mbit/s}
+H Espectro ensanchado || Spread spectrum
+FIG spread :: Dos maneras de esconderse. || Two ways of hiding.
+B **Secuencia directa:** cada bit se multiplica por un código rápido. La señal queda por debajo del ruido, y solo quien tiene el código la recupera. Es la base de GPS y 3G. || **Direct sequence:** each bit is multiplied by a fast code. The signal ends up below the noise, and only those who have the code can recover it. It is the basis of GPS and 3G.
+B **Salto de frecuencia:** el canal cambia todo el tiempo. Bluetooth salta 1600 veces por segundo entre 79 canales. || **Frequency hopping:** the channel changes all the time. Bluetooth hops 1600 times per second between 79 channels.
+M G_p = \frac{R_{chip}}{R} :: Ganancia de procesamiento: cuánto mejora la relación con la interferencia. || Processing gain: how much the ratio to interference improves.
+H Todo el año en una tabla || The whole year in one table
+T Sistema | Modulación | Banda | Lo viste en || System | Modulation | Band | You saw it in
+T Radio AM | AM | 1 MHz | Cap. 3 y 5 || AM radio | AM | 1 MHz | Ch. 3 and 5
+T Radio FM | FM con estéreo en DBL-PS | 100 MHz | Cap. 4 y 6 || FM radio | FM with DSB-SC stereo | 100 MHz | Ch. 4 and 6
+T Portón, RFID | OOK / ASK | 433 y 13.56 MHz | Cap. 9 || Gate, RFID | OOK / ASK | 433 and 13.56 MHz | Ch. 9
+T Bluetooth | GFSK con saltos | 2.4 GHz | Cap. 9 y 10 || Bluetooth | GFSK with hopping | 2.4 GHz | Ch. 9 and 10
+T GPS | BPSK con secuencia directa | 1.575 GHz | Cap. 9 y 10 || GPS | BPSK with direct sequence | 1.575 GHz | Ch. 9 and 10
+T TV digital | OFDM con 64-QAM | 470 a 698 MHz | Cap. 10 || Digital TV | OFDM with 64-QAM | 470 to 698 MHz | Ch. 10
+T Wi-Fi, 4G, 5G | OFDM, de BPSK a 1024-QAM | 0.7 a 6 GHz | Cap. 10 || Wi-Fi, 4G, 5G | OFDM, from BPSK to 1024-QAM | 0.7 to 6 GHz | Ch. 10
+U Distancia y potencia de una constelación || Distance and power of a constellation
+UP En M-PSK con amplitud $A_c$, la distancia entre vecinos es: || In M-PSK with amplitude $A_c$, the distance between neighbours is:
+UM d = 2A_c\sin\left(\frac{π}{M}\right)
+UP En 16-QAM con niveles $\pm A$ y $\pm3A$ sobre una resistencia $Z$, la potencia media y la de pico son: || In 16-QAM with levels $\pm A$ and $\pm3A$ across a resistance $Z$, the average and peak powers are:
+UM P = \frac{5A^2}{Z};\quad P_{[[pico|peak]]} = \frac{9A^2}{Z} \Rightarrow \frac{P_{[[pico|peak]]}}{P} = 1.8 = 2.55\u{dB}
+UP El límite absoluto aparece cuando el ancho de banda tiende a infinito: ningún sistema puede funcionar con $E_b/N_0$ menor que $\ln 2$, es decir −1.6 dB. || The absolute limit appears when the bandwidth tends to infinity: no system can work with $E_b/N_0$ below $\ln 2$, that is −1.6 dB.
+C ¿Cuántos bits lleva cada símbolo de 256-QAM? || How many bits does each 256-QAM symbol carry? :: 8, porque 2⁸ = 256. || 8, because 2⁸ = 256.
+C ¿Por qué el Wi-Fi anda más lento lejos del router? || Why is Wi-Fi slower far from the router? :: Baja la S/N y el equipo pasa a una modulación con menos puntos y más corrección de errores. || The S/N drops and the unit switches to a modulation with fewer points and more error correction.
+C ¿Shannon dice cómo llegar al límite? || Does Shannon tell us how to reach the limit? :: No, solo dice que existe un código que se acerca. Encontrarlo llevó casi 50 años. || No, it only says that a code that gets close exists. Finding one took almost 50 years.
+R Couch, secciones 1-10, 3-6, 5-10, 5-12 y 5-13. Carlson, secciones 14{.}4 y 14{.}5, y cap. 15 y 16. || Couch, sections 1-10, 3-6, 5-10, 5-12 and 5-13. Carlson, sections 14{.}4 and 14{.}5, and ch. 15 and 16.

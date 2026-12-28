@@ -1,0 +1,83 @@
+# 1 b De watts a dBm || From watts to dBm
+Q Pasá a dBm sin calculadora: a) 1 mW, b) 10 mW, c) 2 W, d) 50 W. || Convert to dBm without a calculator: a) 1 mW, b) 10 mW, c) 2 W, d) 50 W.
+S Uso que 1 W = 30 dBm, que ×10 suma 10 dB y que ×2 suma 3 dB. || Use 1 W = 30 dBm, ×10 adds 10 dB and ×2 adds 3 dB. :: 1\u{mW} = 0\u{dBm};\quad 10\u{mW} = 10\u{dBm}
+S 2 W es el doble de 1 W. || 2 W is twice 1 W. :: 30 + 3 = 33\u{dBm}
+S 50 W es la mitad de 100 W (50 dBm). || 50 W is half of 100 W (50 dBm). :: 50 - 3 = 47\u{dBm}
+A a) 0 dBm; b) 10 dBm; c) 33 dBm; d) 47 dBm.
+# 1 b De dBm a watts || From dBm to watts
+Q Pasá a watts (o a la unidad más cómoda): a) 17 dBm, b) −30 dBm, c) 43 dBm. || Convert to watts (or the handiest unit): a) 17 dBm, b) −30 dBm, c) 43 dBm.
+S 17 = 20 − 3: la mitad de 100 mW. || 17 = 20 − 3: half of 100 mW. :: P = 10^{17/10}\u{mW} = 50\u{mW}
+S Tres veces −10 dB: divido por 1000. || Three times −10 dB: divide by 1000. :: P = 10^{-3}\u{mW} = 1\u{µW}
+S 43 = 40 + 3: el doble de 10 W. || 43 = 40 + 3: twice 10 W. :: P = 10^{43/10}\u{mW} = 20\u{W}
+A a) 50 mW; b) 1 µW; c) 20 W.
+# 1 b Ganancia de tensión || Voltage gain
+Q Un amplificador recibe 5 mV y entrega 2.5 V sobre la misma impedancia. ¿Cuál es su ganancia en veces y en dB? || An amplifier receives 5 mV and delivers 2.5 V into the same impedance. What is its gain as a ratio and in dB?
+V g=2.5/.005
+S Ganancia en veces. || Gain as a ratio. :: A_v = \frac{2.5}{0.005} = 500
+S En dB, con 20 porque son tensiones. || In dB, with 20 because they are voltages. :: 20\log 500 = «dBv(g):1»\u{dB}
+A 500 veces, «dBv(g):1» dB. || 500 times, «dBv(g):1» dB.
+# 1 b Los bloques en la vida real || The blocks in real life
+Q En una llamada por WhatsApp entre dos celulares conectados por Wi-Fi, decí cuál es la fuente, el transmisor, el canal del primer tramo, dos causas de ruido o interferencia, el receptor y el destino. || In a WhatsApp call between two phones on Wi-Fi, name the source, the transmitter, the channel of the first section, two causes of noise or interference, the receiver and the destination.
+S La fuente es la voz. El transmisor incluye el micrófono, el conversor a digital y el equipo de Wi-Fi que modula. || The source is the voice. The transmitter includes the microphone, the analogue-to-digital converter and the Wi-Fi unit that modulates.
+S El canal del primer tramo es el aire, entre el celular y el router. || The channel of the first section is the air, between the phone and the router.
+S Molestan el ruido térmico, otras redes en el mismo canal, el microondas y las paredes que atenúan. || Thermal noise, other networks on the same channel, the microwave oven and walls that attenuate all get in the way.
+S El receptor es el otro celular (demodula y convierte a sonido). El destino es la persona que escucha. || The receiver is the other phone (it demodulates and converts to sound). The destination is the person listening.
+A Es una pregunta conceptual: compará tu respuesta con la resolución. || This is a conceptual question: compare your answer with the solution.
+# 1 b Una cadena de bloques || A chain of blocks
+Q Entran 4 mW a la cadena de la figura. Calculá la potencia de salida en dBm y en watts. || 4 mW enter the chain in the figure. Calculate the output power in dBm and in watts.
+F chainbox(L, [('Cable\n−5 dB' if L=='es' else 'Cable\n−5 dB'), ('Amplificador\n+24 dB' if L=='es' else 'Amplifier\n+24 dB'), ('Filtro\n−2 dB' if L=='es' else 'Filter\n−2 dB'), ('Amplificador\n+10 dB' if L=='es' else 'Amplifier\n+10 dB')], 1.55, '4 mW', 'Po')
+V pi_=dbm(.004); po=pi_-5+24-2+10
+S Entrada en dBm. || Input in dBm. :: P_i = 10\log 4 = «pi_:0»\u{dBm}
+S Sumo y resto. || Add and subtract. :: P_o = 6 - 5 + 24 - 2 + 10 = «po:0»\u{dBm}
+S Paso a watts. || Convert to watts. :: P_o = 10^{33/10}\u{mW} = «w(po):0»\u{W}
+A 33 dBm = 2 W.
+# 1 b Ruido y ancho de banda || Noise and bandwidth
+Q Calculá la potencia de ruido térmico, en dBm, para a) un canal de FM de 200 kHz y b) un canal de Wi-Fi de 20 MHz. ¿Cuántos dB de diferencia hay? || Calculate the thermal noise power, in dBm, for a) a 200 kHz FM channel and b) a 20 MHz Wi-Fi channel. How many dB apart are they?
+S Canal de FM. || FM channel. :: N = -174 + 10\log(2\cdot10^5) = «NT(2e5):0»\u{dBm}
+S Canal de Wi-Fi. || Wi-Fi channel. :: N = -174 + 10\log(2\cdot10^7) = «NT(2e7):0»\u{dBm}
+S El ancho es 100 veces mayor. || The bandwidth is 100 times larger. :: 10\log 100 = 20\u{dB}
+A a) «NT(2e5):0» dBm; b) «NT(2e7):0» dBm; 20 dB. 
+# 1 i Relación señal a ruido de un enlace || Signal-to-noise ratio of a link
+Q Una estación transmite 50 W. El receptor está a 9 km, el medio atenúa 6 dB/km, el ancho de banda es 5 MHz y NF = 7 dB. Calculá a) la potencia recibida, b) el ruido, c) (S/N)i y d) (S/N)o. || A station transmits 50 W. The receiver is 9 km away, the medium attenuates 6 dB/km, the bandwidth is 5 MHz and NF = 7 dB. Calculate a) the received power, b) the noise, c) (S/N)i and d) (S/N)o.
+V pt=dbm(50); pr=pt-54; n=NT(5e6); si=pr-n
+S Potencia transmitida y recibida. || Transmitted and received power. :: P_t = 10\log 50000 = «pt:1»\u{dBm};\quad P_r = «pt:1» - 9\cdot6 = «pr:1»\u{dBm}
+S Ruido. || Noise. :: N = -174 + 10\log(5\cdot10^6) = «n:1»\u{dBm}
+S Entrada. || Input. :: (S/N)_i = «pr:1» - («n:1») = «si:1»\u{dB}
+S Salida: el receptor empeora la relación en NF. || Output: the receiver makes the ratio worse by NF. :: (S/N)_o = «si:1» - 7 = «si-7:1»\u{dB}
+A a) «pr:1» dBm; b) «n:1» dBm; c) «si:1» dB; d) «si-7:1» dB.
+# 1 i ¿Hasta dónde llega? || How far does it reach?
+Q Un handy transmite 5 W con un ancho de banda de 12.5 kHz. El receptor tiene NF = 8 dB y necesita (S/N)o = 12 dB para que se entienda. En la ciudad el camino atenúa 25 dB/km. ¿Cuál es el alcance máximo? || A walkie-talkie transmits 5 W with a bandwidth of 12.5 kHz. The receiver has NF = 8 dB and needs (S/N)o = 12 dB to be understood. In the city the path attenuates 25 dB/km. What is the maximum range?
+V pt=dbm(5); n=NT(12500); pm=n+8+12; d=(pt-pm)/25
+S Ruido. || Noise. :: N = -174 + 10\log 12500 = «n:1»\u{dBm}
+S Potencia mínima que hay que recibir (**sensibilidad**). || Minimum power that must be received (**sensitivity**). :: P_{[[mín|min]]} = N + NF + (S/N)_o = «n:1» + 8 + 12 = «pm:1»\u{dBm}
+S Atenuación que puedo soportar. || Attenuation I can afford. :: «pt:1» - («pm:1») = «pt-pm:1»\u{dB}
+S Distancia. || Distance. :: d = \frac{«pt-pm:1»}{25} = «d:1»\u{km}
+A Unos «d:1» km. || About «d:1» km.
+# 1 i Ganancia que falta || Missing gain
+Q Llegan −62 dBm a un receptor que debe entregar 1 W al parlante. Ya hay un amplificador de 55 dB y un filtro que pierde 3 dB. ¿Qué ganancia tiene que tener la última etapa? || −62 dBm reach a receiver that must deliver 1 W to the loudspeaker. There is already a 55 dB amplifier and a filter that loses 3 dB. What gain must the last stage have?
+S Salida pedida en dBm. || Required output in dBm. :: 1\u{W} = 30\u{dBm}
+S Planteo la suma. || Write the sum. :: 30 = -62 + 55 - 3 + G
+S Despejo. || Solve. :: G = 30 + 10 = 40\u{dB}
+A 40 dB (10000 veces en potencia). || 40 dB (a power ratio of 10000).
+# 1 i Fibra óptica submarina || Submarine optical fibre
+Q Un láser inyecta 2 mW en una fibra que atenúa 0.2 dB/km. Hay dos conectores de 0.5 dB cada uno. El receptor necesita al menos −28 dBm y se quiere dejar un margen de 6 dB. ¿Cada cuántos kilómetros hay que poner un amplificador? || A laser injects 2 mW into a fibre that attenuates 0.2 dB/km. There are two connectors of 0.5 dB each. The receiver needs at least −28 dBm and a 6 dB margin is wanted. How many kilometres apart must the amplifiers be?
+S Potencia del láser. || Laser power. :: P_t = 10\log 2 = 3\u{dBm}
+S Pérdida total permitida. || Total loss allowed. :: 3 - (-28) = 31\u{dB}
+S Descuento el margen y los conectores. || Subtract the margin and the connectors. :: 31 - 6 - 2\cdot0.5 = 24\u{dB}
+S Distancia. || Distance. :: d = \frac{24}{0.2} = 120\u{km}
+A Cada 120 km. || Every 120 km.
+# 1 a ¿Potencia o ancho de banda? || Power or bandwidth?
+Q Un enlace de datos tiene (S/N)o = 9 dB y necesita 15 dB. Se analizan tres mejoras: a) subir el transmisor de 2 W a 8 W; b) bajar el ancho de banda de 10 MHz a 2.5 MHz; c) cambiar el receptor de NF = 9 dB por uno de NF = 4 dB. ¿Cuáles alcanzan por sí solas? ¿Qué se consigue con las tres? || A data link has (S/N)o = 9 dB and needs 15 dB. Three improvements are considered: a) raise the transmitter from 2 W to 8 W; b) reduce the bandwidth from 10 MHz to 2.5 MHz; c) replace the NF = 9 dB receiver with an NF = 4 dB one. Which ones are enough on their own? What do all three achieve?
+S Falta esta mejora. || This improvement is missing. :: 15 - 9 = 6\u{dB}
+S Potencia. || Power. :: 10\log\frac{8}{2} = 6\u{dB} \Rightarrow 15\u{dB}
+S Ancho de banda: el ruido baja. || Bandwidth: the noise drops. :: 10\log\frac{10}{2.5} = 6\u{dB} \Rightarrow 15\u{dB}
+S Receptor. || Receiver. :: 9 - 4 = 5\u{dB} \Rightarrow 14\u{dB}
+S Las tres juntas. || All three together. :: 9 + 6 + 6 + 5 = 26\u{dB}
+A Alcanzan a) y b); c) queda 1 dB corta. Con las tres: 26 dB. || a) and b) are enough; c) is 1 dB short. With all three: 26 dB.
+# 1 a El amplificador va arriba || The amplifier goes at the top
+Q Una antena satelital se conecta por un cable que pierde 6 dB a un receptor con NF = 10 dB. Hay un amplificador de bajo ruido (LNA) de 25 dB y NF = 1 dB. Calculá el NF total si se lo pone a) junto a la antena, b) junto al receptor. || A satellite antenna is connected through a cable that loses 6 dB to a receiver with NF = 10 dB. There is a low-noise amplifier (LNA) with 25 dB and NF = 1 dB. Calculate the total NF if it is placed a) next to the antenna, b) next to the receiver.
+V fl=x(1);gl=x(25);fc=x(6);gc=x(-6);fr=10; Fa=fl+(fc-1)/gl+(fr-1)/(gl*gc); Fb=fc+(fl-1)/gc+(fr-1)/(gc*gl)
+S Paso todo a veces. Un cable que pierde 6 dB tiene NF = 6 dB. || Convert everything to ratios. A cable that loses 6 dB has NF = 6 dB. :: F_{LNA} = «fl:2»;\quad G_{LNA} = «gl:0»;\quad F_c = «fc:2»;\quad G_c = «gc:2»;\quad F_r = 10
+S LNA en la antena, con la fórmula de Friis. || LNA at the antenna, with the Friis formula. :: F = «fl:2» + \frac{«fc:2»-1}{«gl:0»} + \frac{10-1}{«gl:0»\cdot«gc:2»} = «Fa:2» \Rightarrow «dB(Fa):1»\u{dB}
+S LNA junto al receptor. || LNA next to the receiver. :: F = «fc:2» + \frac{«fl:2»-1}{«gc:2»} + \frac{10-1}{«gc:2»\cdot«gl:0»} = «Fb:2» \Rightarrow «dB(Fb):1»\u{dB}
+A a) «dB(Fa):1» dB; b) «dB(Fb):1» dB. Por eso el amplificador va pegado a la antena. || a) «dB(Fa):1» dB; b) «dB(Fb):1» dB. That is why the amplifier goes right next to the antenna.

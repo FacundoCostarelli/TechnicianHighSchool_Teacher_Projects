@@ -1,0 +1,79 @@
+% Clase 1: de lo analógico a lo digital || Class 1: from analog to digital
+= cover Subir los bits a una portadora || Putting bits on a carrier
+N Capítulo de 9 clases. Todo se apoya en los capítulos 3, 4 y 6. || A 9-class chapter. Everything rests on chapters 3, 4 and 6.
+= ask Para arrancar || To start with
+Q Tenés una linterna y querés mandar unos y ceros a un amigo de noche. ¿Qué podés cambiar? || You have a flashlight and want to send ones and zeros to a friend at night. What can you change?
+B Prenderla y apagarla || Turn it on and off
+B El color || The color
+B Las dos sirven || Both work
+N Respuesta: C. Prender y apagar es OOK; cambiar de color es FSK. Falta la tercera, cambiar la fase, que con una linterna no se puede ver. || Answer: C. Turning on and off is OOK; changing color is FSK. The third one, changing the phase, cannot be seen with a flashlight.
+= fig Las mismas tres ideas, ahora con dos valores || The same three ideas, now with two values
+F binmod
+B **OOK:** AM con dos niveles. || **OOK:** AM with two levels.
+B **FSK:** FM con dos tonos. || **FSK:** FM with two tones.
+B **BPSK:** la fase salta 180°. Es DBL-PS con bits. || **BPSK:** the phase jumps 180°. It is DSB-SC with bits.
+N Volver a mostrar la figura de DBL-PS del capítulo 4 y buscar las diferencias: no hay. || Show the DSB-SC figure from chapter 4 again and look for differences: there are none.
+% Clases 2 y 3: OOK y BPSK || Classes 2 and 3: OOK and BPSK
+= fig Más bits por segundo, más ancho de banda || More bits per second, more bandwidth
+F binspec
+M B_{[[nulo|null]]} = 2R;\quad B_T = (1 + r)R
+B El filtro de coseno realzado recorta los lóbulos. || The raised cosine filter trims the side lobes.
+B OOK y BPSK ocupan lo mismo. || OOK and BPSK take up the same.
+B OOK tiene además una raya en la portadora. || OOK also has a line at the carrier.
+N Repasar por qué un pulso corto tiene un espectro ancho (capítulo 2). || Review why a short pulse has a wide spectrum (chapter 2).
+= ex Un control de portón || A gate remote
+X 9.2
+N Si hay un receptor SDR, mostrar la trama real de un control en 433 MHz. || If an SDR receiver is available, show the real frame of a 433 MHz remote.
+% Clase 4: recibir || Class 4: receiving
+= fig El receptor promedia cada bit || The receiver averages each bit
+F bdet
+B Multiplica por la portadora, como el detector sincrónico. || It multiplies by the carrier, like the synchronous detector.
+B Integra durante un bit: el ruido se cancela y la señal se suma. || It integrates over one bit: noise cancels out and the signal adds up.
+B Al final decide y descarga. || At the end it decides and discharges.
+N Analogía: preguntar lo mismo diez veces en un lugar ruidoso y quedarse con la respuesta más repetida. || Analogy: asking the same thing ten times in a noisy place and keeping the most repeated answer.
+= gif Integrar y decidir, bit por bit || Integrate and decide, bit by bit
+A intd
+B Arriba casi no se distinguen los bits. || Above, the bits can hardly be told apart.
+B Abajo la rampa sube o baja sin dudas. || Below, the ramp clearly goes up or down.
+B El punto marca la decisión. || The dot marks the decision.
+N En la guía digital se puede bajar Eb/N₀ hasta que empiecen los errores. || In the digital guide Eb/N₀ can be lowered until errors begin.
+% Clase 5: DPSK || Class 5: DPSK
+= eq DPSK: el dato está en el cambio || DPSK: the data is in the change
+M e_k = d_k \oplus e_{k-1}
+M d_k = e_k \oplus e_{k-1}
+B Un 1 cambia la fase, un 0 la deja igual. || A 1 changes the phase, a 0 leaves it the same.
+B El receptor compara con el bit anterior: no necesita la portadora. || The receiver compares with the previous bit: it does not need the carrier.
+B Si toda la señal se invierte, los datos no cambian. || If the whole signal is inverted, the data does not change.
+N Hacer la tabla de la suma módulo 2 en el pizarrón. || Write the modulo-2 addition table on the board.
+= ex Codificar en DPSK || DPSK encoding
+X 9.4
+N Después intercambiar carpetas y decodificar la de un compañero. || Then swap folders and decode a classmate's sequence.
+% Clases 6 y 7: FSK y MSK || Classes 6 and 7: FSK and MSK
+= fig MSK: FSK sin saltos || MSK: FSK without jumps
+F msk
+M ΔF = \frac{R}{4};\quad h = 0.5
+B La fase gira 90° por bit, en rampa. || The phase turns 90° per bit, as a ramp.
+B Amplitud constante: el amplificador puede ser simple. || Constant amplitude: the amplifier can be simple.
+B GSM usó GMSK, la versión filtrada. || GSM used GMSK, the filtered version.
+N Contar que con esta modulación funcionaron miles de millones de celulares. || Mention that billions of phones worked with this modulation.
+= ex MSK y GSM || MSK and GSM
+X 9.7
+N Usar calculadora y cuidar las unidades: kbit/s y kHz. || Use a calculator and watch the units: kbit/s and kHz.
+% Clases 8 y 9: comparar y practicar || Classes 8 and 9: compare and practice
+= table Cada una tiene su lugar || Each one has its place
+T  | Lo mejor | Lo peor | Dónde está ||  | Best | Worst | Where it is
+T OOK | Circuito mínimo | Muy sensible al ruido | Portones, sensores || OOK | Minimal circuit | Very sensitive to noise | Gates, sensors
+T FSK | Amplitud constante | Ocupa más ancho | Bluetooth, módems || FSK | Constant amplitude | Takes up more bandwidth | Bluetooth, modems
+T DPSK | Receptor sin portadora | Los errores vienen de a dos | Bluetooth EDR || DPSK | Receiver without carrier | Errors come in pairs | Bluetooth EDR
+T BPSK | La que menos energía pide | Necesita recuperar portadora | GPS, satélites || BPSK | Needs the least energy | Must recover the carrier | GPS, satellites
+B BPSK necesita 3 dB menos que OOK: la mitad de la potencia. || BPSK needs 3 dB less than OOK: half the power.
+N Justificar la elección para tres casos distintos, por escrito. || Justify the choice for three different cases, in writing.
+= ex Sensibilidad de un receptor BPSK || Sensitivity of a BPSK receiver
+X 9.8
+N Conecta con el capítulo 1: es la misma cuenta de ruido, con la tasa en lugar del ancho de banda. || It links to chapter 1: it is the same noise calculation, with the rate instead of the bandwidth.
+= end Para llevarse || To take away
+K OOK, FSK y BPSK son AM, FM y DBL-PS con bits. || OOK, FSK and BPSK are AM, FM and DSB-SC with bits.
+K Integrar durante el bit es lo que le gana al ruido. || Integrating over the bit is what beats the noise.
+K DPSK evita recuperar la portadora; MSK evita los saltos. || DPSK avoids recovering the carrier; MSK avoids the jumps.
+H Guía de ejercicios, capítulo 9: del 9.1 al 9.5 después de la clase 5; del 9.6 al 9.9 para el parcial; 9.10 y 9.11 como desafío. || Exercise guide, chapter 9: 9.1 to 9.5 after class 5; 9.6 to 9.9 for the midterm; 9.10 and 9.11 as a challenge.
+N Puente: hasta ahora un símbolo es un bit. ¿Y si cada símbolo llevara seis? || Bridge: so far one symbol is one bit. What if each symbol carried six?

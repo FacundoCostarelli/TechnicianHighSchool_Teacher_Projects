@@ -1,0 +1,57 @@
+# 8 De lo analógico a lo digital: muestreo, PCM y TDM || From analogue to digital: sampling, PCM and TDM
+I Una canción en el celular es una lista de números. Este capítulo explica cómo se convierte una onda en números sin perder nada importante, y cómo viajan miles de llamadas por el mismo cable. || A song on your phone is a list of numbers. This chapter explains how a wave becomes numbers without losing anything important, and how thousands of calls travel along the same cable.
+G Aplicar el teorema del muestreo y reconocer el aliasing. || Apply the sampling theorem and recognise aliasing.
+G Calcular niveles, error de cuantización, tasa de bits y S/N de un PCM. || Calculate levels, quantisation error, bit rate and S/N of a PCM system.
+G Explicar la multiplexación por división de tiempo. || Explain time-division multiplexing.
+G Dibujar un tren de bits con distintos códigos de línea. || Draw a bit stream with different line codes.
+H ¿Por qué digital? || Why digital?
+B **El ruido no se acumula.** Un repetidor solo decide si llegó 1 o 0 y manda un pulso nuevo, limpio. || **Noise does not build up.** A repeater only decides whether a 1 or a 0 arrived and sends a new, clean pulse.
+B **Todo es lo mismo.** Voz, video y datos son bits y comparten la misma red. || **Everything is the same.** Voice, video and data are bits and share the same network.
+B **Se puede procesar.** Comprimir, corregir errores, cifrar. || **It can be processed.** Compressed, error-corrected, encrypted.
+P El precio es, otra vez, el ancho de banda. || The price is, once again, bandwidth.
+H Muestrear: sacar fotos de la señal || Sampling: taking pictures of the signal
+M f_s \ge 2f_{[[máx|max]]} :: Teorema del muestreo (Nyquist). En la práctica se deja margen: $f_s > 2f_{[[máx|max]]}$. || Sampling theorem (Nyquist). In practice some margin is left: $f_s > 2f_{[[máx|max]]}$.
+FIG sampling :: Con pocas muestras el receptor reconstruye una señal que nunca existió. || With too few samples the receiver rebuilds a signal that never existed.
+P Si se muestrea demasiado lento aparece **aliasing**: una frecuencia falsa en $|f - f_s|$. Es lo mismo que hace que las ruedas parezcan girar al revés en las películas. Se evita con un filtro pasa bajos antes del muestreador, el **filtro antialias**. || If sampling is too slow, **aliasing** appears: a false frequency at $|f - f_s|$. It is the same effect that makes wheels seem to turn backwards in films. It is avoided with a low-pass filter before the sampler, the **anti-aliasing filter**.
+X samp :: Dejá f en 3 kHz y bajá fs hasta 4 kHz. El receptor escucha 1 kHz. || Leave f at 3 kHz and lower fs to 4 kHz. The receiver hears 1 kHz.
+T Sistema | fmáx | fs || System | fmax | fs
+T Telefonía | 3.4 kHz | 8 kHz || Telephony | 3.4 kHz | 8 kHz
+T CD de audio | 20 kHz | 44.1 kHz || Audio CD | 20 kHz | 44.1 kHz
+T Audio de video | 20 kHz | 48 kHz || Video audio | 20 kHz | 48 kHz
+H Cuantizar y codificar: PCM || Quantising and encoding: PCM
+FIG pcm :: La cadena PCM completa. || The complete PCM chain.
+P Cada muestra se redondea al nivel más cercano entre $M$ niveles disponibles, y ese nivel se escribe con $n$ bits. || Each sample is rounded to the nearest of $M$ available levels, and that level is written with $n$ bits.
+M M = 2^n;\quad Δ = \frac{V_{pp}}{M};\quad e_{[[máx|max]]} = \pm\frac{Δ}{2};\quad R = n\cdot f_s
+FIG quant :: Una senoidal cuantizada con 3 bits. || A sine wave quantised with 3 bits.
+P La diferencia entre la muestra y el nivel se escucha como ruido, el **ruido de cuantización**. Cada bit que se agrega lo baja 6 dB: || The difference between the sample and the level is heard as noise, **quantisation noise**. Each extra bit lowers it by 6 dB:
+M \left(\frac{S}{N}\right)_{dB} = 6.02n + 1.76 :: Para una senoidal que usa todo el rango. || For a sine wave that uses the full range.
+X pcm :: Mirá las palabras de bits que salen. Subí n y fijate cómo se achica el error, y también cómo crece R. || Look at the bit words coming out. Raise n and see how the error shrinks, and also how R grows.
+E Un canal telefónico || A telephone channel
+Q La voz se muestrea a 8 kHz con 8 bits, en un rango de −4 V a +4 V. Calculá M, Δ, el error máximo, R y S/N. || Voice is sampled at 8 kHz with 8 bits, in a range from −4 V to +4 V. Calculate M, Δ, the maximum error, R and S/N.
+S Niveles y escalón. || Levels and step. :: M = 2^8 = 256;\quad Δ = \frac{8\u{V}}{256} = 31.25\u{mV}
+S Error máximo. || Maximum error. :: e = \frac{31.25}{2} = 15.6\u{mV}
+S Tasa de bits. || Bit rate. :: R = 8\cdot8000 = 64\u{kbit/s}
+S Relación señal a ruido. || Signal-to-noise ratio. :: S/N = 6.02\cdot8 + 1.76 = 49.9\u{dB}
+A 64 kbit/s es la velocidad básica de toda la telefonía digital. || 64 kbit/s is the basic rate of all digital telephony.
+H TDM: compartir el tiempo || TDM: sharing time
+FIG tdm :: Una llave recorre los canales y manda una muestra de cada uno. || A switch goes round the channels and sends one sample of each.
+P Entre dos muestras del mismo canal hay 125 µs libres. En ese hueco se mandan las muestras de otros. Ese conjunto se llama **trama**, y lleva bits de **sincronismo** para que las dos llaves giren juntas. || Between two samples of the same channel there are 125 µs free. Samples from other channels are sent in that gap. That set is called a **frame**, and it carries **synchronisation** bits so that both switches turn together.
+X tdm :: Agregá canales y mirá cómo crece la tasa de la línea. || Add channels and see how the line rate grows.
+T Sistema | Canales de voz | Bits por trama | Tasa || System | Voice channels | Bits per frame | Rate
+T E1 (Europa, Argentina) | 30 + 2 de control | 32 × 8 = 256 | 2.048 Mbit/s || E1 (Europe, Argentina) | 30 + 2 for control | 32 × 8 = 256 | 2.048 Mbit/s
+T T1 (EE. UU.) | 24 | 24 × 8 + 1 = 193 | 1.544 Mbit/s || T1 (USA) | 24 | 24 × 8 + 1 = 193 | 1.544 Mbit/s
+P Su primo analógico es **FDM**, que reparte frecuencias en lugar de tiempo: es lo que hacen las radios en el dial. || Its analogue cousin is **FDM**, which shares out frequencies instead of time: this is what radio stations do on the dial.
+H Códigos de línea: qué forma tiene un bit || Line codes: what a bit looks like
+FIG linecodes :: El mismo mensaje con cuatro códigos. || The same message in four codes.
+T Código | Ventaja | Problema || Code | Advantage | Drawback
+T Unipolar NRZ | Muy simple | Tiene continua y desperdicia potencia || Unipolar NRZ | Very simple | Has a DC component and wastes power
+T Polar NRZ | Menos errores con la misma potencia | Se pierde el reloj con muchos bits iguales || Polar NRZ | Fewer errors with the same power | Clock is lost with many equal bits
+T AMI | Sin continua, detecta errores | Se pierde el reloj con muchos ceros || AMI | No DC, detects errors | Clock is lost with many zeros
+T Manchester | Siempre hay un flanco: reloj asegurado | Ocupa el doble de ancho de banda || Manchester | There is always an edge: clock guaranteed | Takes twice the bandwidth
+U Compresión de voz y ancho de banda mínimo || Voice companding and minimum bandwidth
+UP Las señales débiles sufren más el ruido de cuantización, porque usan pocos niveles. La telefonía usa escalones chicos cerca de cero y grandes en los extremos (**ley A** en la Argentina y Europa, **ley µ** en EE. UU.). || Weak signals suffer more from quantisation noise, because they use few levels. Telephony uses small steps near zero and large ones at the ends (**A-law** in Argentina and Europe, **µ-law** in the USA).
+UP Nyquist también demostró que en un ancho de banda $B$ se pueden mandar como máximo $2B$ pulsos por segundo sin que se pisen (**interferencia intersímbolo**). Con pulsos de coseno realzado y roll-off $r$: || Nyquist also proved that in a bandwidth $B$ at most $2B$ pulses per second can be sent without overlapping (**intersymbol interference**). With raised cosine pulses and roll-off $r$:
+UM B = \frac{D}{2}(1 + r) :: $D$ es la cantidad de símbolos por segundo (baudios). || $D$ is the number of symbols per second (baud).
+C ¿Qué frecuencia aparece si muestreo 7 kHz a 10 kHz? || What frequency appears if I sample 7 kHz at 10 kHz? :: 3 kHz: el alias es 10 − 7. || 3 kHz: the alias is 10 − 7.
+C Si paso de 8 a 10 bits, ¿cuánto mejora la S/N? ¿Y cuánto crece R? || If I go from 8 to 10 bits, how much does S/N improve? And how much does R grow? :: Mejora 12 dB. R crece un 25 %. || It improves by 12 dB. R grows by 25 %.
+R Couch, cap. 3. Carlson, cap. 6, 11 y 12 (secciones 12{.}1 a 12{.}5). || Couch, ch. 3. Carlson, ch. 6, 11 and 12 (sections 12{.}1 to 12{.}5).

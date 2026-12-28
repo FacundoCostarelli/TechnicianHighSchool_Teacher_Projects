@@ -1,0 +1,66 @@
+# 1 Sistemas de comunicaciones, decibeles y ruido || Communication systems, decibels and noise
+I Hablar por celular, abrir un portón con el control remoto o ver una foto de Marte es siempre el mismo problema: hacer que un mensaje llegue a otro lugar, a pesar de la distancia y del ruido. || Talking on a mobile phone, opening a gate with a remote control or looking at a photo from Mars is always the same problem: getting a message to another place, in spite of distance and noise.
+G Dibujar los bloques de un sistema de comunicaciones y explicar qué hace cada uno. || Draw the blocks of a communication system and explain what each one does.
+G Explicar por qué hace falta modular. || Explain why modulation is needed.
+G Pasar de veces a dB y de watts a dBm sin dudar, y seguir una señal sumando y restando. || Convert ratios to dB and watts to dBm with confidence, and follow a signal by adding and subtracting.
+G Calcular el ruido térmico y la relación señal a ruido de un enlace. || Calculate the thermal noise and the signal-to-noise ratio of a link.
+H Los bloques de un sistema de comunicaciones || The blocks of a communication system
+FIG chain :: Esquema general. El único bloque que no elegimos es el canal. || General diagram. The channel is the only block we do not choose.
+B **Fuente:** entrega el mensaje, que es analógico (voz, música, temperatura) o digital (texto, archivos). || **Source:** delivers the message, which is analogue (voice, music, temperature) or digital (text, files).
+B **Transmisor:** adapta el mensaje al canal. Acá está el modulador. || **Transmitter:** adapts the message to the channel. The modulator is here.
+B **Canal:** el medio: aire, cable, fibra óptica. Debilita la señal y le agrega ruido. || **Channel:** the medium: air, cable, optical fibre. It weakens the signal and adds noise.
+B **Receptor:** elige la señal, la amplifica y recupera el mensaje. || **Receiver:** selects the signal, amplifies it and recovers the message.
+P Todo el diseño gira alrededor de dos recursos que cuestan dinero: la **potencia** y el **ancho de banda**. A lo largo de la materia vas a ver que casi siempre se puede ahorrar uno gastando más del otro. || All design turns around two resources that cost money: **power** and **bandwidth**. Throughout this course you will see that one can almost always be saved by spending more of the other.
+D El 27 de agosto de 1920 cuatro radioaficionados, los “Locos de la Azotea”, transmitieron la ópera Parsifal desde el techo del Teatro Coliseo de Buenos Aires. Fue una de las primeras transmisiones de radio del mundo pensadas para el público general. || On 27 August 1920 four radio amateurs, the “Madmen on the Roof”, broadcast the opera Parsifal from the roof of the Coliseo Theatre in Buenos Aires. It was one of the first radio broadcasts in the world meant for the general public.
+H ¿Por qué modular? || Why modulate?
+P La voz ocupa aproximadamente de 300 Hz a 3400 Hz. Si la mandáramos directamente a una antena tendríamos tres problemas: || Voice takes up roughly 300 Hz to 3400 Hz. If we sent it straight to an antenna we would have three problems:
+B **La antena sería gigante.** Una antena eficiente mide cerca de media longitud de onda. Para 3 kHz son 50 km; para 100 MHz, 1.5 m. || **The antenna would be enormous.** An efficient antenna is about half a wavelength long. For 3 kHz that is 50 km; for 100 MHz, 1.5 m.
+B **Todos hablarían encima.** Todas las voces ocupan las mismas frecuencias. Al modular, cada emisora se muda a su propio lugar del espectro. || **Everyone would talk at once.** All voices use the same frequencies. With modulation, each station moves to its own place in the spectrum.
+B **El canal no dejaría pasar cualquier frecuencia.** Cada medio funciona bien solo en ciertas bandas. || **The channel would not let every frequency through.** Each medium works well only in certain bands.
+K Modular es cambiar una portadora de alta frecuencia al ritmo del mensaje: su amplitud (AM), su frecuencia (FM) o su fase (PM). || To modulate is to change a high-frequency carrier in step with the message: its amplitude (AM), its frequency (FM) or its phase (PM).
+FIG bands :: El espectro radioeléctrico y algunos de sus usos. || The radio spectrum and some of its uses.
+H Decibeles: multiplicar sumando || Decibels: multiplying by adding
+P En un enlace la potencia puede bajar de 10 W a 0.0000001 W. Para no trabajar con tantos ceros usamos una escala logarítmica. || In a link the power can drop from 10 W to 0.0000001 W. To avoid so many zeros we use a logarithmic scale.
+M G_{dB} = 10\log\frac{P_2}{P_1} \quad\text{[[y|and]]}\quad G_{dB} = 20\log\frac{V_2}{V_1} :: La segunda vale cuando las dos tensiones están sobre la misma resistencia. || The second one holds when both voltages are across the same resistance.
+T Veces en potencia | 2 | 4 | 5 | 10 | 100 | 1000 | 0.5 | 0.1 || Power ratio | 2 | 4 | 5 | 10 | 100 | 1000 | 0.5 | 0.1
+T dB | +3 | +6 | +7 | +10 | +20 | +30 | −3 | −10
+P **Truco para calcular de memoria:** con +3 (el doble) y +10 (diez veces) se arma casi todo. Por ejemplo, 26 dB = 20 + 3 + 3 → 100 × 2 × 2 = 400 veces. || **Mental arithmetic trick:** with +3 (double) and +10 (ten times) you can build almost anything. For example, 26 dB = 20 + 3 + 3 → 100 × 2 × 2 = 400 times.
+P El dB compara dos potencias. El **dBm** es una potencia concreta, comparada con 1 mW: || The dB compares two powers. The **dBm** is an actual power, compared with 1 mW:
+M P_{dBm} = 10\log\frac{P}{1\u{mW}} \quad\Rightarrow\quad 0\u{dBm} = 1\u{mW};\quad 30\u{dBm} = 1\u{W};\quad 40\u{dBm} = 10\u{W}
+K dBm + dB = dBm. Dos potencias en dBm nunca se suman entre sí. || dBm + dB = dBm. Two powers in dBm are never added together.
+E Una cadena de tres bloques || A chain of three blocks
+Q Una señal de 2 mW pasa por un cable que pierde 6 dB, un amplificador de 20 dB y otro cable que pierde 4 dB. ¿Qué potencia sale? || A 2 mW signal goes through a cable that loses 6 dB, a 20 dB amplifier and another cable that loses 4 dB. What is the output power?
+S Paso la entrada a dBm. || Convert the input to dBm. :: P_i = 10\log 2 = 3\u{dBm}
+S Sumo ganancias y resto pérdidas. || Add gains and subtract losses. :: P_o = 3 - 6 + 20 - 4 = 13\u{dBm}
+S Vuelvo a miliwatts. || Back to milliwatts. :: P_o = 10^{13/10}\u{mW} = 20\u{mW}
+H El ruido: el enemigo que siempre está || Noise: the enemy that is always there
+P Los electrones de cualquier componente se mueven al azar por la temperatura, y ese movimiento es una tensión de ruido. No se puede eliminar. A temperatura ambiente (290 K) su potencia es: || The electrons in any component move at random because of temperature, and that movement is a noise voltage. It cannot be removed. At room temperature (290 K) its power is:
+M N = kTB \quad\Rightarrow\quad N_{dBm} = -174 + 10\log B :: $B$ es el ancho de banda en Hz. Más ancho de banda, más ruido. || $B$ is the bandwidth in Hz. More bandwidth, more noise.
+P Lo que importa no es cuánta señal llega, sino **cuánto mayor que el ruido** es. Esa es la relación señal a ruido: || What matters is not how much signal arrives, but **how much larger than the noise** it is. That is the signal-to-noise ratio:
+M \left(\frac{S}{N}\right)_{dB} = S_{dBm} - N_{dBm}
+P Todo receptor real agrega ruido propio. El **factor de ruido NF** dice cuántos dB empeora la relación: || Every real receiver adds its own noise. The **noise figure NF** says by how many dB the ratio gets worse:
+M (S/N)_o = (S/N)_i - NF \quad\text{[[(todo en dB)|(all in dB)]]}
+T (S/N)o | Voz analógica | Ejemplo || (S/N)o | Analogue voice | Example
+T 10 dB | Se entiende con esfuerzo | Handy en el límite del alcance || 10 dB | Understood with effort | Walkie-talkie at the edge of its range
+T 30 dB | Buena | Llamada telefónica || 30 dB | Good | Phone call
+T 50 dB | Excelente | Radio FM cerca de la planta || 50 dB | Excellent | FM radio close to the station
+X link :: Probá alejar el receptor hasta que la señal se hunda en el ruido. Después recuperala de tres maneras: más potencia, menos ancho de banda o mejor receptor. || Move the receiver away until the signal sinks into the noise. Then recover it in three ways: more power, less bandwidth or a better receiver.
+H El enlace completo || The complete link
+FIG level :: Diagrama de niveles: la forma más clara de resolver un enlace. || Level diagram: the clearest way to solve a link.
+E ¿Llega la señal? || Does the signal arrive?
+V Pt=dbm(5); N=NT(20e6); Pr=Pt-12*4; si=Pr-N
+Q Un transmisor de 5 W está a 12 km del receptor. El medio atenúa 4 dB/km, el ancho de banda es 20 MHz y NF = 8 dB. Calculá (S/N)o. || A 5 W transmitter is 12 km from the receiver. The medium attenuates 4 dB/km, the bandwidth is 20 MHz and NF = 8 dB. Calculate (S/N)o.
+S Potencia transmitida en dBm. || Transmitted power in dBm. :: P_t = 10\log 5000 = «Pt:1»\u{dBm}
+S Resto la atenuación del camino. || Subtract the path attenuation. :: P_r = «Pt:1» - 12\cdot4 = «Pr:1»\u{dBm}
+S Calculo el ruido. || Calculate the noise. :: N = -174 + 10\log(20\cdot10^6) = «N:1»\u{dBm}
+S Relación a la entrada y a la salida. || Ratio at the input and at the output. :: (S/N)_i = «Pr:1» - («N:1») = «si:1»\u{dB};\quad (S/N)_o = «si:1» - 8 = «si-8:1»\u{dB}
+A Sobran más de 70 dB: el enlace funciona muy bien. || There is a margin of more than 70 dB: the link works very well.
+U De dónde sale el −174 || Where −174 comes from
+UP La potencia de ruido térmico disponible es $kTB$, con $k = 1.38\cdot10^{-23}\u{J/K}$. A 290 K y en 1 Hz: || The available thermal noise power is $kTB$, with $k = 1.38\cdot10^{-23}\u{J/K}$. At 290 K and in 1 Hz:
+UM kT = 1.38\cdot10^{-23}\cdot290 = 4\cdot10^{-21}\u{W} = 4\cdot10^{-18}\u{mW};\quad 10\log(4\cdot10^{-18}) = -174\u{dBm/Hz}
+UP Con varias etapas en cascada, la primera es la que manda (fórmula de Friis, con todo en veces). Por eso se pone un amplificador de bajo ruido junto a la antena: || With several cascaded stages, the first one dominates (Friis formula, everything as plain ratios). That is why a low-noise amplifier is placed next to the antenna:
+UM F = F_1 + \frac{F_2 - 1}{G_1} + \frac{F_3 - 1}{G_1G_2} + \dots
+C ¿Cuántos watts son 33 dBm? || How many watts is 33 dBm? :: 33 = 30 + 3, entonces es el doble de 1 W: 2 W. || 33 = 30 + 3, so it is twice 1 W: 2 W.
+C ¿Puede un amplificador mejorar la relación señal a ruido? || Can an amplifier improve the signal-to-noise ratio? :: No. Amplifica por igual la señal y el ruido que ya vienen mezclados, y además suma ruido propio. || No. It amplifies the signal and the noise that are already mixed equally, and it also adds its own noise.
+C Si el ancho de banda baja de 10 MHz a 1 MHz, ¿qué pasa con el ruido? || If the bandwidth goes down from 10 MHz to 1 MHz, what happens to the noise? :: Baja 10 dB. || It drops by 10 dB.
+R Couch, cap. 1 y sección 8-6. Carlson, cap. 1 y secciones 3{.}3 y 9{.}3. || Couch, ch. 1 and section 8-6. Carlson, ch. 1 and sections 3{.}3 and 9{.}3.

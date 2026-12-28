@@ -1,0 +1,60 @@
+# 9 Modulación digital binaria || Binary digital modulation
+I El control remoto del portón, el lector de la SUBE y la red GSM hacen lo mismo que viste en la primera mitad del año: cambian la amplitud, la frecuencia o la fase de una portadora. La diferencia es que ahora el mensaje solo tiene dos valores. || The gate remote control, the transport card reader and the GSM network do the same as you saw in the first half of the year: they change the amplitude, frequency or phase of a carrier. The difference is that the message now has only two values.
+G Dibujar OOK, BPSK, DPSK, FSK y MSK para una secuencia de bits. || Draw OOK, BPSK, DPSK, FSK and MSK for a bit sequence.
+G Calcular tasa, tiempo de bit y ancho de banda de cada una. || Calculate the rate, bit time and bandwidth of each one.
+G Explicar la detección coherente y la no coherente. || Explain coherent and non-coherent detection.
+G Comparar los sistemas por robustez, ancho de banda y complejidad. || Compare the systems by robustness, bandwidth and complexity.
+H De AM, FM y PM a OOK, FSK y BPSK || From AM, FM and PM to OOK, FSK and BPSK
+FIG binmod :: Los mismos bits en las tres modulaciones básicas. || The same bits in the three basic modulations.
+T Analógica | Digital | Qué cambia | Ejemplo || Analogue | Digital | What changes | Example
+T AM | OOK (ASK) | Prende y apaga | Control de portón, RFID || AM | OOK (ASK) | On and off | Gate remote, RFID
+T PM | BPSK | Fase 0° o 180° | GPS || PM | BPSK | Phase 0° or 180° | GPS
+T FM | FSK, MSK, GMSK | Frecuencia f₁ o f₂ | Bluetooth, GSM || FM | FSK, MSK, GMSK | Frequency f₁ or f₂ | Bluetooth, GSM
+M T_b = \frac{1}{R} :: $R$: bits por segundo. $T_b$: lo que dura cada bit. || $R$: bits per second. $T_b$: how long each bit lasts.
+X bin :: Escribí tu propia secuencia. Subí el ruido y fijate cuál de las señales seguís reconociendo a simple vista. || Type your own sequence. Raise the noise and see which of the signals you can still recognise by eye.
+H OOK: prender y apagar || OOK: on and off
+P Es la más barata: el receptor puede ser un detector de envolvente. Pero si la señal se debilita, el umbral entre “hay” y “no hay” queda mal puesto. || It is the cheapest: the receiver can be an envelope detector. But if the signal gets weaker, the threshold between “on” and “off” ends up in the wrong place.
+M P_{on} = \frac{A_c^2}{2R_L};\quad P_{[[prom|avg]]} = \frac{P_{on}}{2} :: Con igual cantidad de unos y ceros, el transmisor está apagado la mitad del tiempo. || With as many ones as zeros, the transmitter is off half of the time.
+H BPSK: invertir la fase || BPSK: inverting the phase
+P El 1 es $+\cos$ y el 0 es $-\cos$. Es una DBL-PS con mensaje ±1: no tiene portadora discreta y necesita **detección coherente**. Es la modulación binaria que menos errores comete con la misma energía. || A 1 is $+\cos$ and a 0 is $-\cos$. It is a DSB-SC signal with a ±1 message: it has no discrete carrier and needs **coherent detection**. It is the binary modulation with the fewest errors for the same energy.
+FIG binspec :: Espectros. El ancho entre los primeros ceros es 2R en OOK y BPSK. || Spectra. The width between the first nulls is 2R in OOK and BPSK.
+M B_{[[nulo|null]]} = 2R \quad\text{[[o, con filtro de coseno realzado,|or, with a raised cosine filter,]]}\quad B_T = (1 + r)R
+E Un control remoto || A remote control
+Q Un control OOK de 433.92 MHz manda 24 bits a 2 kbit/s con 10 mW cuando está prendido. Calculá Tb, la duración del mensaje, la potencia promedio y el ancho entre nulos. || A 433.92 MHz OOK remote sends 24 bits at 2 kbit/s with 10 mW when on. Calculate Tb, the message length, the average power and the null-to-null bandwidth.
+S Tiempo de bit y duración. || Bit time and duration. :: T_b = \frac{1}{2000} = 0.5\u{ms};\quad 24\cdot0.5 = 12\u{ms}
+S Potencia promedio. || Average power. :: P = \frac{10}{2} = 5\u{mW} = 7\u{dBm}
+S Ancho de banda. || Bandwidth. :: B = 2\cdot2 = 4\u{kHz}
+H El receptor: integrar y decidir || The receiver: integrate and decide
+FIG bdet :: Dos maneras de recibir. || Two ways to receive.
+P El receptor suma la señal durante todo el bit. El ruido, que sube y baja al azar, se cancela en buena parte; la señal, que siempre empuja para el mismo lado, se acumula. Al final del bit mira el signo, decide y se pone en cero. || The receiver adds up the signal during the whole bit. Noise, which goes up and down at random, largely cancels out; the signal, which always pushes the same way, builds up. At the end of the bit it looks at the sign, decides and resets to zero.
+X intd :: Bajá Eb/N₀ hasta 0 dB: a simple vista la señal es puro ruido y aun así acierta la mayoría de los bits. || Lower Eb/N₀ to 0 dB: to the eye the signal is pure noise and it still gets most bits right.
+H DPSK: no necesito la referencia || DPSK: no reference needed
+P Un detector BPSK puede enganchar la portadora al revés, y entonces **todos** los bits salen invertidos. DPSK lo resuelve mandando la información en el **cambio**: 1 cambia la fase, 0 la mantiene. || A BPSK detector may lock onto the carrier upside down, and then **all** the bits come out inverted. DPSK solves it by sending the information in the **change**: 1 changes the phase, 0 keeps it.
+M e_k = d_k \oplus e_{k-1};\quad d_k = e_k \oplus e_{k-1}
+E Codificar en DPSK || DPSK encoding
+Q Codificá 1 0 1 1 0 con referencia 1 y comprobá que se recupera aunque el canal invierta todo. || Encode 1 0 1 1 0 with reference 1 and check that it is recovered even if the channel inverts everything.
+S Codifico: cambia cuando llega un 1. || Encode: it changes when a 1 arrives. :: e = 1\ |\ 0\ 0\ 1\ 0\ 0
+S El canal invierte todo. || The channel inverts everything. :: \bar{e} = 0\ |\ 1\ 1\ 0\ 1\ 1
+S Decodifico comparando cada uno con el anterior. || Decode by comparing each one with the previous one. :: d = 1\ 0\ 1\ 1\ 0
+A El mensaje llega bien. || The message arrives correctly.
+H FSK, MSK y GMSK || FSK, MSK and GMSK
+M h = \frac{2ΔF}{R};\quad B_T = 2ΔF + 2R\ \text{[[(entre nulos)|(null to null)]]};\quad 2ΔF = |f_1 - f_2|
+P Cuanto más cerca estén las dos frecuencias, menos espectro ocupa. El mínimo que permite distinguirlas sin error es $h = 0.5$: es **MSK**. La fase avanza o retrocede 90° por bit, sin saltos. || The closer the two frequencies, the less spectrum it takes up. The minimum that still allows them to be told apart is $h = 0.5$: this is **MSK**. The phase moves forward or back by 90° per bit, with no jumps.
+M ΔF = \frac{R}{4};\quad f_{1,2} = f_c \pm \frac{R}{4};\quad B_{[[nulo|null]]} = 1.5R
+FIG msk :: La fase de MSK es continua: por eso su espectro cae rápido. || The phase of MSK is continuous: that is why its spectrum falls off quickly.
+P **GMSK** suaviza además los bits con un filtro gaussiano. Es la modulación de GSM (270.833 kbit/s en canales de 200 kHz). || **GMSK** also smooths the bits with a Gaussian filter. It is the modulation of GSM (270.833 kbit/s in 200 kHz channels).
+D Una tarjeta sin contacto como la SUBE no tiene batería. El lector emite una portadora de 13.56 MHz que la alimenta, y la tarjeta contesta cargando y descargando su antena: es modulación de amplitud hecha por alguien que no transmite. || A contactless travel card has no battery. The reader emits a 13.56 MHz carrier that powers it, and the card answers by loading and unloading its antenna: amplitude modulation by a device that does not transmit.
+H La comparación || The comparison
+T | OOK | FSK | DPSK | BPSK
+T Eb/N₀ para un error cada 100 000 bits | 12.6 dB | 12.6 dB | 10.3 dB | 9.6 dB || Eb/N₀ for one error every 100 000 bits | 12.6 dB | 12.6 dB | 10.3 dB | 9.6 dB
+T Ancho entre nulos | 2R | 2ΔF + 2R | 2R | 2R || Null-to-null width | 2R | 2ΔF + 2R | 2R | 2R
+T ¿Necesita portadora? | No | No | No | Sí || Needs the carrier? | No | No | No | Yes
+P Los valores de OOK y FSK son para detección coherente; sin portadora hace falta cerca de 1 dB más. || The OOK and FSK values are for coherent detection; without the carrier about 1 dB more is needed.
+U La probabilidad de error || The probability of error
+UP Con ruido blanco gaussiano y filtro acoplado, la probabilidad de equivocar un bit depende solo de la energía por bit $E_b = P\cdot T_b$ y de la densidad de ruido $N_0$: || With white Gaussian noise and a matched filter, the probability of getting a bit wrong depends only on the energy per bit $E_b = P\cdot T_b$ and the noise density $N_0$:
+UM P_{e,BPSK} = Q\left(\sqrt{\frac{2E_b}{N_0}}\right);\quad P_{e,OOK} = P_{e,FSK} = Q\left(\sqrt{\frac{E_b}{N_0}}\right);\quad P_{e,DPSK} = \frac{1}{2}e^{-E_b/N_0}
+UM \frac{E_b}{N_0} = \frac{S}{N}\cdot\frac{B}{R}
+UP Los 3 dB de ventaja de BPSK salen de la distancia entre sus símbolos: $+1$ y $-1$ están el doble de lejos que $1$ y $0$. || The 3 dB advantage of BPSK comes from the distance between its symbols: $+1$ and $-1$ are twice as far apart as $1$ and $0$.
+C ¿Por qué no uso un detector de envolvente en BPSK? || Why can I not use an envelope detector for BPSK? :: Porque la amplitud es la misma para el 1 y para el 0: la información está en la fase. || Because the amplitude is the same for 1 and 0: the information is in the phase.
+C ¿Qué dos frecuencias usa una MSK de 100 kbit/s centrada en 1 MHz? || Which two frequencies does a 100 kbit/s MSK centred on 1 MHz use? :: 1 MHz ± 25 kHz: 975 y 1025 kHz. || 1 MHz ± 25 kHz: 975 and 1025 kHz.
+R Couch, secciones 5-9 y 5-11, y cap. 7. Carlson, secciones 14{.}1 a 14{.}3. || Couch, sections 5-9 and 5-11, and ch. 7. Carlson, sections 14{.}1 to 14{.}3.

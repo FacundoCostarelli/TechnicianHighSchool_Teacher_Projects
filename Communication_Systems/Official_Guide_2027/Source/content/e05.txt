@@ -1,0 +1,60 @@
+# 5 b El oscilador local || The local oscillator
+Q Una radio AM tiene FI = 455 kHz e inyección superior. Calculá la frecuencia del oscilador para sintonizar 590, 710 y 1600 kHz. || An AM radio has IF = 455 kHz and high-side injection. Calculate the oscillator frequency to tune 590, 710 and 1600 kHz.
+S Sumo la FI. || Add the IF. :: 590 + 455 = 1045\u{kHz};\quad 710 + 455 = 1165\u{kHz};\quad 1600 + 455 = 2055\u{kHz}
+A 1045, 1165 y 2055 kHz. || 1045, 1165 and 2055 kHz.
+# 5 b La imagen || The image
+Q Para las tres emisoras del ejercicio anterior calculá la frecuencia imagen y decí si cae dentro de la banda de AM (535 a 1705 kHz). || For the three stations in the previous exercise calculate the image frequency and say whether it falls inside the AM band (535 to 1705 kHz).
+S Sumo dos veces la FI. || Add twice the IF. :: 590 + 910 = 1500\u{kHz};\quad 710 + 910 = 1620\u{kHz};\quad 1600 + 910 = 2510\u{kHz}
+S Comparo con el borde de la banda, 1705 kHz. || Compare with the band edge, 1705 kHz.
+A 1500 y 1620 kHz caen dentro de la banda; 2510 kHz, no. || 1500 and 1620 kHz fall inside the band; 2510 kHz does not.
+# 5 b Ordenar el receptor || Putting the receiver in order
+Q Ordená los bloques y escribí al lado su función: ampli de audio, mezclador, detector, antena, filtro de FI, ampli de FI, filtro de RF, oscilador local, parlante. || Put the blocks in order and write what each one does: audio amp, mixer, detector, antenna, IF filter, IF amp, RF filter, local oscillator, loudspeaker.
+S Antena → filtro de RF → mezclador (con el oscilador local) → filtro de FI → ampli de FI → detector → ampli de audio → parlante. || Antenna → RF filter → mixer (with the local oscillator) → IF filter → IF amp → detector → audio amp → loudspeaker.
+S RF rechaza la imagen; el mezclador traslada; la FI elige y amplifica; el detector recupera el audio. || RF rejects the image; the mixer moves the signal; the IF selects and amplifies; the detector recovers the audio.
+A Antena, RF, mezclador + oscilador, filtro FI, ampli FI, detector, audio, parlante. || Antenna, RF, mixer + oscillator, IF filter, IF amp, detector, audio, loudspeaker.
+# 5 b De la antena al parlante || From the antenna to the loudspeaker
+Q Llegan −75 dBm a la antena. Las etapas son: RF +20 dB, mezclador −7 dB, FI +60 dB, detector −3 dB, audio +38 dB. Calculá la potencia en el parlante en dBm y en watts. || −75 dBm reach the antenna. The stages are: RF +20 dB, mixer −7 dB, IF +60 dB, detector −3 dB, audio +38 dB. Calculate the loudspeaker power in dBm and in watts.
+S Sumo todo. || Add everything. :: P = -75 + 20 - 7 + 60 - 3 + 38 = 33\u{dBm}
+S A watts. || To watts. :: 10^{3.3}\u{mW} = 2\u{W}
+A 33 dBm = 2 W.
+# 5 b Bajo o alto nivel || Low or high level
+Q Decí si conviene modular en bajo o en alto nivel: a) una emisora de 50 kW; b) un equipo de laboratorio de 100 mW; c) un equipo que transmite BLU. || Say whether low-level or high-level modulation is better: a) a 50 kW station; b) a 100 mW lab unit; c) a unit that transmits SSB.
+S a) Alto nivel: la última etapa trabaja en clase C con buen rendimiento, y a 50 kW cada punto cuesta mucha energía. || a) High level: the last stage works in class C with good efficiency, and at 50 kW every percentage point costs a lot of energy.
+S b) Bajo nivel: el circuito es más simple y el rendimiento no importa. || b) Low level: the circuit is simpler and efficiency does not matter.
+S c) Bajo nivel: la BLU se arma con filtros o por fase en baja potencia y después se amplifica en forma lineal. || c) Low level: SSB is built with filters or by phase at low power and then amplified linearly.
+A a) alto; b) bajo; c) bajo. || a) high; b) low; c) low.
+# 5 i Diseñar el detector || Designing the detector
+Q Un detector de envolvente trabaja con FI de 455 kHz, audio de hasta 4 kHz y m = 0.8, con R = 4.7 kΩ. a) ¿Entre qué valores puede estar RC? b) Elegí un capacitor comercial. || An envelope detector works with a 455 kHz IF, audio up to 4 kHz and m = 0.8, with R = 4.7 kΩ. a) Between which values can RC be? b) Choose a standard capacitor.
+V r=sqrt(1-.64)/.8/(2*pi*4000); c=r/4700
+S Límite inferior. || Lower limit. :: \frac{1}{455\u{kHz}} = 2.2\u{µs}
+S Límite superior. || Upper limit. :: RC \le \frac{\sqrt{1-0.8^2}}{0.8\cdot2π\cdot4000} = «r*1e6:1»\u{µs}
+S Capacitor máximo. || Maximum capacitor. :: C \le \frac{«r*1e6:1»\u{µs}}{4.7\u{kΩ}} = «c*1e9:2»\u{nF}
+S Elijo 4.7 nF. || Choose 4.7 nF. :: RC = 4.7\cdot4.7 = 22.1\u{µs}
+A a) entre 2.2 µs y «r*1e6:1» µs; b) 4.7 nF (sirve cualquiera entre 2.2 y 5.6 nF). || a) between 2.2 µs and «r*1e6:1» µs; b) 4.7 nF (any value between 2.2 and 5.6 nF works).
+# 5 i Se escuchan dos emisoras || Two stations are heard
+Q Un oyente sintoniza 680 kHz y escucha de fondo otra emisora. a) ¿En qué frecuencia transmite la que molesta? b) ¿Qué bloque está fallando? c) Si FI fuera de 1.6 MHz, ¿dónde estaría la imagen? || A listener tunes 680 kHz and hears another station in the background. a) At which frequency does the interfering one transmit? b) Which block is failing? c) If the IF were 1.6 MHz, where would the image be?
+S Imagen. || Image. :: 680 + 2\cdot455 = 1590\u{kHz}
+S El filtro de RF tiene que rechazar esa frecuencia antes del mezclador. || The RF filter has to reject that frequency before the mixer.
+S Con una FI más alta. || With a higher IF. :: 680 + 2\cdot1600 = 3880\u{kHz}
+A a) 1590 kHz; b) el filtro de RF; c) 3880 kHz, fuera de la banda y mucho más fácil de filtrar. || a) 1590 kHz; b) the RF filter; c) 3880 kHz, outside the band and much easier to filter.
+# 5 i El rango del oscilador || The oscillator range
+Q La banda va de 535 a 1705 kHz y FI = 455 kHz. Calculá el rango del oscilador y la relación entre su frecuencia máxima y mínima con inyección a) superior y b) inferior. ¿Por qué se usa la superior? || The band goes from 535 to 1705 kHz and IF = 455 kHz. Calculate the oscillator range and the ratio between its maximum and minimum frequency with a) high-side and b) low-side injection. Why is high-side used?
+S Superior. || High side. :: 990\ \text{[[a|to]]}\ 2160\u{kHz};\quad \frac{2160}{990} = «2160/990:2»
+S Inferior. || Low side. :: 80\ \text{[[a|to]]}\ 1250\u{kHz};\quad \frac{1250}{80} = «1250/80:1»
+S La capacidad de un LC varía con el cuadrado de la frecuencia. || The capacitance of an LC circuit varies with the square of the frequency. :: «2160/990:2»^2 = «(2160/990)**2:1»;\quad «1250/80:1»^2 = «(1250/80)**2:0»
+A a) relación «2160/990:2»; b) relación «1250/80:1». Con la superior el capacitor variable solo tiene que cambiar «(2160/990)**2:1» veces. || a) ratio «2160/990:2»; b) ratio «1250/80:1». With high-side injection the variable capacitor only has to change by a factor of «(2160/990)**2:1».
+# 5 a Receptor completo || Complete receiver
+Q Una emisora de 870 kHz llega a la antena de 50 Ω con portadora de 100 µV eficaces y m = 0.5. El receptor tiene RF +25 dB, mezclador −6 dB, FI +55 dB, detector −2 dB y audio +35 dB, con el detector trabajando sobre las bandas laterales. Calculá a) fosc y la imagen, b) la potencia de portadora en dBm, c) la de las dos bandas laterales, d) la que llega al parlante. || An 870 kHz station reaches the 50 Ω antenna with a 100 µV RMS carrier and m = 0.5. The receiver has RF +25 dB, mixer −6 dB, IF +55 dB, detector −2 dB and audio +35 dB, with the detector working on the sidebands. Calculate a) fosc and the image, b) the carrier power in dBm, c) the power of both sidebands, d) the loudspeaker power.
+V pc=(100e-6)**2/50; pd=dbm(pc); pb=pd+dB(.125); po=pb+25-6+55-2+35
+S Frecuencias. || Frequencies. :: f_{osc} = 870 + 455 = 1325\u{kHz};\quad f_{img} = 870 + 910 = 1780\u{kHz}
+S Portadora. || Carrier. :: P_c = \frac{(100\u{µV})^2}{50} = 2\cdot10^{-10}\u{W} = «pd:1»\u{dBm}
+S Bandas laterales. || Sidebands. :: P_{[[BL|SB]]} = \frac{m^2}{2}P_c = 0.125P_c \Rightarrow «pd:1» - 9.0 = «pb:1»\u{dBm}
+S Parlante. || Loudspeaker. :: «pb:1» + 25 - 6 + 55 - 2 + 35 = «po:1»\u{dBm} = «w(po):2»\u{W}
+A a) 1325 y 1780 kHz; b) «pd:1» dBm; c) «pb:1» dBm; d) «po:1» dBm («w(po):2» W). || a) 1325 and 1780 kHz; b) «pd:1» dBm; c) «pb:1» dBm; d) «po:1» dBm («w(po):2» W).
+# 5 a Rechazo de imagen || Image rejection
+Q El circuito de RF de una radio tiene Q = 50. Calculá el rechazo de la imagen, en dB, cuando se sintoniza a) 600 kHz y b) 1500 kHz. ¿Dónde es peor? || The RF circuit of a radio has Q = 50. Calculate the image rejection, in dB, when tuned to a) 600 kHz and b) 1500 kHz. Where is it worse?
+V r=lambda f:(f+910)/f-f/(f+910); i=lambda f:dBv(sqrt(1+2500*r(f)**2))
+S A 600 kHz la imagen está en 1510 kHz. || At 600 kHz the image is at 1510 kHz. :: ρ = \frac{1510}{600} - \frac{600}{1510} = «r(600):2»
+S Rechazo. || Rejection. :: 20\log\sqrt{1 + 50^2\cdot«r(600):2»^2} = «i(600):1»\u{dB}
+S A 1500 kHz la imagen está en 2410 kHz. || At 1500 kHz the image is at 2410 kHz. :: ρ = \frac{2410}{1500} - \frac{1500}{2410} = «r(1500):2» \Rightarrow «i(1500):1»\u{dB}
+A a) «i(600):1» dB; b) «i(1500):1» dB. Es peor en la parte alta del dial, donde la imagen queda relativamente más cerca. || a) «i(600):1» dB; b) «i(1500):1» dB. It is worse at the top of the dial, where the image is relatively closer.

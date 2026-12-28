@@ -1,0 +1,54 @@
+# 2 Señales, espectro y filtros || Signals, spectrum and filters
+I Un acorde de guitarra es una sola vibración del aire, pero tu oído distingue cada nota. Este capítulo enseña a hacer lo mismo con cualquier señal: ver qué frecuencias tiene adentro y quedarse con las que interesan. || A guitar chord is a single vibration of the air, yet your ear can tell each note apart. This chapter teaches you to do the same with any signal: see which frequencies are inside it and keep the ones that matter.
+G Leer amplitud, período, frecuencia, fase y valor eficaz de una senoidal. || Read the amplitude, period, frequency, phase and RMS value of a sine wave.
+G Dibujar el espectro de una suma de senoidales y de una onda cuadrada. || Draw the spectrum of a sum of sine waves and of a square wave.
+G Definir ancho de banda y potencia normalizada. || Define bandwidth and normalised power.
+G Calcular filtros RC y predecir qué le hacen a una señal. || Calculate RC filters and predict what they do to a signal.
+H La senoidal, el ladrillo básico || The sine wave, the basic brick
+FIG sine :: Los datos que se leen en el osciloscopio. || The values read on the oscilloscope.
+M v(t) = V_p\cos(2πft + φ);\quad f = \frac{1}{T};\quad V_{[[ef|rms]]} = \frac{V_p}{\sqrt{2}};\quad P = \frac{V_{[[ef|rms]]}^2}{R} = \frac{V_p^2}{2R}
+P En este gráfico el eje horizontal es el tiempo. Pero una senoidal queda definida con solo dos números, frecuencia y amplitud, así que también se puede dibujar como una **raya**: ese dibujo es el **espectro**. || In this plot the horizontal axis is time. But a sine wave is defined by just two numbers, frequency and amplitude, so it can also be drawn as a **line**: that drawing is the **spectrum**.
+K El osciloscopio muestra la señal en el tiempo. El analizador de espectro muestra la misma señal en frecuencia. || The oscilloscope shows the signal in time. The spectrum analyser shows the same signal in frequency.
+H Fourier: toda señal periódica es una suma de senoidales || Fourier: every periodic signal is a sum of sine waves
+P Si una señal se repite cada $T$ segundos, se puede armar sumando senoidales de frecuencias $f_0 = 1/T$, $2f_0$, $3f_0$… A $f_0$ se la llama **fundamental** y a las demás, **armónicas**. || If a signal repeats every $T$ seconds, it can be built by adding sine waves of frequencies $f_0 = 1/T$, $2f_0$, $3f_0$… $f_0$ is called the **fundamental** and the others are the **harmonics**.
+FIG square :: Una onda cuadrada armada con tres senoidales, y su espectro. || A square wave built with three sine waves, and its spectrum.
+M v(t) = \frac{4A}{π}\left(\sin 2πf_0t + \frac{1}{3}\sin 2π3f_0t + \frac{1}{5}\sin 2π5f_0t + \dots\right) :: Onda cuadrada entre $+A$ y $-A$: solo armónicas impares. || Square wave between $+A$ and $-A$: odd harmonics only.
+X fourier :: Sumá armónicas de a una y mirá cómo aparecen los flancos. Después bajá el corte del filtro: las armónicas altas desaparecen y la cuadrada se redondea. || Add harmonics one at a time and watch the edges appear. Then lower the filter cut-off: the high harmonics disappear and the square wave becomes rounded.
+P Para tener flancos rápidos hacen falta frecuencias altas. Por eso **transmitir más bits por segundo exige más ancho de banda**, algo que vas a usar en toda la segunda parte del año. || Fast edges need high frequencies. That is why **sending more bits per second demands more bandwidth**, an idea you will use throughout the second half of the year.
+H Ancho de banda y potencia || Bandwidth and power
+P El **ancho de banda** es la porción del espectro que ocupa la señal: la frecuencia más alta menos la más baja. || **Bandwidth** is the portion of the spectrum the signal takes up: the highest frequency minus the lowest one.
+T Señal | Frecuencias | Ancho de banda || Signal | Frequencies | Bandwidth
+T Voz telefónica | 300 a 3400 Hz | 3.1 kHz || Telephone voice | 300 to 3400 Hz | 3.1 kHz
+T Audio de radio AM | hasta 5 kHz | 5 kHz || AM radio audio | up to 5 kHz | 5 kHz
+T Audio de radio FM | hasta 15 kHz | 15 kHz || FM radio audio | up to 15 kHz | 15 kHz
+T Canal de Wi-Fi | — | 20 a 160 MHz || Wi-Fi channel | — | 20 to 160 MHz
+P La potencia total es la suma de la potencia de cada senoidal, sin importar la fase. Es el teorema de Parseval: || The total power is the sum of the power of each sine wave, whatever its phase. This is Parseval's theorem:
+M P = \frac{V_0^2}{R} + \frac{V_1^2}{2R} + \frac{V_2^2}{2R} + \dots :: $V_0$ es la continua y $V_1, V_2, \dots$ las amplitudes de pico de cada raya. || $V_0$ is the DC value and $V_1, V_2, \dots$ are the peak amplitudes of each line.
+E Potencia de una señal de dos tonos || Power of a two-tone signal
+Q $v(t) = 2 + 6\cos(2π1000t) + 4\cos(2π3000t)$ volts sobre 50 Ω. Dibujá el espectro y calculá la potencia. || $v(t) = 2 + 6\cos(2π1000t) + 4\cos(2π3000t)$ volts across 50 Ω. Draw the spectrum and calculate the power.
+S Hay tres rayas: 2 V en 0 Hz, 6 V en 1 kHz y 4 V en 3 kHz. || There are three lines: 2 V at 0 Hz, 6 V at 1 kHz and 4 V at 3 kHz.
+S Potencia de cada una. || Power of each one. :: P_0 = \frac{2^2}{50} = 80\u{mW};\quad P_1 = \frac{6^2}{100} = 360\u{mW};\quad P_2 = \frac{4^2}{100} = 160\u{mW}
+S Sumo. || Add them up. :: P = 80 + 360 + 160 = 600\u{mW}
+H Filtros: elegir frecuencias || Filters: choosing frequencies
+FIG filters :: Los tres filtros básicos. En la frecuencia de corte la salida cae 3 dB: la mitad de la potencia. || The three basic filters. At the cut-off frequency the output drops 3 dB: half the power.
+FIG rc :: Con una resistencia y un capacitor alcanza. || One resistor and one capacitor are enough.
+P El capacitor deja pasar las frecuencias altas y frena las bajas. Según dónde lo pongas, el circuito es pasa bajos o pasa altos, con el mismo corte: || The capacitor lets high frequencies through and blocks low ones. Depending on where you put it, the circuit is low-pass or high-pass, with the same cut-off:
+M f_c = \frac{1}{2πRC}
+M |H|_{[[PB|LP]]} = \frac{1}{\sqrt{1 + (f/f_c)^2}};\quad |H|_{[[PA|HP]]} = \frac{f/f_c}{\sqrt{1 + (f/f_c)^2}} :: En dB: $20\log|H|$. Lejos del corte la salida cae 20 dB cada vez que la frecuencia cambia diez veces. || In dB: $20\log|H|$. Far from the cut-off the output drops 20 dB each time the frequency changes by a factor of ten.
+E Sacar un zumbido || Removing a hum
+V fc=1/(2*pi*1e3*1e-6); h50=50/fc/sqrt(1+(50/fc)**2); h1=1000/fc/sqrt(1+(1000/fc)**2)
+Q A un micrófono se le mete zumbido de 50 Hz. Ponemos un pasa altos con R = 1 kΩ y C = 1 µF. ¿Cuánto baja el zumbido? ¿Y una voz de 1 kHz? || A microphone picks up a 50 Hz hum. We add a high-pass filter with R = 1 kΩ and C = 1 µF. How much does the hum drop? And a 1 kHz voice?
+S Frecuencia de corte. || Cut-off frequency. :: f_c = \frac{1}{2π\cdot10^3\cdot10^{-6}} = «fc:0»\u{Hz}
+S Zumbido. || Hum. :: |H| = \frac{50/«fc:0»}{\sqrt{1+(50/«fc:0»)^2}} = «h50:2» \Rightarrow «dBv(h50):1»\u{dB}
+S Voz. || Voice. :: |H| = \frac{1000/«fc:0»}{\sqrt{1+(1000/«fc:0»)^2}} = «h1:2» \Rightarrow «dBv(h1):1»\u{dB}
+A El zumbido baja unos 10 dB y la voz casi no cambia. || The hum drops by about 10 dB and the voice hardly changes.
+U La transformada de Fourier || The Fourier transform
+UP Una señal que **no** se repite, como un solo pulso, no tiene rayas sino un espectro continuo. Un pulso de amplitud $A$ y duración $τ$ tiene espectro: || A signal that does **not** repeat, such as a single pulse, has no lines but a continuous spectrum. A pulse of amplitude $A$ and duration $τ$ has the spectrum:
+UM V(f) = Aτ\cdot\frac{\sin(πfτ)}{πfτ} = Aτ\cdot\sinc(fτ)
+UP El primer cero está en $f = 1/τ$. Pulsos más cortos ocupan más espectro: es el motivo exacto por el que la velocidad cuesta ancho de banda. || The first zero is at $f = 1/τ$. Shorter pulses take up more spectrum: this is the exact reason why speed costs bandwidth.
+UP Y si multiplicamos una señal por un coseno, su espectro se copia a los dos lados de la frecuencia del coseno. Es la base matemática de toda la modulación: || And if we multiply a signal by a cosine, its spectrum is copied on both sides of the cosine frequency. It is the mathematical basis of all modulation:
+UM m(t)\cos(2πf_ct) \iff \frac{1}{2}M(f - f_c) + \frac{1}{2}M(f + f_c)
+C ¿Qué armónicas tiene una onda cuadrada de 1 kHz? || Which harmonics does a 1 kHz square wave have? :: 1, 3, 5, 7… kHz, con amplitudes que bajan como 1/n. || 1, 3, 5, 7… kHz, with amplitudes that fall as 1/n.
+C ¿Cuánto vale la salida de un filtro RC justo en la frecuencia de corte? || What is the output of an RC filter exactly at the cut-off frequency? :: El 70.7 % de la tensión de entrada, es decir −3 dB. || 70.7 % of the input voltage, that is −3 dB.
+C Entra una señal de 10 Hz a un pasa bajos con corte en 1 kHz. ¿Qué sale? || A 10 Hz signal enters a low-pass filter with a 1 kHz cut-off. What comes out? :: Prácticamente la misma señal: está muy por debajo del corte. || Practically the same signal: it is far below the cut-off.
+R Couch, cap. 2. Carlson, cap. 2 y secciones 3{.}1 a 3{.}4. || Couch, ch. 2. Carlson, ch. 2 and sections 3{.}1 to 3{.}4.

@@ -1,0 +1,50 @@
+# 7 Antenas: un paseo antes de lo digital || Antennas: a walk before going digital
+I Este capítulo es distinto: no hay parcial sobre él. Es para que te lleves algo que vas a ver toda la vida en techos, autos, routers y celulares, y para que puedas construir una antena con tus manos. || This chapter is different: there is no exam on it. It is meant to give you something you will see all your life on roofs, cars, routers and phones, and to let you build an antenna with your own hands.
+G Calcular el tamaño de una antena a partir de la frecuencia. || Calculate the size of an antenna from its frequency.
+G Leer un diagrama de radiación y entender qué es la ganancia. || Read a radiation pattern and understand what gain is.
+G Reconocer las antenas que te rodean. || Recognise the antennas around you.
+G Estimar cuánta señal llega en un enlace real. || Estimate how much signal arrives in a real link.
+H ¿Qué hace una antena? || What does an antenna do?
+P Una antena es un traductor: convierte la corriente de un cable en una onda que viaja por el espacio, y al revés. Lo más importante es la **longitud de onda**, la distancia que recorre la onda en un ciclo: || An antenna is a translator: it turns the current in a cable into a wave that travels through space, and the other way round. The most important thing is the **wavelength**, the distance the wave travels in one cycle:
+M λ = \frac{c}{f} \quad\Rightarrow\quad λ_{[m]} = \frac{300}{f_{[MHz]}} :: $c = 3\cdot10^8\u{m/s}$, la velocidad de la luz. || $c = 3\cdot10^8\u{m/s}$, the speed of light.
+FIG dipole :: El dipolo de media onda y su diagrama de radiación. || The half-wave dipole and its radiation pattern.
+P El **dipolo de media onda** es la antena de referencia: dos varillas de $λ/4$ cada una. Irradia fuerte hacia los costados y nada en la dirección de sus puntas. El **monopolo de λ/4** es medio dipolo: el techo del auto o la tierra hacen de espejo y reemplazan la otra mitad. || The **half-wave dipole** is the reference antenna: two rods of $λ/4$ each. It radiates strongly to the sides and nothing towards its tips. The **λ/4 monopole** is half a dipole: the car roof or the ground acts as a mirror and replaces the other half.
+X ant :: Poné la frecuencia de tu radio favorita y mirá cuánto mide el dipolo. Después estirá la antena por encima de 1 λ: aparecen lóbulos nuevos. || Enter the frequency of your favourite radio and see how long the dipole is. Then stretch the antenna beyond 1 λ: new lobes appear.
+H Ganancia: concentrar, no crear || Gain: concentrating, not creating
+P Una antena no amplifica: no agrega energía. La **ganancia** dice cuánto concentra la potencia en su mejor dirección, como el reflector de una linterna. Se mide en **dBi**, comparada con una antena ideal que irradia igual para todos lados. || An antenna does not amplify: it adds no energy. **Gain** tells how much it concentrates the power in its best direction, like the reflector of a torch. It is measured in **dBi**, compared with an ideal antenna that radiates equally in all directions.
+FIG antennas :: Cinco antenas que ves todos los días. || Five antennas you see every day.
+T ¿Dónde la vi? | Frecuencia | λ | Antena || Where have I seen it? | Frequency | λ | Antenna
+T Torre de radio AM | 1 MHz | 300 m | Torre de 75 m (λ/4) || AM radio tower | 1 MHz | 300 m | 75 m tower (λ/4)
+T Radio FM | 100 MHz | 3 m | Dipolo de 1.5 m || FM radio | 100 MHz | 3 m | 1.5 m dipole
+T TV digital de aire | 550 MHz | 55 cm | Yagi o dipolo de 27 cm || Over-the-air digital TV | 550 MHz | 55 cm | Yagi or 27 cm dipole
+T Wi-Fi | 2.4 GHz | 12.5 cm | Monopolo de 3.1 cm || Wi-Fi | 2.4 GHz | 12.5 cm | 3.1 cm monopole
+T TV satelital | 12 GHz | 2.5 cm | Parabólica || Satellite TV | 12 GHz | 2.5 cm | Dish
+H ¿Cuánta señal llega? || How much signal arrives?
+P En el espacio libre la onda se reparte en una esfera cada vez más grande. La pérdida crece 6 dB cada vez que se duplica la distancia: || In free space the wave spreads over an ever larger sphere. The loss grows by 6 dB each time the distance doubles:
+M L_{[dB]} = 32.4 + 20\log f_{[MHz]} + 20\log d_{[km]}
+M P_r = P_t + G_t + G_r - L :: Todo en dBm, dBi y dB. || All in dBm, dBi and dB.
+E Wi-Fi entre dos edificios || Wi-Fi between two buildings
+V L=32.4+20*lg(2400)+20*lg(2)
+Q Dos equipos de 2.4 GHz transmiten 20 dBm con antenas de 14 dBi, a 2 km. ¿Qué potencia llega? || Two 2.4 GHz units transmit 20 dBm with 14 dBi antennas, 2 km apart. What power arrives?
+S Pérdida del camino. || Path loss. :: L = 32.4 + 20\log 2400 + 20\log 2 = «L:1»\u{dB}
+S Sumo todo. || Add everything. :: P_r = 20 + 14 + 14 - «L:1» = «48-L:1»\u{dBm}
+A Un equipo común necesita unos −75 dBm: alcanza con comodidad. || An ordinary unit needs about −75 dBm: this is comfortably enough.
+H Construila vos || Build it yourself
+P **Dipolo para TV digital (o FM).** Materiales: dos tramos de alambre rígido o varilla de cobre, una bornera, un cable coaxil de 75 Ω y un soporte de madera o PVC. || **Dipole for digital TV (or FM).** Materials: two lengths of stiff wire or copper rod, a terminal block, a 75 Ω coaxial cable and a wooden or PVC support.
+B Elegí la frecuencia $f$ en MHz. Largo total en metros: $142.5/f$. Es un 5 % menor que $λ/2$ porque la onda viaja un poco más lento por el metal. || Choose the frequency $f$ in MHz. Total length in metres: $142.5/f$. It is 5 % shorter than $λ/2$ because the wave travels a little slower along the metal.
+B Cortá dos mitades iguales y dejá 1 o 2 cm entre ellas. || Cut two equal halves and leave 1 or 2 cm between them.
+B Conectá el centro del coaxil a una mitad y la malla a la otra. || Connect the coaxial centre conductor to one half and the shield to the other.
+B Orientá el costado del dipolo hacia la planta transmisora. Con las varillas horizontales para TV y verticales u horizontales para FM: probá las dos. || Point the side of the dipole at the transmitter. Rods horizontal for TV, vertical or horizontal for FM: try both.
+E El corte exacto || The exact cut
+Q ¿Cuánto mide cada varilla de un dipolo para 100 MHz? ¿Y para el canal 33 de TV digital (587 MHz)? || How long is each rod of a dipole for 100 MHz? And for digital TV channel 33 (587 MHz)?
+S FM. || FM. :: \frac{142.5}{100} = 1.43\u{m} \Rightarrow 71\u{cm}\ \text{[[por varilla|per rod]]}
+S TV. || TV. :: \frac{142.5}{587} = 0.243\u{m} \Rightarrow 12.1\u{cm}\ \text{[[por varilla|per rod]]}
+D En Malargüe, Mendoza, hay una antena de 35 m de diámetro de la Agencia Espacial Europea. Con ella se habla con naves que están en Marte y más lejos. Es la misma cuenta de este capítulo, con millones de kilómetros. || In Malargüe, Mendoza, there is a 35 m dish of the European Space Agency. It talks to spacecraft at Mars and beyond. It is the same calculation as in this chapter, with millions of kilometres.
+U Impedancia, ROE y parabólicas || Impedance, SWR and dishes
+UP Un dipolo de media onda presenta unos 73 Ω. Si la impedancia de la antena no coincide con la del cable, parte de la onda vuelve. Se mide con el coeficiente de reflexión y la relación de onda estacionaria (ROE): || A half-wave dipole has about 73 Ω. If the antenna impedance does not match the cable, part of the wave comes back. It is measured with the reflection coefficient and the standing wave ratio (SWR):
+UM Γ = \frac{Z_a - Z_0}{Z_a + Z_0};\quad [[ROE|SWR]] = \frac{1 + |Γ|}{1 - |Γ|}
+UP La ganancia de una parabólica de diámetro $D$ y eficiencia $η$ (cerca de 0.55 a 0.6) es: || The gain of a dish with diameter $D$ and efficiency $η$ (about 0.55 to 0.6) is:
+UM G = η\left(\frac{πD}{λ}\right)^2
+C ¿Por qué la antena de un router es mucho más chica que la de una FM? || Why is a router antenna much smaller than an FM one? :: Porque trabaja a una frecuencia unas 24 veces mayor, y la longitud de onda es 24 veces menor. || Because it works at a frequency about 24 times higher, and the wavelength is 24 times shorter.
+C Si me alejo al doble de distancia, ¿cuántos dB pierdo? || If I move twice as far away, how many dB do I lose? :: 6 dB, la cuarta parte de la potencia. || 6 dB, a quarter of the power remains.
+R Apuntes de antenas y radioenlaces de Adrián Darío Rosa, publicados en este repositorio. Couch, secciones 1-8 y 8-6. || Notes on antennas and radio links by Adrián Darío Rosa, published in this repository. Couch, sections 1-8 and 8-6.

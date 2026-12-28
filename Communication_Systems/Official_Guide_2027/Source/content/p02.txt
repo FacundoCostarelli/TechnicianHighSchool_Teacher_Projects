@@ -1,0 +1,75 @@
+% Clase 1: tiempo y frecuencia || Class 1: time and frequency
+= cover Dos formas de mirar la misma señal || Two ways of looking at the same signal
+N Capítulo de 5 clases, dos de ellas en el laboratorio. || A 5-class chapter, two of them in the lab.
+= ask Para arrancar || To start with
+Q Un violín y una flauta tocan el mismo “la” de 440 Hz. ¿Por qué suenan distinto? || A violin and a flute play the same 440 Hz “A”. Why do they sound different?
+B Uno suena más fuerte || One is louder
+B Tienen otras frecuencias además de 440 || They contain other frequencies besides 440
+B La flauta en realidad da otra nota || The flute is really playing another note
+N Respuesta: B. Las dos tienen fundamental de 440 Hz pero distintas armónicas. Una aplicación de analizador de espectro en el celular lo muestra en vivo. || Answer: B. Both have a 440 Hz fundamental but different harmonics. A spectrum analyzer app on a phone shows it live.
+= fig Una senoidal es una sola raya || A sine wave is a single line
+F sine
+M v(t) = V_p\cos(2πft + φ);\quad f = \frac{1}{T}
+B Osciloscopio: tensión contra tiempo. || Oscilloscope: voltage against time.
+B Analizador de espectro: amplitud contra frecuencia. || Spectrum analyzer: amplitude against frequency.
+N Medir siempre un período completo. Repasar Vp, Vpp y Vef. || Always measure a complete period. Review Vp, Vpp and Vrms.
+= fig Una cuadrada esconde muchas senoidales || A square wave hides many sine waves
+F square
+B Solo tiene armónicas impares: 1, 3, 5, 7… || It only has odd harmonics: 1, 3, 5, 7…
+B Cada una es más chica: 1, 1/3, 1/5, 1/7… || Each one is smaller: 1, 1/3, 1/5, 1/7…
+N No hace falta deducir los coeficientes: están en la ampliación de la guía. || There is no need to derive the coefficients: they are in the guide's extension box.
+= gif Cuantas más armónicas, más cuadrada || The more harmonics, the squarer
+A fourier
+B Con 1 es una senoidal. || With 1 it is a sine wave.
+B Los flancos rápidos necesitan frecuencias altas. || Fast edges need high frequencies.
+B Un canal angosto redondea la señal. || A narrow channel rounds the signal.
+N Este último punto reaparece en el capítulo 8 con los pulsos digitales. || This last point comes back in chapter 8 with digital pulses.
+% Clase 2: ancho de banda y potencia || Class 2: bandwidth and power
+= table Cada señal necesita su ancho de banda || Each signal needs its own bandwidth
+T Señal | Frecuencias | Ancho de banda || Signal | Frequencies | Bandwidth
+T Voz telefónica | 300 a 3400 Hz | 3.1 kHz || Telephone voice | 300 to 3400 Hz | 3.1 kHz
+T Audio de radio AM | hasta 5 kHz | 5 kHz || AM radio audio | up to 5 kHz | 5 kHz
+T Audio de radio FM | hasta 15 kHz | 15 kHz || FM radio audio | up to 15 kHz | 15 kHz
+T Música en CD | 20 Hz a 20 kHz | 20 kHz || CD music | 20 Hz to 20 kHz | 20 kHz
+T Video de TV analógica | hasta 4.2 MHz | 4.2 MHz || Analog TV video | up to 4.2 MHz | 4.2 MHz
+B Más detalle pide más ancho de banda, y más ancho de banda deja entrar más ruido. || More detail needs more bandwidth, and more bandwidth lets more noise in.
+N Ancho de banda es la diferencia entre la frecuencia más alta y la más baja, no la frecuencia central. || Bandwidth is the difference between the highest and the lowest frequency, not the center frequency.
+= ex La potencia se suma raya por raya || Power is added line by line
+X t1
+N El 2 del denominador aparece solo en las senoidales; la continua no lo lleva. || The 2 in the denominator only appears for sine waves; DC does not have it.
+% Clase 3: filtros || Class 3: filters
+= fig Los filtros eligen frecuencias || Filters select frequencies
+F filters
+B **Pasa bajos** y **pasa altos**: un corte. || **Low-pass** and **high-pass**: one cut-off.
+B **Pasa banda**: elige una emisora. || **Band-pass**: selects a station.
+B **Rechaza banda**: elimina una interferencia. || **Band-stop**: removes an interference.
+B En el corte queda el 70.7 % de la tensión: −3 dB. || At the cut-off 70.7 % of the voltage remains: −3 dB.
+N Preguntar qué filtro usarían en cada bloque de una radio. || Ask which filter they would use in each block of a radio.
+= fig Con una R y un C ya hay filtro || One R and one C already make a filter
+F rc
+M f_c = \frac{1}{2πRC}
+B La salida en el capacitor da un pasa bajos. || Output across the capacitor gives a low-pass filter.
+B La salida en la resistencia da un pasa altos. || Output across the resistor gives a high-pass filter.
+N Truco para recordarlo: a frecuencia alta el capacitor es un cable. Si es un cable a masa, la salida se apaga. || A trick to remember it: at high frequency the capacitor is a wire. If it is a wire to ground, the output goes off.
+= ask ¿Qué queda después del filtro? || What is left after the filter?
+Q Una cuadrada de 1 kHz pasa por un pasa bajos con corte en 2 kHz. ¿Qué se ve a la salida? || A 1 kHz square wave goes through a low-pass filter with a 2 kHz cut-off. What is seen at the output?
+B La misma cuadrada || The same square wave
+B Casi una senoidal || Almost a sine wave
+B Nada || Nothing
+N Respuesta: B. La tercera armónica está en 3 kHz y sale muy reducida. Verificarlo en el laboratorio. || Answer: B. The third harmonic is at 3 kHz and comes out much reduced. Check it in the lab.
+= ex Sacar un zumbido || Removing a hum
+X t2
+N Conectar con el trabajo práctico 2. || Link it to assignment 2.
+% Clases 4 y 5: laboratorio || Classes 4 and 5: lab
+= cards Trabajo práctico: filtros pasivos || Lab: passive filters
+F filters
+C Antes :: Calcular fc con los valores reales de R y C. || Before :: Calculate fc with the real R and C values.
+C Durante :: Medir Vo en 10 frecuencias, más puntos cerca del corte. || During :: Measure Vo at 10 frequencies, with more points near the cut-off.
+C Después :: Dibujar en escala logarítmica y comparar con la teoría. || After :: Plot on a logarithmic scale and compare with theory.
+N Consigna completa en Filters_Lab. Controlar que la punta esté en ×10 y compensada. || Full assignment in Filters_Lab. Check that the probe is set to ×10 and compensated.
+= end Para llevarse || To take away
+K Toda señal periódica es una suma de senoidales: su espectro. || Every periodic signal is a sum of sine waves: its spectrum.
+K El ancho de banda es lo que la señal necesita para pasar sin deformarse. || Bandwidth is what the signal needs to pass without distortion.
+K Un filtro deja pasar una parte del espectro; en el corte cae 3 dB. || A filter lets part of the spectrum through; at the cut-off it drops 3 dB.
+H Guía de ejercicios, capítulo 2: del 2.1 al 2.5 después de la clase 2; del 2.6 al 2.9 antes del laboratorio; 2.10 y 2.11 como desafío. || Exercise guide, chapter 2: 2.1 to 2.5 after class 2; 2.6 to 2.9 before the lab; 2.10 and 2.11 as a challenge.
+N Cerrar mostrando de nuevo la cuadrada filtrada. || Close by showing the filtered square wave again.

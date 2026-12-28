@@ -1,0 +1,52 @@
+# 5 Transmisores y receptores de AM || AM transmitters and receivers
+I En la antena de una radio hay decenas de emisoras mezcladas, cada una con unos pocos microvolts. El receptor superheterodino elige una y la hace sonar fuerte. La idea es de 1918 y sigue viva en casi todas las radios. || On a radio antenna there are dozens of stations mixed together, a few microvolts each. The superheterodyne receiver picks one and makes it sound loud. The idea dates from 1918 and is still alive in almost every radio.
+G Elegir R y C de un detector de envolvente. || Choose R and C for an envelope detector.
+G Dibujar el superheterodino y explicar cada bloque. || Draw the superheterodyne and explain every block.
+G Calcular la frecuencia del oscilador local y la frecuencia imagen. || Calculate the local oscillator frequency and the image frequency.
+G Sumar ganancias en dB de la antena al parlante. || Add gains in dB from the antenna to the loudspeaker.
+H Transmisores: bajo y alto nivel || Transmitters: low and high level
+FIG tx_am :: La diferencia es dónde se modula: antes o después de amplificar. || The difference is where modulation takes place: before or after amplifying.
+P En **bajo nivel** se modula con poca potencia y después todo amplificador tiene que ser lineal, que calienta más. En **alto nivel** la portadora se amplifica en clase C, muy eficiente, y se modula en la última etapa, pero hace falta un amplificador de audio potente. || In **low level** the signal is modulated at low power and then every amplifier must be linear, which wastes more heat. In **high level** the carrier is amplified in class C, very efficiently, and modulated in the last stage, but a powerful audio amplifier is needed.
+H El detector de envolvente || The envelope detector
+FIG envdet :: Un diodo, un capacitor y una resistencia. || One diode, one capacitor and one resistor.
+P El diodo deja pasar los semiciclos positivos. El capacitor se carga en cada pico y se descarga despacio por la resistencia hasta el pico siguiente. Si la descarga tiene la velocidad justa, la tensión sigue a la envolvente. || The diode lets the positive half cycles through. The capacitor charges at each peak and discharges slowly through the resistor until the next peak. If the discharge has the right speed, the voltage follows the envelope.
+FIG rc_choice :: Elegir RC es un compromiso. || Choosing RC is a compromise.
+M \frac{1}{f_c} \ll RC \le \frac{\sqrt{1 - m^2}}{m\cdot2πf_{m([[máx|max]])}}
+X det :: Buscá el RC que da la salida más limpia. Después subí m hasta 1: vas a ver que ningún RC alcanza a seguir la envolvente. || Look for the RC that gives the cleanest output. Then raise m to 1: you will see that no RC can follow the envelope.
+E Diseñar el detector || Designing the detector
+V rm=sqrt(1-.36)/.6/(2*pi*5000)
+Q Portadora de FI 455 kHz, audio hasta 5 kHz, m = 0.6 y R = 10 kΩ. Elegí C. || IF carrier of 455 kHz, audio up to 5 kHz, m = 0.6 and R = 10 kΩ. Choose C.
+S Límite de abajo: el período de la portadora. || Lower limit: the carrier period. :: \frac{1}{455\u{kHz}} = 2.2\u{µs}
+S Límite de arriba: que siga la envolvente. || Upper limit: it must follow the envelope. :: RC \le \frac{\sqrt{1-0.6^2}}{0.6\cdot2π\cdot5000} = «rm*1e6:1»\u{µs}
+S Elijo un valor intermedio, 22 µs. || Choose a value in between, 22 µs. :: C = \frac{22\u{µs}}{10\u{kΩ}} = 2.2\u{nF}
+A C = 2.2 nF, un valor comercial. || C = 2.2 nF, a standard value.
+H El receptor superheterodino || The superheterodyne receiver
+P Hacer un filtro angosto que además se pueda mover por toda la banda es muy difícil. La solución de Armstrong fue al revés: **dejar el filtro fijo y mover la señal**. || Building a narrow filter that can also be moved across the whole band is very hard. Armstrong's solution was the other way round: **keep the filter fixed and move the signal**.
+FIG superhet :: Todas las emisoras se trasladan a la misma frecuencia intermedia (FI). || All stations are moved to the same intermediate frequency (IF).
+P El mezclador multiplica la señal de la antena por un oscilador local. Aparecen la suma y la diferencia de frecuencias, y el filtro de FI se queda con la diferencia. || The mixer multiplies the antenna signal by a local oscillator. The sum and difference frequencies appear, and the IF filter keeps the difference.
+M f_{[[osc|osc]]} = f_o + [[FI|IF]] :: FI = 455 kHz en AM y 10.7 MHz en FM. || IF = 455 kHz in AM and 10.7 MHz in FM.
+T Bloque | Función || Block | Function
+T Filtro y ampli de RF | Deja pasar la zona de la emisora, rechaza la imagen y sube la señal con poco ruido || RF filter and amp | Lets the area of the station through, rejects the image and boosts the signal with little noise
+T Mezclador y oscilador local | Trasladan la emisora elegida a la FI || Mixer and local oscillator | Move the chosen station to the IF
+T Filtro de FI | Fijo y angosto: separa la emisora de sus vecinas (**selectividad**) || IF filter | Fixed and narrow: separates the station from its neighbours (**selectivity**)
+T Ampli de FI | Da la mayor parte de la ganancia (**sensibilidad**) || IF amp | Provides most of the gain (**sensitivity**)
+T Detector | Recupera el audio || Detector | Recovers the audio
+T CAG | Baja la ganancia con señales fuertes y la sube con señales débiles || AGC | Lowers the gain for strong signals and raises it for weak ones
+H La frecuencia imagen || The image frequency
+FIG image_f :: Dos emisoras distintas, a los dos lados del oscilador, caen en la misma FI. || Two different stations, on both sides of the oscillator, land on the same IF.
+M f_{[[img|img]]} = f_o + 2[[FI|IF]]
+K La imagen se elimina antes del mezclador, con el filtro de RF. Después ya es tarde: las dos señales quedan superpuestas. || The image is removed before the mixer, with the RF filter. Afterwards it is too late: the two signals overlap.
+X rx :: Mové el dial para sintonizar cada emisora. En 790 kHz ensanchá el filtro de RF: empieza a colarse la señal de 1700 kHz. || Turn the dial to tune each station. At 790 kHz widen the RF filter: the 1700 kHz signal starts to leak in.
+E Sintonizar una emisora || Tuning a station
+Q Una radio con FI = 455 kHz se sintoniza en 790 kHz. Calculá el oscilador local y la imagen. Si la antena entrega −70 dBm y las etapas suman RF +15 dB, mezclador −6 dB, FI +65 dB, detector −4 dB y audio +30 dB, ¿qué llega al parlante? || A radio with IF = 455 kHz is tuned to 790 kHz. Calculate the local oscillator and the image. If the antenna delivers −70 dBm and the stages are RF +15 dB, mixer −6 dB, IF +65 dB, detector −4 dB and audio +30 dB, what reaches the loudspeaker?
+S Oscilador local. || Local oscillator. :: f_{osc} = 790 + 455 = 1245\u{kHz}
+S Imagen. || Image. :: f_{img} = 790 + 2\cdot455 = 1700\u{kHz}
+S Potencia: sumo todos los dB. || Power: add all the dB. :: P = -70 + 15 - 6 + 65 - 4 + 30 = 30\u{dBm} = 1\u{W}
+U Doble conversión y rechazo de imagen || Double conversion and image rejection
+UP El rechazo de imagen de un circuito sintonizado con factor de calidad $Q$ es: || The image rejection of a tuned circuit with quality factor $Q$ is:
+UM IRR = \sqrt{1 + Q^2ρ^2};\quad ρ = \frac{f_{img}}{f_o} - \frac{f_o}{f_{img}}
+UP Una FI alta aleja la imagen; una FI baja permite filtros más angostos. Los receptores de comunicaciones usan **doble conversión**: primero una FI alta y después una baja. Los celulares suelen usar **FI cero**: bajan la señal directamente a banda base con dos mezcladores en cuadratura. || A high IF moves the image away; a low IF allows narrower filters. Communications receivers use **double conversion**: a high IF first and then a low one. Mobile phones often use **zero IF**: they bring the signal straight down to baseband with two mixers in quadrature.
+C ¿Por qué la FI es fija? || Why is the IF fixed? :: Para poder usar filtros y amplificadores optimizados para una sola frecuencia. || To be able to use filters and amplifiers optimised for a single frequency.
+C Sintonizo 1000 kHz con FI = 455 kHz. ¿Cuál es la imagen? || I tune 1000 kHz with IF = 455 kHz. What is the image? :: 1910 kHz. || 1910 kHz.
+C ¿Qué pasa si RC es demasiado grande? || What happens if RC is too large? :: El capacitor no llega a descargarse y la salida corta en diagonal: el audio se distorsiona. || The capacitor cannot discharge in time and the output is clipped diagonally: the audio is distorted.
+R Couch, secciones 4-11, 4-13, 4-16 y 5-2. Carlson, secciones 4{.}5 y 7{.}1. Tomasi, capítulos de transmisión y recepción de AM. || Couch, sections 4-11, 4-13, 4-16 and 5-2. Carlson, sections 4{.}5 and 7{.}1. Tomasi, chapters on AM transmission and reception.

@@ -1,0 +1,67 @@
+% Clase 1: sacar la portadora || Class 1: removing the carrier
+= cover Dejar de pagar por lo que no informa || Stop paying for what carries no information
+N Capítulo de 4 clases. Punto de partida: en AM más del 66 % de la potencia es portadora. || A 4-class chapter. Starting point: in AM more than 66 % of the power is carrier.
+= ask Para arrancar || To start with
+Q Si la portadora no lleva información, ¿qué pasa si directamente no la transmitimos? || If the carrier holds no information, what happens if we simply do not transmit it?
+B Nada, se recibe igual || Nothing, it is received the same
+B El receptor de diodo deja de servir || The diode receiver stops working
+B Se pierde el mensaje || The message is lost
+N Respuesta: B. El mensaje sigue ahí, pero la envolvente ya no lo copia. || Answer: B. The message is still there, but the envelope no longer copies it.
+= fig La envolvente ya no es el mensaje || The envelope is no longer the message
+F dsb_time
+M s(t) = A_c\cdot m(t)\cdot\cos(2πf_ct)
+B Cuando m(t) cambia de signo, la fase salta 180°. || When m(t) changes sign, the phase jumps 180°.
+B Toda la potencia está en las bandas laterales. || All the power is in the sidebands.
+N Marcar en la figura los saltos de fase. Vuelven en el capítulo 9: BPSK es exactamente esto con bits. || Point out the phase jumps in the figure. They come back in chapter 9: BPSK is exactly this with bits.
+= fig El receptor vuelve a poner la portadora || The receiver puts the carrier back
+F sync
+M \frac{m(t)}{2}\cos θ + \frac{m(t)}{2}\cos(4πf_ct + θ)
+B El filtro elimina el término de $2f_c$. || The filter removes the $2f_c$ term.
+B Queda el mensaje multiplicado por cos θ. || The message multiplied by cos θ is left.
+N Hacer el producto de cosenos en el pizarrón una sola vez. || Do the product of cosines on the board only once.
+% Clase 2: el error de fase || Class 2: the phase error
+= gif Con 90° de error el audio desaparece || With a 90° error the audio disappears
+A dsb
+B Con θ = 0 se recupera todo. || With θ = 0 everything is recovered.
+B Con 60° queda la mitad. || With 60° half is left.
+B Con 90° no hay nada. || With 90° there is nothing.
+B Con 180° sale invertido. || With 180° it comes out inverted.
+N Preguntar cómo sabe el receptor qué fase usar. Respuesta corta: hay que mandar una ayuda (piloto) o usar un lazo de Costas. || Ask how the receiver knows which phase to use. Short answer: a helper must be sent (a pilot) or a Costas loop is used.
+= ex El detector con error de fase || The detector with a phase error
+X 4.5
+N Tiene que quedar claro que el error de fase baja el volumen y el de frecuencia cambia el tono. || It must be clear that a phase error lowers the volume and a frequency error changes the pitch.
+% Clase 3: una sola banda || Class 3: a single sideband
+= fig Si las dos bandas dicen lo mismo, mandemos una || If both sidebands say the same, let us send one
+F dsb_ssb
+B BLU ocupa la mitad: solo el ancho del audio. || SSB takes up half: only the audio bandwidth.
+B Entra el doble de estaciones en la misma banda. || Twice as many stations fit in the same band.
+B Entra la mitad de ruido en el receptor. || Half the noise gets into the receiver.
+N Radioaficionados, barcos y aviones sobre el océano la usan todos los días. Hay receptores web donde se escucha BLU en vivo. || Radio amateurs, ships and aircraft over the ocean use it every day. There are web receivers where SSB can be heard live.
+= fig Dos maneras de generar BLU || Two ways of generating SSB
+F ssb_gen
+B **Filtro:** muy selectivo, se hace en una frecuencia fija. || **Filter:** very selective, done at a fixed frequency.
+B **Fase:** dos ramas a 90° que cancelan una banda. || **Phase:** two branches 90° apart that cancel one sideband.
+N Con voz desde 300 Hz hay un hueco de 600 Hz para que el filtro caiga. Por eso funciona bien con voz. || With voice starting at 300 Hz there is a 600 Hz gap for the filter to roll off. That is why it works well with voice.
+= ask ¿Por qué suena “a pato”? || Why does it sound like a duck?
+Q Escuchás una transmisión BLU y la voz suena aguda y metálica. ¿Qué hay que corregir? || You listen to an SSB transmission and the voice sounds high-pitched and metallic. What must be corrected?
+B El volumen || The volume
+B La antena || The antenna
+B La frecuencia del oscilador || The oscillator frequency
+N Respuesta: C. Todas las frecuencias quedaron corridas unos hertz y dejaron de ser múltiplos entre sí. || Answer: C. Every frequency was shifted by some hertz and they are no longer multiples of each other.
+% Clase 4: comparar y practicar || Class 4: compare and practice
+= table Ningún sistema gana en todo || No system wins at everything
+T Sistema | Ancho | Potencia útil | Receptor | Uso || System | Bandwidth | Useful power | Receiver | Use
+T AM completa | 2·fm | hasta 33 % | Un diodo | Radiodifusión || Full AM | 2·fm | up to 33 % | One diode | Broadcasting
+T DBL-PS | 2·fm | 100 % | Sincrónico | FM estéreo, datos || DSB-SC | 2·fm | 100 % | Synchronous | Stereo FM, data
+T BLU | fm | 100 % | Sincrónico y estable | HF, barcos || SSB | fm | 100 % | Synchronous and stable | HF, ships
+B Lo que se ahorra en el transmisor se paga en el receptor. || What is saved in the transmitter is paid for in the receiver.
+N Es la pregunta conceptual más repetida en los parciales: justificar qué sistema conviene. || It is the most repeated conceptual question in the midterms: justify which system is better.
+= ex ¿Cuánto se ahorra? || How much is saved?
+X 4.3
+N Buen ejercicio para hacer de a dos. || A good exercise to do in pairs.
+= end Para llevarse || To take away
+K Sin portadora toda la potencia lleva mensaje, pero hace falta un detector sincrónico. || Without a carrier all the power carries the message, but a synchronous detector is needed.
+K El error de fase baja el volumen; el de frecuencia cambia el tono. || A phase error lowers the volume; a frequency error changes the pitch.
+K BLU usa la mitad del espectro y rinde casi 8 dB más que AM. || SSB uses half the spectrum and performs almost 8 dB better than AM.
+H Guía de ejercicios, capítulo 4: del 4.1 al 4.4 después de la clase 2; del 4.5 al 4.8 para el parcial; 4.9 y 4.10 como desafío. || Exercise guide, chapter 4: 4.1 to 4.4 after class 2; 4.5 to 4.8 for the midterm; 4.9 and 4.10 as a challenge.
+N Adelantar que la semana próxima se arma el receptor completo. || Announce that next week the complete receiver is put together.

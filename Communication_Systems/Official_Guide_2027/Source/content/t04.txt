@@ -1,0 +1,40 @@
+# 4 Doble banda sin portadora y banda lateral única || Double sideband suppressed carrier and single sideband
+I Si la portadora gasta dos tercios de la potencia y no dice nada, ¿por qué no sacarla? Y si las dos bandas dicen lo mismo, ¿por qué mandar las dos? Los radioaficionados hablan con otro continente con 100 W gracias a esas dos preguntas. || If the carrier uses two thirds of the power and says nothing, why not remove it? And if both sidebands say the same thing, why send both? Thanks to those two questions, radio amateurs talk to other continents with 100 W.
+G Comparar AM completa, DBL-PS y BLU en potencia, ancho de banda y complejidad. || Compare full AM, DSB-SC and SSB in power, bandwidth and complexity.
+G Explicar la detección sincrónica y qué pasa si falla la fase. || Explain synchronous detection and what happens when the phase is wrong.
+G Conocer los métodos para generar BLU. || Know the methods to generate SSB.
+H DBL-PS: sacar la portadora || DSB-SC: removing the carrier
+P **Doble banda lateral con portadora suprimida** es simplemente multiplicar el mensaje por la portadora: || **Double sideband with suppressed carrier** is simply the message multiplied by the carrier:
+M s(t) = A_c\cdot m(t)\cdot\cos(2πf_ct)
+FIG dsb_time :: Cuando el mensaje cruza por cero, la fase de la portadora salta 180°. || When the message crosses zero, the carrier phase jumps 180°.
+P Ahora toda la potencia lleva información ($η = 100\%$), pero hay un problema: la envolvente ya no copia al mensaje, sino a su valor absoluto. El detector de diodo no sirve. || Now all the power carries information ($η = 100\%$), but there is a problem: the envelope no longer copies the message, but its absolute value. The diode detector is useless here.
+H Detección sincrónica || Synchronous detection
+FIG sync :: Se multiplica otra vez por la portadora y se filtra. || Multiply by the carrier again and then filter.
+M m(t)\cos(2πf_ct)\cdot\cos(2πf_ct + θ) = \frac{m(t)}{2}\cos θ + \frac{m(t)}{2}\cos(4πf_ct + θ) :: El pasa bajos elimina el segundo término. || The low-pass filter removes the second term.
+K El oscilador del receptor tiene que tener la misma frecuencia y la misma fase que el del transmisor. Con un error de 90° el audio desaparece. || The receiver oscillator must have the same frequency and the same phase as the transmitter one. With a 90° error the audio disappears.
+X dsb :: Elegí DBL-PS y llevá θ a 90°. Repetilo con BLU: el oído no nota la diferencia. Después probá un error de frecuencia en las dos. || Choose DSB-SC and take θ to 90°. Repeat it with SSB: the ear does not notice the difference. Then try a frequency error in both.
+H BLU: mandar una sola banda || SSB: sending just one sideband
+FIG dsb_ssb :: La misma información en tres envases. La banda lateral única usa la mitad del espectro. || The same information in three packages. Single sideband uses half of the spectrum.
+FIG ssb_gen :: Los dos métodos clásicos para generar BLU. || The two classic methods to generate SSB.
+B **Filtrado:** se genera DBL-PS y un filtro muy abrupto (a cristal o mecánico) borra una banda. Funciona con voz porque debajo de 300 Hz no hay nada, y ese hueco le da lugar al filtro. || **Filtering:** DSB-SC is generated and a very sharp filter (crystal or mechanical) removes one sideband. It works with voice because there is nothing below 300 Hz, and that gap gives the filter some room.
+B **Fase:** dos moduladores desfasados 90° cancelan una banda y refuerzan la otra. Es lo que hacen hoy los equipos digitales. || **Phase:** two modulators shifted by 90° cancel one sideband and reinforce the other. This is what today's digital equipment does.
+H La comparación || The comparison
+T Sistema | Ancho de banda | Potencia útil | Receptor | Uso || System | Bandwidth | Useful power | Receiver | Use
+T AM completa | 2·fm | hasta 33 % | Diodo y RC | Radiodifusión || Full AM | 2·fm | up to 33 % | Diode and RC | Broadcasting
+T DBL-PS | 2·fm | 100 % | Sincrónico | Estéreo en FM || DSB-SC | 2·fm | 100 % | Synchronous | FM stereo
+T BLU | fm | 100 % | Sincrónico | Radioaficionados, barcos || SSB | fm | 100 % | Synchronous | Radio amateurs, ships
+T BLV | 1.25·fm aprox. | intermedia | Intermedio | TV analógica || VSB | about 1.25·fm | in between | In between | Analogue TV
+E ¿Cuánto se ahorra? || How much is saved?
+Q Una AM completa con m = 1 tiene portadora de 100 W. ¿Qué potencia total usa? ¿Cuánta necesitaría en DBL-PS y en BLU para mandar las mismas bandas laterales? || A full AM signal with m = 1 has a 100 W carrier. What is its total power? How much would DSB-SC and SSB need to send the same sidebands?
+S AM completa. || Full AM. :: P_t = 100\left(1 + \frac{1^2}{2}\right) = 150\u{W}
+S DBL-PS: solo las dos bandas. || DSB-SC: only the two sidebands. :: P = 150 - 100 = 50\u{W} \quad(-67\%)
+S BLU: una sola banda. || SSB: just one sideband. :: P = 25\u{W} \quad(-83\%)
+A Con la sexta parte de la potencia se manda la misma banda lateral. || One sixth of the power sends the same sideband.
+D Si escuchás BLU en una radio AM común se oye como el Pato Donald: falta la portadora, y si el oscilador que la repone está corrido, todas las frecuencias de la voz se desplazan. || SSB on an ordinary AM radio sounds like Donald Duck: the carrier is missing, and if the oscillator that replaces it is off, all the voice frequencies are shifted.
+U La transformada de Hilbert y el lazo de Costas || The Hilbert transform and the Costas loop
+UP El método de fase usa $\text{m̂}(t)$, el mensaje con todas sus frecuencias atrasadas 90° (transformada de Hilbert): || The phase method uses $\text{m̂}(t)$, the message with all its frequencies delayed by 90° (Hilbert transform):
+UM s_{[[BLU|SSB]]}(t) = A_c\left[m(t)\cos(2πf_ct) \mp \text{m̂}(t)\sin(2πf_ct)\right] :: Signo menos: banda superior. Signo más: banda inferior. || Minus sign: upper sideband. Plus sign: lower sideband.
+UP Para recuperar la portadora de una DBL-PS se usa el **lazo de Costas**: dos detectores en cuadratura cuyo producto, proporcional a $\sin 2θ$, corrige al oscilador hasta que $θ = 0$. Es el mismo circuito que después usa BPSK. || To recover the carrier of a DSB-SC signal the **Costas loop** is used: two detectors in quadrature whose product, proportional to $\sin 2θ$, corrects the oscillator until $θ = 0$. BPSK later uses the same circuit.
+C ¿Por qué la DBL-PS no se puede detectar con un diodo? || Why can DSB-SC not be detected with a diode? :: Porque la envolvente es el valor absoluto del mensaje: las partes negativas salen dadas vuelta. || Because the envelope is the absolute value of the message: the negative parts come out flipped.
+C Un canal de voz usa 3 kHz en BLU. ¿Cuántos entran en los 10 kHz de un canal de AM? || A voice channel takes 3 kHz in SSB. How many fit in the 10 kHz of an AM channel? :: Tres. || Three.
+R Couch, secciones 5-3 a 5-5. Carlson, secciones 4{.}2, 4{.}4 y 4{.}5. || Couch, sections 5-3 to 5-5. Carlson, sections 4{.}2, 4{.}4 and 4{.}5.
